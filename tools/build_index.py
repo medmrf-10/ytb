@@ -42,6 +42,7 @@ SHEIKH_NAMES_AR = {
     "hatem-alaouni": "حاتم العوني",
     "bensaib": "بن صايب",
     "jamila-sheikh-ahmad": "الشيخة جميلة الشيخ أحمد",
+    "Boumaraf": "محمد بومعراف",
     "unattributed": "دروس غير منسوبة",
 }
 

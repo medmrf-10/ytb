@@ -5746,6 +5746,32 @@
     },
     {
       "aligned": 0,
+      "chars": 34775,
+      "lessons": 3,
+      "name": "محمد بومعراف",
+      "path": "Boumaraf/",
+      "photo": "",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "تزكية وأخلاق",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 3,
+          "dir": "s001/",
+          "dur": 2576,
+          "key": "s001",
+          "series_id": "Boumaraf__s001",
+          "title": "شرح مطهرة القلوب",
+          "transcribed": 3
+        }
+      ],
+      "slug": "Boumaraf"
+    },
+    {
+      "aligned": 0,
       "chars": 10105,
       "lessons": 1,
       "name": "دروس غير منسوبة",
@@ -5855,10 +5881,10 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 158788422,
-    "lessons": 6745,
-    "series": 394,
-    "sheikhs": 28
+    "chars": 158823197,
+    "lessons": 6748,
+    "series": 395,
+    "sheikhs": 29
   },
   "v": 2
 }
