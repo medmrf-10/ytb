@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 395 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,748 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 6,749 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 4,237 درساً
-- **إجمالي الحجم النصي:** 158,823,197 حرفاً
+- **إجمالي الحجم النصي:** 158,842,576 حرفاً
 
 ---
 
@@ -42,7 +42,7 @@
 | 22 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 23 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
 | 24 | سعيد الكملي | `said-kamali` | 1 | 11 | 11 | [`said-kamali/`](./said-kamali/) |
-| 25 | بن صايب | `bensaib` | 1 | 8 | 0 | [`bensaib/`](./bensaib/) |
+| 25 | بن صايب | `bensaib` | 1 | 9 | 0 | [`bensaib/`](./bensaib/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
 | 27 | محمد بومعراف | `Boumaraf` | 1 | 3 | 0 | [`Boumaraf/`](./Boumaraf/) |
 | 28 | دروس غير منسوبة | `unattributed` | 1 | 1 | 0 | [`unattributed/`](./unattributed/) |
@@ -67,3 +67,4 @@ ytb/
   tools/                          # أدوات الفهرسة والتحقق (build_index.py)
   _meta/                          # سجلات الجرد والتحقق المرجعية
 ```
+

@@ -1,64 +1,681 @@
 {
   "series_id": "bensaib__binsayib-akhadari",
   "sheikh_id": "bensaib",
-  "sheikh": "بن سايب",
+  "sheikh": "بن صايب",
   "series": "شرح الأخضري",
+  "yt_playlist_id": null,
   "videos": [
     {
       "n": 1,
       "vid": "9yVbAgWgJLU",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس (1) : الطهارة",
+      "dur_s": 1701,
+      "url": "https://www.youtube.com/watch?v=9yVbAgWgJLU"
+    },
+    {
+      "n": 2,
+      "vid": "SY9xiNmE5p8",
+      "title": "الدرس (2) : الطهارة + فصل النجاسة 01",
+      "dur_s": 2154,
+      "url": "https://www.youtube.com/watch?v=SY9xiNmE5p8"
     },
     {
       "n": 3,
       "vid": "AUTLLpZEq9Y",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس [3]: فصل النجاسة 2 + فرائض الوضوء 1",
+      "dur_s": 2503,
+      "url": "https://www.youtube.com/watch?v=AUTLLpZEq9Y"
     },
     {
       "n": 4,
       "vid": "LNlRHINy5EY",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس [4] : فرائض الوضوء 2",
+      "dur_s": 2573,
+      "url": "https://www.youtube.com/watch?v=LNlRHINy5EY"
     },
     {
       "n": 5,
       "vid": "mY4yQSX4gN0",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس (5) :سنن الوضوء",
+      "dur_s": 2279,
+      "url": "https://www.youtube.com/watch?v=mY4yQSX4gN0"
     },
     {
       "n": 6,
       "vid": "rFSkLmkzZ10",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس (6) : فضائل الوضوء+ فصل نواقض الوضوء 1",
+      "dur_s": 1879,
+      "url": "https://www.youtube.com/watch?v=rFSkLmkzZ10"
     },
     {
       "n": 7,
       "vid": "EqM2m15wjqE",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس : (7) نواقض الوضوء 2",
+      "dur_s": 1258,
+      "url": "https://www.youtube.com/watch?v=EqM2m15wjqE"
     },
     {
       "n": 8,
       "vid": "gJ-zckE9AtI",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس : (8) نواقض الوضوء 3",
+      "dur_s": 1435,
+      "url": "https://www.youtube.com/watch?v=gJ-zckE9AtI"
     },
     {
       "n": 9,
       "vid": "R8p2RRkwlL4",
-      "title": "",
-      "dur_s": 0,
-      "url": ""
+      "title": "الدرس : (9) نواقض الوضوء + فصل موانع الحدث",
+      "dur_s": 1923,
+      "url": "https://www.youtube.com/watch?v=R8p2RRkwlL4"
+    },
+    {
+      "n": 10,
+      "vid": "OthYuFCXBz4",
+      "title": "الدرس : (10) فصل موجبات الغسل+ فصل فرائض الغسل",
+      "dur_s": 3271,
+      "url": "https://www.youtube.com/watch?v=OthYuFCXBz4"
+    },
+    {
+      "n": 11,
+      "vid": "flU1xt-p_Mc",
+      "title": "الدرس : (11) سنن الغسل + وفضائله + من نسي لمعة",
+      "dur_s": 3371,
+      "url": "https://www.youtube.com/watch?v=flU1xt-p_Mc"
+    },
+    {
+      "n": 12,
+      "vid": "Q49XMZOtqBo",
+      "title": "الدرس : (12) موانع الحدث الأكبر 1",
+      "dur_s": 2105,
+      "url": "https://www.youtube.com/watch?v=Q49XMZOtqBo"
+    },
+    {
+      "n": 13,
+      "vid": "vboc33xIrIE",
+      "title": "الدرس : (13) موانع الحدث الأكبر 2 + التيمم 1",
+      "dur_s": 2291,
+      "url": "https://www.youtube.com/watch?v=vboc33xIrIE"
+    },
+    {
+      "n": 14,
+      "vid": "4SKoDqBExuk",
+      "title": "الدرس : (14) التيمم 2",
+      "dur_s": 2523,
+      "url": "https://www.youtube.com/watch?v=4SKoDqBExuk"
+    },
+    {
+      "n": 15,
+      "vid": "jeekZkMn_DM",
+      "title": "الدرس : (15) التيمم 3",
+      "dur_s": 2452,
+      "url": "https://www.youtube.com/watch?v=jeekZkMn_DM"
+    },
+    {
+      "n": 16,
+      "vid": "p-8hhUqlnAI",
+      "title": "الدرس : (16) التيمم 4",
+      "dur_s": 2851,
+      "url": "https://www.youtube.com/watch?v=p-8hhUqlnAI"
+    },
+    {
+      "n": 17,
+      "vid": "YXvypprkIBU",
+      "title": "الدرس : (17) التيمم 5",
+      "dur_s": 2351,
+      "url": "https://www.youtube.com/watch?v=YXvypprkIBU"
+    },
+    {
+      "n": 18,
+      "vid": "ux7ciyZcHIE",
+      "title": "الدرس : (18) فصل الحيض 1",
+      "dur_s": 2303,
+      "url": "https://www.youtube.com/watch?v=ux7ciyZcHIE"
+    },
+    {
+      "n": 19,
+      "vid": "p2UrUFPcmWY",
+      "title": "الدرس : (19) الحيض 2",
+      "dur_s": 2178,
+      "url": "https://www.youtube.com/watch?v=p2UrUFPcmWY"
+    },
+    {
+      "n": 20,
+      "vid": "YtkAGVuARxQ",
+      "title": "الدرس : (20) الحيض 3",
+      "dur_s": 2360,
+      "url": "https://www.youtube.com/watch?v=YtkAGVuARxQ"
+    },
+    {
+      "n": 21,
+      "vid": "kDO3wJED0Pw",
+      "title": "الدرس : (21) الحيض 4",
+      "dur_s": 2116,
+      "url": "https://www.youtube.com/watch?v=kDO3wJED0Pw"
+    },
+    {
+      "n": 22,
+      "vid": "tNAyHS-Tabo",
+      "title": "الدرس : (22) الحيض 5",
+      "dur_s": 2044,
+      "url": "https://www.youtube.com/watch?v=tNAyHS-Tabo"
+    },
+    {
+      "n": 23,
+      "vid": "igxXYbeTqMU",
+      "title": "الدرس : (23) الحيض 6",
+      "dur_s": 2907,
+      "url": "https://www.youtube.com/watch?v=igxXYbeTqMU"
+    },
+    {
+      "n": 24,
+      "vid": "cMsAOcV4kxc",
+      "title": "الدرس : (24) الحيض 7",
+      "dur_s": 2246,
+      "url": "https://www.youtube.com/watch?v=cMsAOcV4kxc"
+    },
+    {
+      "n": 25,
+      "vid": "TCBxqScGo9s",
+      "title": "الدرس : (25) الحيض 8",
+      "dur_s": 2300,
+      "url": "https://www.youtube.com/watch?v=TCBxqScGo9s"
+    },
+    {
+      "n": 26,
+      "vid": "E4ikQOTSOJo",
+      "title": "الدرس : (26) الحيض 9",
+      "dur_s": 1903,
+      "url": "https://www.youtube.com/watch?v=E4ikQOTSOJo"
+    },
+    {
+      "n": 27,
+      "vid": "DsOFrR0Qeyo",
+      "title": "الدرس (27) : الحيض 10 + فصل النفساء",
+      "dur_s": 2491,
+      "url": "https://www.youtube.com/watch?v=DsOFrR0Qeyo"
+    },
+    {
+      "n": 28,
+      "vid": "ZKbrbLJDmW0",
+      "title": "الدرس (28) : الحيض 11 + فصل النفساء 2",
+      "dur_s": 2393,
+      "url": "https://www.youtube.com/watch?v=ZKbrbLJDmW0"
+    },
+    {
+      "n": 29,
+      "vid": "aaorHVMn_ww",
+      "title": "الدرس (29) : الحيض 12 + الطهر",
+      "dur_s": 1081,
+      "url": "https://www.youtube.com/watch?v=aaorHVMn_ww"
+    },
+    {
+      "n": 30,
+      "vid": "HlrAy8xnbTk",
+      "title": "الدرس 30  : الأخضري \" فصل في أوقات الصلاة\"",
+      "dur_s": 3030,
+      "url": "https://www.youtube.com/watch?v=HlrAy8xnbTk"
+    },
+    {
+      "n": 31,
+      "vid": "S31PRLnLiMM",
+      "title": "الدرس (31) : فصل في أوقات الصلاة  2",
+      "dur_s": 2441,
+      "url": "https://www.youtube.com/watch?v=S31PRLnLiMM"
+    },
+    {
+      "n": 32,
+      "vid": "rtbCFEAx4tE",
+      "title": "الدرس (32) : فصل في أوقات الصلاة  3",
+      "dur_s": 2556,
+      "url": "https://www.youtube.com/watch?v=rtbCFEAx4tE"
+    },
+    {
+      "n": 33,
+      "vid": "R7y06Asdmc4",
+      "title": "الدرس (33) : فصل في أوقات الصلاة  4",
+      "dur_s": 1925,
+      "url": "https://www.youtube.com/watch?v=R7y06Asdmc4"
+    },
+    {
+      "n": 34,
+      "vid": "4Cc960f7byg",
+      "title": "الدرس (34) : فصل في أوقات الصلاة 5",
+      "dur_s": 2681,
+      "url": "https://www.youtube.com/watch?v=4Cc960f7byg"
+    },
+    {
+      "n": 35,
+      "vid": "n_B0y_DuC_k",
+      "title": "الدرس (35) : فصل في شروط الصلاة 1",
+      "dur_s": 2543,
+      "url": "https://www.youtube.com/watch?v=n_B0y_DuC_k"
+    },
+    {
+      "n": 36,
+      "vid": "VxVFnQK02IM",
+      "title": "الدرس (36) : فصل في شروط الصلاة 2",
+      "dur_s": 2969,
+      "url": "https://www.youtube.com/watch?v=VxVFnQK02IM"
+    },
+    {
+      "n": 37,
+      "vid": "W5zU2RGElcw",
+      "title": "الدرس (37) : فرائض الصلاة 1",
+      "dur_s": 2548,
+      "url": "https://www.youtube.com/watch?v=W5zU2RGElcw"
+    },
+    {
+      "n": 38,
+      "vid": "C40njnxcuQw",
+      "title": "الدرس (38) : فرائض الصلاة  2",
+      "dur_s": 2419,
+      "url": "https://www.youtube.com/watch?v=C40njnxcuQw"
+    },
+    {
+      "n": 39,
+      "vid": "iUwMc_cmq0M",
+      "title": "الدرس (39) : فرائض الصلاة 3",
+      "dur_s": 2517,
+      "url": "https://www.youtube.com/watch?v=iUwMc_cmq0M"
+    },
+    {
+      "n": 40,
+      "vid": "K-0k7dlqs-E",
+      "title": "الدرس (40) : فرائض الصلاة 4",
+      "dur_s": 1927,
+      "url": "https://www.youtube.com/watch?v=K-0k7dlqs-E"
+    },
+    {
+      "n": 41,
+      "vid": "5etHQJeh-DY",
+      "title": "الدرس (41) : سنن الصلاة 1",
+      "dur_s": 1979,
+      "url": "https://www.youtube.com/watch?v=5etHQJeh-DY"
+    },
+    {
+      "n": 42,
+      "vid": "gDQxz-Um0cQ",
+      "title": "الدرس (42) : سنن الصلاة  2",
+      "dur_s": 1917,
+      "url": "https://www.youtube.com/watch?v=gDQxz-Um0cQ"
+    },
+    {
+      "n": 43,
+      "vid": "v36BhE1A_A4",
+      "title": "الدرس (43) : سنن الصلاة 3",
+      "dur_s": 2501,
+      "url": "https://www.youtube.com/watch?v=v36BhE1A_A4"
+    },
+    {
+      "n": 44,
+      "vid": "b_joS6bXsTQ",
+      "title": "الدرس (44) : فضائل الصلاة 1",
+      "dur_s": 1857,
+      "url": "https://www.youtube.com/watch?v=b_joS6bXsTQ"
+    },
+    {
+      "n": 45,
+      "vid": "IiVOOnFD4lQ",
+      "title": "الدرس (45) : فضائل الصلاة 2",
+      "dur_s": 2106,
+      "url": "https://www.youtube.com/watch?v=IiVOOnFD4lQ"
+    },
+    {
+      "n": 46,
+      "vid": "t-tXfPHyK08",
+      "title": "الدرس (46) : فضائل الصلاة 3",
+      "dur_s": 2017,
+      "url": "https://www.youtube.com/watch?v=t-tXfPHyK08"
+    },
+    {
+      "n": 47,
+      "vid": "wm-KHRaSsro",
+      "title": "الدرس (47) : فضائل الصلاة 4",
+      "dur_s": 1545,
+      "url": "https://www.youtube.com/watch?v=wm-KHRaSsro"
+    },
+    {
+      "n": 48,
+      "vid": "hgDabzbFzpY",
+      "title": "الدرس (48) : فضائل الصلاة 5+فصل مكروهات الصلاة 1",
+      "dur_s": 2245,
+      "url": "https://www.youtube.com/watch?v=hgDabzbFzpY"
+    },
+    {
+      "n": 49,
+      "vid": "G9wrgjgXy1w",
+      "title": "الدرس (49) : مكروهات الصلاة 2",
+      "dur_s": 1773,
+      "url": "https://www.youtube.com/watch?v=G9wrgjgXy1w"
+    },
+    {
+      "n": 50,
+      "vid": "fM86KdFY1-s",
+      "title": "الدرس (50) : مكروهات الصلاة 3",
+      "dur_s": 2223,
+      "url": "https://www.youtube.com/watch?v=fM86KdFY1-s"
+    },
+    {
+      "n": 51,
+      "vid": "meQsU6MahxI",
+      "title": "الدرس (51) : مكروهات الصلاة  4",
+      "dur_s": 1567,
+      "url": "https://www.youtube.com/watch?v=meQsU6MahxI"
+    },
+    {
+      "n": 52,
+      "vid": "gyripTo2No4",
+      "title": "الدرس (52) : مكروهات الصلاة 5",
+      "dur_s": 1994,
+      "url": "https://www.youtube.com/watch?v=gyripTo2No4"
+    },
+    {
+      "n": 53,
+      "vid": "zJw0cftW0es",
+      "title": "الدرس (53) : مكروهات الصلاة 6",
+      "dur_s": 1788,
+      "url": "https://www.youtube.com/watch?v=zJw0cftW0es"
+    },
+    {
+      "n": 54,
+      "vid": "tEVkdlKM5ok",
+      "title": "الدرس (54) : مكروهات الصلاة 7",
+      "dur_s": 1985,
+      "url": "https://www.youtube.com/watch?v=tEVkdlKM5ok"
+    },
+    {
+      "n": 55,
+      "vid": "RNQn74cXqoI",
+      "title": "الدرس (55) : مكروهات الصلاة 8+فصل الخشوع 1",
+      "dur_s": 2096,
+      "url": "https://www.youtube.com/watch?v=RNQn74cXqoI"
+    },
+    {
+      "n": 56,
+      "vid": "_sA1L6THDb0",
+      "title": "الدرس (56) :  الخشوع 2",
+      "dur_s": 2468,
+      "url": "https://www.youtube.com/watch?v=_sA1L6THDb0"
+    },
+    {
+      "n": 57,
+      "vid": "L1WaBsNcs0Y",
+      "title": "الدرس (57) : الخشوع 3",
+      "dur_s": 2144,
+      "url": "https://www.youtube.com/watch?v=L1WaBsNcs0Y"
+    },
+    {
+      "n": 58,
+      "vid": "4UUskkBnwRY",
+      "title": "الدرس (58) : حالات القيام في الصلاة 1",
+      "dur_s": 2115,
+      "url": "https://www.youtube.com/watch?v=4UUskkBnwRY"
+    },
+    {
+      "n": 59,
+      "vid": "78zp3bPL8D8",
+      "title": "الدرس (59) : حالات القيام في الصلاة 2",
+      "dur_s": 2065,
+      "url": "https://www.youtube.com/watch?v=78zp3bPL8D8"
+    },
+    {
+      "n": 60,
+      "vid": "HUDlv-6eg4g",
+      "title": "الدرس (60) : حالات القيام في الصلاة 3 + قضاء الفوائت1",
+      "dur_s": 2076,
+      "url": "https://www.youtube.com/watch?v=HUDlv-6eg4g"
+    },
+    {
+      "n": 61,
+      "vid": "JNkIkNmJrk4",
+      "title": "الدرس (61) :  قضاء الفوائت 2",
+      "dur_s": 2389,
+      "url": "https://www.youtube.com/watch?v=JNkIkNmJrk4"
+    },
+    {
+      "n": 62,
+      "vid": "xt0lphCQqUg",
+      "title": "الدرس (62) : قضاء الفوائت 3",
+      "dur_s": 2349,
+      "url": "https://www.youtube.com/watch?v=xt0lphCQqUg"
+    },
+    {
+      "n": 63,
+      "vid": "aR4llPVTjtI",
+      "title": "الدرس (63) : قضاء الفوائت 4",
+      "dur_s": 2105,
+      "url": "https://www.youtube.com/watch?v=aR4llPVTjtI"
+    },
+    {
+      "n": 64,
+      "vid": "5bmpgXZ8ncs",
+      "title": "الدرس (64) : باب في السهو 1",
+      "dur_s": 1732,
+      "url": "https://www.youtube.com/watch?v=5bmpgXZ8ncs"
+    },
+    {
+      "n": 65,
+      "vid": "cj9Br4NiMfQ",
+      "title": "الدرس (65) : باب في السهو 2",
+      "dur_s": 2130,
+      "url": "https://www.youtube.com/watch?v=cj9Br4NiMfQ"
+    },
+    {
+      "n": 66,
+      "vid": "BnrqMx9Jsuc",
+      "title": "الدرس (66) : باب في السهو 3",
+      "dur_s": 1885,
+      "url": "https://www.youtube.com/watch?v=BnrqMx9Jsuc"
+    },
+    {
+      "n": 67,
+      "vid": "bDi6LFLBddc",
+      "title": "الدرس (67) : باب في السهو 4",
+      "dur_s": 1994,
+      "url": "https://www.youtube.com/watch?v=bDi6LFLBddc"
+    },
+    {
+      "n": 68,
+      "vid": "kqjK39Sjxn0",
+      "title": "الدرس (68) : باب في السهو 5",
+      "dur_s": 1788,
+      "url": "https://www.youtube.com/watch?v=kqjK39Sjxn0"
+    },
+    {
+      "n": 69,
+      "vid": "Z9J5DAC6cd0",
+      "title": "الدرس (69) : باب في السهو 6",
+      "dur_s": 1863,
+      "url": "https://www.youtube.com/watch?v=Z9J5DAC6cd0"
+    },
+    {
+      "n": 70,
+      "vid": "7lXBi0W-PYY",
+      "title": "الدرس (70) : باب في السهو 7",
+      "dur_s": 1999,
+      "url": "https://www.youtube.com/watch?v=7lXBi0W-PYY"
+    },
+    {
+      "n": 71,
+      "vid": "hLwY00haOS8",
+      "title": "الدرس (71) : باب في السهو 8",
+      "dur_s": 1801,
+      "url": "https://www.youtube.com/watch?v=hLwY00haOS8"
+    },
+    {
+      "n": 72,
+      "vid": "fUyRaeF8D9M",
+      "title": "الدرس (72) : باب في السهو 9",
+      "dur_s": 1672,
+      "url": "https://www.youtube.com/watch?v=fUyRaeF8D9M"
+    },
+    {
+      "n": 73,
+      "vid": "C4wM3WHQrck",
+      "title": "الدرس (73) : باب في السهو 10",
+      "dur_s": 1999,
+      "url": "https://www.youtube.com/watch?v=C4wM3WHQrck"
+    },
+    {
+      "n": 74,
+      "vid": "fH3ZInEiD_I",
+      "title": "الدرس (74) : باب في السهو 11",
+      "dur_s": 1916,
+      "url": "https://www.youtube.com/watch?v=fH3ZInEiD_I"
+    },
+    {
+      "n": 75,
+      "vid": "GR74IfL6HJ4",
+      "title": "الدرس (75) : باب في السهو 12",
+      "dur_s": 1977,
+      "url": "https://www.youtube.com/watch?v=GR74IfL6HJ4"
+    },
+    {
+      "n": 76,
+      "vid": "-KlfksJA-sY",
+      "title": "الدرس (76) : باب في السهو 13",
+      "dur_s": 1737,
+      "url": "https://www.youtube.com/watch?v=-KlfksJA-sY"
+    },
+    {
+      "n": 77,
+      "vid": "50CJiy5Sdgw",
+      "title": "الدرس (77) : باب في السهو 14",
+      "dur_s": 1447,
+      "url": "https://www.youtube.com/watch?v=50CJiy5Sdgw"
+    },
+    {
+      "n": 78,
+      "vid": "_EEAfxI3OG0",
+      "title": "الدرس (78) : باب في السهو 15",
+      "dur_s": 2366,
+      "url": "https://www.youtube.com/watch?v=_EEAfxI3OG0"
+    },
+    {
+      "n": 79,
+      "vid": "j7F_1oNigc4",
+      "title": "الدرس (79) : باب في السهو 16",
+      "dur_s": 2103,
+      "url": "https://www.youtube.com/watch?v=j7F_1oNigc4"
+    },
+    {
+      "n": 80,
+      "vid": "2rRkOO79Xpg",
+      "title": "الدرس (80) : باب في السهو 17",
+      "dur_s": 2008,
+      "url": "https://www.youtube.com/watch?v=2rRkOO79Xpg"
+    },
+    {
+      "n": 81,
+      "vid": "gSJCdw9WX_s",
+      "title": "الدرس (81) : باب في السهو 18",
+      "dur_s": 2015,
+      "url": "https://www.youtube.com/watch?v=gSJCdw9WX_s"
+    },
+    {
+      "n": 82,
+      "vid": "sJt4GpO4rrY",
+      "title": "الدرس (82) : باب في السهو 19",
+      "dur_s": 2181,
+      "url": "https://www.youtube.com/watch?v=sJt4GpO4rrY"
+    },
+    {
+      "n": 83,
+      "vid": "4ekZ8fb39j0",
+      "title": "الدرس (83) : باب في السهو 20",
+      "dur_s": 2019,
+      "url": "https://www.youtube.com/watch?v=4ekZ8fb39j0"
+    },
+    {
+      "n": 84,
+      "vid": "682NI2HuxAs",
+      "title": "الدرس (84) : باب في السهو 21",
+      "dur_s": 1839,
+      "url": "https://www.youtube.com/watch?v=682NI2HuxAs"
+    },
+    {
+      "n": 85,
+      "vid": "a1S9-Nd8NRQ",
+      "title": "الدرس (85) : باب في السهو 22",
+      "dur_s": 1962,
+      "url": "https://www.youtube.com/watch?v=a1S9-Nd8NRQ"
+    },
+    {
+      "n": 86,
+      "vid": "MGfSh41GIkk",
+      "title": "الدرس (86) : باب في السهو 23",
+      "dur_s": 2079,
+      "url": "https://www.youtube.com/watch?v=MGfSh41GIkk"
+    },
+    {
+      "n": 87,
+      "vid": "fr31skBCW6Q",
+      "title": "الدرس (87) : باب في السهو 24",
+      "dur_s": 1914,
+      "url": "https://www.youtube.com/watch?v=fr31skBCW6Q"
+    },
+    {
+      "n": 88,
+      "vid": "oEvjRJvcpR4",
+      "title": "الدرس (88) : باب في السهو 25",
+      "dur_s": 2053,
+      "url": "https://www.youtube.com/watch?v=oEvjRJvcpR4"
+    },
+    {
+      "n": 89,
+      "vid": "8BhR5kZpT4c",
+      "title": "الدرس (89) : باب في السهو 26",
+      "dur_s": 2216,
+      "url": "https://www.youtube.com/watch?v=8BhR5kZpT4c"
+    },
+    {
+      "n": 90,
+      "vid": "qhKL8jjDLoE",
+      "title": "الدرس (90) : باب في السهو 27",
+      "dur_s": 1809,
+      "url": "https://www.youtube.com/watch?v=qhKL8jjDLoE"
+    },
+    {
+      "n": 91,
+      "vid": "eSad6iM60rk",
+      "title": "الدرس (91) : باب في السهو 28",
+      "dur_s": 2019,
+      "url": "https://www.youtube.com/watch?v=eSad6iM60rk"
+    },
+    {
+      "n": 92,
+      "vid": "BJ6vOVluh5s",
+      "title": "الدرس (92) : باب في السهو 29",
+      "dur_s": 1895,
+      "url": "https://www.youtube.com/watch?v=BJ6vOVluh5s"
+    },
+    {
+      "n": 93,
+      "vid": "TTveqD9zImM",
+      "title": "الدرس (93) : باب في السهو 30",
+      "dur_s": 2203,
+      "url": "https://www.youtube.com/watch?v=TTveqD9zImM"
+    },
+    {
+      "n": 94,
+      "vid": "64U50bIKg4M",
+      "title": "الدرس (94) : باب في السهو 31",
+      "dur_s": 2244,
+      "url": "https://www.youtube.com/watch?v=64U50bIKg4M"
+    },
+    {
+      "n": 95,
+      "vid": "N5hnPemVZeg",
+      "title": "الدرس (95) : باب في السهو 32",
+      "dur_s": 1865,
+      "url": "https://www.youtube.com/watch?v=N5hnPemVZeg"
+    },
+    {
+      "n": 96,
+      "vid": "GW8fl5pikEg",
+      "title": "الدرس (96) : باب في السهو 33",
+      "dur_s": 3409,
+      "url": "https://www.youtube.com/watch?v=GW8fl5pikEg"
     }
   ]
 }

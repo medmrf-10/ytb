@@ -2,8 +2,8 @@
   "aligned": 0,
   "aligned_ratio": 0.0,
   "category": "",
-  "coverage": 1.0,
-  "declared_total": 8,
+  "coverage": 0.0938,
+  "declared_total": 96,
   "key": "binsayib-akhadari",
   "lessons": [
     {
@@ -16,6 +16,17 @@
       "stem": "001_9yVbAgWgJLU",
       "title": "الدرس (1) : الطهارة",
       "vid": "9yVbAgWgJLU"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 19379,
+      "dur": 2154,
+      "file": "002_SY9xiNmE5p8.txt",
+      "n": 2,
+      "stem": "002_SY9xiNmE5p8",
+      "title": "الدرس (2) : الطهارة + فصل النجاسة 01",
+      "vid": "SY9xiNmE5p8"
     },
     {
       "align_coverage": null,
@@ -99,6 +110,6 @@
   "sheikh": "bensaib",
   "sheikh_name": "بن صايب",
   "title": "شرح الأخضري",
-  "transcribed": 8,
+  "transcribed": 9,
   "v": 2
 }
