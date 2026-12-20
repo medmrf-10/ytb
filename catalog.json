@@ -5588,6 +5588,32 @@
     },
     {
       "aligned": 0,
+      "chars": 581513,
+      "lessons": 24,
+      "name": "بن صايب",
+      "path": "bensaib/",
+      "photo": "_meta/img/bensaib.jpg",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "",
+          "coverage": 0.25,
+          "coverage_pct": "25.0%",
+          "declared_total": 96,
+          "dir": "binsayib-akhadari/",
+          "dur": 55074,
+          "key": "binsayib-akhadari",
+          "series_id": "bensaib__binsayib-akhadari",
+          "title": "شرح الأخضري",
+          "transcribed": 24
+        }
+      ],
+      "slug": "bensaib"
+    },
+    {
+      "aligned": 0,
       "chars": 697911,
       "lessons": 20,
       "name": "أحمد عبد المنعم",
@@ -5665,32 +5691,6 @@
         }
       ],
       "slug": "hatem-alaouni"
-    },
-    {
-      "aligned": 0,
-      "chars": 456463,
-      "lessons": 18,
-      "name": "بن صايب",
-      "path": "bensaib/",
-      "photo": "_meta/img/bensaib.jpg",
-      "series": 1,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "",
-          "coverage": 0.1875,
-          "coverage_pct": "18.8%",
-          "declared_total": 96,
-          "dir": "binsayib-akhadari/",
-          "dur": 41223,
-          "key": "binsayib-akhadari",
-          "series_id": "bensaib__binsayib-akhadari",
-          "title": "شرح الأخضري",
-          "transcribed": 18
-        }
-      ],
-      "slug": "bensaib"
     },
     {
       "aligned": 11,
@@ -5881,8 +5881,8 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 159069719,
-    "lessons": 6758,
+    "chars": 159194769,
+    "lessons": 6764,
     "series": 395,
     "sheikhs": 29
   },
