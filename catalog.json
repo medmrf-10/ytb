@@ -5440,6 +5440,32 @@
     },
     {
       "aligned": 0,
+      "chars": 982049,
+      "lessons": 42,
+      "name": "بن صايب",
+      "path": "bensaib/",
+      "photo": "_meta/img/bensaib.jpg",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "",
+          "coverage": 0.4375,
+          "coverage_pct": "43.8%",
+          "declared_total": 96,
+          "dir": "binsayib-akhadari/",
+          "dur": 96694,
+          "key": "binsayib-akhadari",
+          "series_id": "bensaib__binsayib-akhadari",
+          "title": "شرح الأخضري",
+          "transcribed": 42
+        }
+      ],
+      "slug": "bensaib"
+    },
+    {
+      "aligned": 0,
       "chars": 384249,
       "lessons": 39,
       "name": "أبو بكر المشهور",
@@ -5559,32 +5585,6 @@
         }
       ],
       "slug": "muhammad-abdelwahid-hanbali"
-    },
-    {
-      "aligned": 0,
-      "chars": 879711,
-      "lessons": 37,
-      "name": "بن صايب",
-      "path": "bensaib/",
-      "photo": "_meta/img/bensaib.jpg",
-      "series": 1,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "",
-          "coverage": 0.3854,
-          "coverage_pct": "38.5%",
-          "declared_total": 96,
-          "dir": "binsayib-akhadari/",
-          "dur": 85935,
-          "key": "binsayib-akhadari",
-          "series_id": "bensaib__binsayib-akhadari",
-          "title": "شرح الأخضري",
-          "transcribed": 37
-        }
-      ],
-      "slug": "bensaib"
     },
     {
       "aligned": 27,
@@ -5881,8 +5881,8 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 159492967,
-    "lessons": 6777,
+    "chars": 159595305,
+    "lessons": 6782,
     "series": 395,
     "sheikhs": 29
   },
