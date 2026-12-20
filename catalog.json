@@ -5561,6 +5561,32 @@
       "slug": "muhammad-abdelwahid-hanbali"
     },
     {
+      "aligned": 0,
+      "chars": 758910,
+      "lessons": 32,
+      "name": "بن صايب",
+      "path": "bensaib/",
+      "photo": "_meta/img/bensaib.jpg",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "",
+          "coverage": 0.3333,
+          "coverage_pct": "33.3%",
+          "declared_total": 96,
+          "dir": "binsayib-akhadari/",
+          "dur": 73269,
+          "key": "binsayib-akhadari",
+          "series_id": "bensaib__binsayib-akhadari",
+          "title": "شرح الأخضري",
+          "transcribed": 32
+        }
+      ],
+      "slug": "bensaib"
+    },
+    {
       "aligned": 27,
       "chars": 771674,
       "lessons": 27,
@@ -5585,32 +5611,6 @@
         }
       ],
       "slug": "jamila-sheikh-ahmad"
-    },
-    {
-      "aligned": 0,
-      "chars": 581513,
-      "lessons": 24,
-      "name": "بن صايب",
-      "path": "bensaib/",
-      "photo": "_meta/img/bensaib.jpg",
-      "series": 1,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "",
-          "coverage": 0.25,
-          "coverage_pct": "25.0%",
-          "declared_total": 96,
-          "dir": "binsayib-akhadari/",
-          "dur": 55074,
-          "key": "binsayib-akhadari",
-          "series_id": "bensaib__binsayib-akhadari",
-          "title": "شرح الأخضري",
-          "transcribed": 24
-        }
-      ],
-      "slug": "bensaib"
     },
     {
       "aligned": 0,
@@ -5881,8 +5881,8 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 159194769,
-    "lessons": 6764,
+    "chars": 159372166,
+    "lessons": 6772,
     "series": 395,
     "sheikhs": 29
   },
