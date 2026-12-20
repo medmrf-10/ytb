@@ -2,7 +2,7 @@
 
 - **إجمالي المشايخ:** 29 شيخاً
 - **إجمالي السلاسل المفرغة:** 395 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,782 درساً (159,595,305 حرفاً)
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,784 درساً (159,635,383 حرفاً)
 - **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,237 درساً
 
 ## 1. جدول المشايخ الإجمالي
@@ -27,7 +27,7 @@
 | 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 17 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 19 | بن صايب | `bensaib` | 1 | 42 | 0 | [`bensaib/`](./bensaib/) |
+| 19 | بن صايب | `bensaib` | 1 | 44 | 0 | [`bensaib/`](./bensaib/) |
 | 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
@@ -525,11 +525,11 @@
 | [`alasri-arbaa`](./saif-alasri/alasri-arbaa/) | لقاء الأربعاء | 56 | 56 | 100.0% | 0 (0.0%) |
 
 ### بن صايب (`bensaib`)
-- إجمالي الدروس المفرغة: **42** درساً (المحاذاة: **0**) في **1** سلسلة.
+- إجمالي الدروس المفرغة: **44** درساً (المحاذاة: **0**) في **1** سلسلة.
 
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
-| [`binsayib-akhadari`](./bensaib/binsayib-akhadari/) | شرح الأخضري | 42 | 96 | 43.8% | 0 (0.0%) |
+| [`binsayib-akhadari`](./bensaib/binsayib-akhadari/) | شرح الأخضري | 44 | 96 | 45.8% | 0 (0.0%) |
 
 ### أبو بكر المشهور (`aboubakr-almashhour`)
 - إجمالي الدروس المفرغة: **39** درساً (المحاذاة: **0**) في **6** سلسلة.
