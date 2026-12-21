@@ -2,10 +2,21 @@
   "aligned": 0,
   "aligned_ratio": 0.0,
   "category": "الحديث",
-  "coverage": 0.027,
+  "coverage": 0.0404,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 25198,
+      "dur": 2877,
+      "file": "001_kYSeP8nvAWY.txt",
+      "n": 1,
+      "stem": "001_kYSeP8nvAWY",
+      "title": "شرح موطأ الإمام مالك الدرس 1 - سعيد محمد الكملي",
+      "vid": "kYSeP8nvAWY"
+    },
     {
       "align_coverage": null,
       "aligned": false,
@@ -16,6 +27,17 @@
       "stem": "002_gpYfeSstYEo",
       "title": "شرح موطأ الإمام مالك الدرس 2 - سعيد محمد الكملي",
       "vid": "gpYfeSstYEo"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 28052,
+      "dur": 3157,
+      "file": "003_sBmzN3VrWCc.txt",
+      "n": 3,
+      "stem": "003_sBmzN3VrWCc",
+      "title": "شرح موطأ الإمام مالك الدرس 3 - سعيد محمد الكملي",
+      "vid": "sBmzN3VrWCc"
     },
     {
       "align_coverage": null,
@@ -115,12 +137,45 @@
       "stem": "012_bL_2Qv_dMSI",
       "title": "شرح موطأ الإمام مالك الدرس 12 - سعيد محمد الكملي",
       "vid": "bL_2Qv_dMSI"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 30230,
+      "dur": 3284,
+      "file": "013_0389a0sJUZc.txt",
+      "n": 13,
+      "stem": "013_0389a0sJUZc",
+      "title": "شرح موطأ الإمام مالك الدرس 13 - سعيد محمد الكملي",
+      "vid": "0389a0sJUZc"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 29870,
+      "dur": 3217,
+      "file": "014_InJ_PM-5MSo.txt",
+      "n": 14,
+      "stem": "014_InJ_PM-5MSo",
+      "title": "شرح موطأ الإمام مالك الدرس 14 - سعيد محمد الكملي",
+      "vid": "InJ_PM-5MSo"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 27819,
+      "dur": 2858,
+      "file": "015_sTkA8K6ILuM.txt",
+      "n": 15,
+      "stem": "015_sTkA8K6ILuM",
+      "title": "شرح موطأ الإمام مالك الدرس 15 - سعيد محمد الكملي",
+      "vid": "sTkA8K6ILuM"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 10,
+  "transcribed": 15,
   "v": 2
 }

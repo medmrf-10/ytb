@@ -2,7 +2,7 @@
 
 - **إجمالي المشايخ:** 29 شيخاً
 - **إجمالي السلاسل المفرغة:** 396 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,823 درساً (160,435,740 حرفاً)
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,828 درساً (160,576,909 حرفاً)
 - **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,238 درساً
 
 ## 1. جدول المشايخ الإجمالي
@@ -31,7 +31,7 @@
 | 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
-| 23 | سعيد الكملي | `said-kamali` | 2 | 21 | 11 | [`said-kamali/`](./said-kamali/) |
+| 23 | سعيد الكملي | `said-kamali` | 2 | 26 | 11 | [`said-kamali/`](./said-kamali/) |
 | 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
@@ -558,11 +558,11 @@
 | [`s001`](./jamila-sheikh-ahmad/s001/) | مطهرة القلوب | 27 | 27 | 100.0% | 27 (100.0%) |
 
 ### سعيد الكملي (`said-kamali`)
-- إجمالي الدروس المفرغة: **21** درساً (المحاذاة: **11**) في **2** سلسلة.
+- إجمالي الدروس المفرغة: **26** درساً (المحاذاة: **11**) في **2** سلسلة.
 
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
-| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 10 | 371 | 2.7% | 0 (0.0%) |
+| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 15 | 371 | 4.0% | 0 (0.0%) |
 | [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
 
 ### أحمد عبد المنعم (`ahmed-abdelmonem`)
