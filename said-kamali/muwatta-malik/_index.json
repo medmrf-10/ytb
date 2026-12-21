@@ -1,8 +1,8 @@
 {
-  "aligned": 80,
-  "aligned_ratio": 0.9877,
+  "aligned": 85,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
-  "coverage": 0.2183,
+  "coverage": 0.2291,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -887,8 +887,8 @@
       "vid": "YwPtDwJj7g8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21256,
       "dur": 2382,
       "file": "086_0Uc7nI379GY.txt",
@@ -896,12 +896,56 @@
       "stem": "086_0Uc7nI379GY",
       "title": "شرح موطأ الإمام مالك الدرس 86 - سعيد محمد الكملي",
       "vid": "0Uc7nI379GY"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 22927,
+      "dur": 2497,
+      "file": "087_hMlEOTAEry4.txt",
+      "n": 87,
+      "stem": "087_hMlEOTAEry4",
+      "title": "شرح موطأ الإمام مالك الدرس 87 - سعيد محمد الكملي",
+      "vid": "hMlEOTAEry4"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 17224,
+      "dur": 1965,
+      "file": "088_A2lvZy0vq2Y.txt",
+      "n": 88,
+      "stem": "088_A2lvZy0vq2Y",
+      "title": "شرح موطأ الإمام مالك الدرس 88 - سعيد محمد الكملي",
+      "vid": "A2lvZy0vq2Y"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 24388,
+      "dur": 2600,
+      "file": "089_KYSAsXDrIjE.txt",
+      "n": 89,
+      "stem": "089_KYSAsXDrIjE",
+      "title": "شرح موطأ الإمام مالك الدرس 89 - سعيد محمد الكملي",
+      "vid": "KYSAsXDrIjE"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 21145,
+      "dur": 2422,
+      "file": "090_iTYmlqCwjPY.txt",
+      "n": 90,
+      "stem": "090_iTYmlqCwjPY",
+      "title": "شرح موطأ الإمام مالك الدرس 90 - سعيد محمد الكملي",
+      "vid": "iTYmlqCwjPY"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 81,
+  "transcribed": 85,
   "v": 2
 }
