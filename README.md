@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 383 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 6,621 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,195 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,204 درساً
 - **إجمالي الحجم النصي:** 156,987,398 حرفاً
 
 ---
@@ -37,7 +37,7 @@
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 20 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 21 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
+| 20 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
 | 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |

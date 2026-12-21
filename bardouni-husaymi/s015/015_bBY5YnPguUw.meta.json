@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:bBY5YnPguUw",
- "vid": "bBY5YnPguUw",
- "sheikh": "bardouni-husaymi",
- "row_id": "bardouni-husaymi--999",
- "n": 4,
- "n_src": "read",
- "title": "شرح البناني على السلم ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا",
- "title_src": "filename",
- "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
- "nh": "0eb078e813cf9bf46fcbe12add8f295820462ff0e9e9163dbd996b895a1f6db5",
- "chars": 16567,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/999/004_شرح البناني على السلم  ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/999/004_شرح البناني على السلم  ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا.txt",
-   "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:bBY5YnPguUw",
+  "vid": "bBY5YnPguUw",
+  "sheikh": "bardouni-husaymi",
+  "row_id": "bardouni-husaymi--999",
+  "n": 4,
+  "n_src": "read",
+  "title": "شرح البناني على السلم ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا",
+  "title_src": "filename",
+  "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
+  "nh": "0eb078e813cf9bf46fcbe12add8f295820462ff0e9e9163dbd996b895a1f6db5",
+  "chars": 16567,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/999/004_شرح البناني على السلم  ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/999/14.txt",
-   "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/999/004_شرح البناني على السلم  ｜ الدرس 15 ( أنواع الدلالة الوضعية-تتمة- ) ｜ الشيخ محمد ا.txt",
+      "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/999/14.txt",
+      "sha256": "ffe107cad3a50115b3e62a5b253eaa59c7d228b8e9e31856f081083eae614185",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.999,
+    "spoken_align_pct": 99.9,
+    "audio_span_pct": 99.93,
+    "words": 3086,
+    "aligned": 3083,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:28"
   }
- ],
- "variants": [],
- "also_in": []
 }
