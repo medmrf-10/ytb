@@ -1,8 +1,8 @@
 {
-  "aligned": 15,
-  "aligned_ratio": 0.2632,
+  "aligned": 30,
+  "aligned_ratio": 0.5,
   "category": "الحديث",
-  "coverage": 0.1536,
+  "coverage": 0.1617,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -282,8 +282,8 @@
       "vid": "pWTJOY2X-Z0"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 29653,
       "dur": 3133,
       "file": "026_14aoE5vJ-fg.txt",
@@ -293,8 +293,8 @@
       "vid": "14aoE5vJ-fg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25188,
       "dur": 2836,
       "file": "027_kP2VTsBtU1g.txt",
@@ -304,8 +304,8 @@
       "vid": "kP2VTsBtU1g"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26274,
       "dur": 2840,
       "file": "028_e-NS8uK9ZJQ.txt",
@@ -315,8 +315,8 @@
       "vid": "e-NS8uK9ZJQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26369,
       "dur": 2831,
       "file": "029_VRXJ46g0MbQ.txt",
@@ -326,8 +326,8 @@
       "vid": "VRXJ46g0MbQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26674,
       "dur": 2925,
       "file": "030_4SlE-xuiv6Q.txt",
@@ -337,8 +337,8 @@
       "vid": "4SlE-xuiv6Q"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26913,
       "dur": 2987,
       "file": "031_a4x2DepcblE.txt",
@@ -348,8 +348,8 @@
       "vid": "a4x2DepcblE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 24362,
       "dur": 2625,
       "file": "032_n8o0q0ONj4I.txt",
@@ -359,8 +359,8 @@
       "vid": "n8o0q0ONj4I"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 23411,
       "dur": 2618,
       "file": "033__SZOqFJBeeo.txt",
@@ -370,8 +370,8 @@
       "vid": "_SZOqFJBeeo"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 24771,
       "dur": 2755,
       "file": "034_simrisF6lKg.txt",
@@ -381,8 +381,8 @@
       "vid": "simrisF6lKg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25723,
       "dur": 2729,
       "file": "035_fbNbtTWzwsE.txt",
@@ -392,8 +392,8 @@
       "vid": "fbNbtTWzwsE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 19974,
       "dur": 2354,
       "file": "036_lipj5UT038s.txt",
@@ -403,8 +403,8 @@
       "vid": "lipj5UT038s"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 24068,
       "dur": 2734,
       "file": "038__WRmypeehwM.txt",
@@ -414,8 +414,8 @@
       "vid": "_WRmypeehwM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 22964,
       "dur": 2630,
       "file": "039_JyI7sROktz4.txt",
@@ -425,8 +425,8 @@
       "vid": "JyI7sROktz4"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 22188,
       "dur": 2686,
       "file": "040_VJOmHYeKG10.txt",
@@ -436,8 +436,8 @@
       "vid": "VJOmHYeKG10"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21338,
       "dur": 2401,
       "file": "042_ZFJkBqtaYA8.txt",
@@ -632,12 +632,45 @@
       "stem": "060_NF3M-sVDC4I",
       "title": "شرح موطأ الإمام مالك الدرس 60 - سعيد محمد الكملي",
       "vid": "NF3M-sVDC4I"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23128,
+      "dur": 2558,
+      "file": "061_SmCsutIxKc4.txt",
+      "n": 61,
+      "stem": "061_SmCsutIxKc4",
+      "title": "شرح موطأ الإمام مالك الدرس 61 - سعيد محمد الكملي",
+      "vid": "SmCsutIxKc4"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23254,
+      "dur": 2645,
+      "file": "062_tGO-2M2NQhk.txt",
+      "n": 62,
+      "stem": "062_tGO-2M2NQhk",
+      "title": "شرح موطأ الإمام مالك الدرس 62 - سعيد محمد الكملي",
+      "vid": "tGO-2M2NQhk"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 25643,
+      "dur": 2816,
+      "file": "063_-lhzv8QoMKY.txt",
+      "n": 63,
+      "stem": "063_-lhzv8QoMKY",
+      "title": "شرح موطأ الإمام مالك الدرس 63 - سعيد محمد الكملي",
+      "vid": "-lhzv8QoMKY"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 57,
+  "transcribed": 60,
   "v": 2
 }
