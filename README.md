@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,878 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 6,883 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 4,308 درساً
-- **إجمالي الحجم النصي:** 161,680,550 حرفاً
+- **إجمالي الحجم النصي:** 161,799,781 حرفاً
 
 ---
 
@@ -36,8 +36,8 @@
 | 16 | بن صايب | `bensaib` | 1 | 96 | 71 | [`bensaib/`](./bensaib/) |
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 20 | سعيد الكملي | `said-kamali` | 2 | 53 | 11 | [`said-kamali/`](./said-kamali/) |
+| 19 | سعيد الكملي | `said-kamali` | 2 | 58 | 11 | [`said-kamali/`](./said-kamali/) |
+| 20 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
