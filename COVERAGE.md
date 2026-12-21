@@ -1,9 +1,9 @@
 # تقرير تغطية التفريغ والمحاذاة — مستودع `ytb`
 
 - **إجمالي المشايخ:** 29 شيخاً
-- **إجمالي السلاسل المفرغة:** 383 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,622 درساً (157,010,059 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,205 درساً
+- **إجمالي السلاسل المفرغة:** 366 سلسلة
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,395 درساً (150,557,154 حرفاً)
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,017 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -20,20 +20,20 @@
 | 9 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 10 | مولود السريري | `mouloud-sariri` | 17 | 265 | 106 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 11 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
-| 12 | علي محمود العمري | `ali-mahmoud-alomari` | 18 | 241 | 202 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
-| 13 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 14 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 15 | سعيد الكملي | `said-kamali` | 2 | 98 | 98 | [`said-kamali/`](./said-kamali/) |
-| 16 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 20 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
-| 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
-| 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
+| 12 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 13 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 14 | سعيد الكملي | `said-kamali` | 2 | 98 | 98 | [`said-kamali/`](./said-kamali/) |
+| 15 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 17 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
+| 19 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
+| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
+| 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
+| 23 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
+| 24 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
+| 25 | علي محمود العمري | `ali-mahmoud-alomari` | 1 | 14 | 14 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
 | 27 | محمد بومعراف | `Boumaraf` | 1 | 3 | 0 | [`Boumaraf/`](./Boumaraf/) |
 | 28 | دروس غير منسوبة | `unattributed` | 1 | 1 | 0 | [`unattributed/`](./unattributed/) |
@@ -403,30 +403,6 @@
 | [`sharh_miftah_wusool`](./daddo/sharh_miftah_wusool/) | شرح كتاب «مفتاح الوصول إلى بناء الفروع على الأصول» للتلمساني (الدروس ١ - ١٩) | 16 | 25 | 64.0% | 7 (43.8%) |
 | [`sharh_waraqat`](./daddo/sharh_waraqat/) | شرح «متن الورقات» في أصول الفقه لإمام الحرمين الجويني (الدروس ١ - ١١) | 11 | 11 | 100.0% | 11 (100.0%) |
 
-### علي محمود العمري (`ali-mahmoud-alomari`)
-- إجمالي الدروس المفرغة: **241** درساً (المحاذاة: **202**) في **18** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`s001`](./ali-mahmoud-alomari/s001/) | شرح كتاب الاقتصاد في الاعتقاد للإمام الغزالي | 46 | 46 | 100.0% | 46 (100.0%) |
-| [`s002`](./ali-mahmoud-alomari/s002/) | شرح كتاب شرح أم البراهين للإمام السنوسي (الشرح المطوّل) | 24 | 24 | 100.0% | 24 (100.0%) |
-| [`s003`](./ali-mahmoud-alomari/s003/) | شرح كتاب أم البراهين للإمام السنوسي (الدورة الثانية) | 14 | 14 | 100.0% | 0 (0.0%) |
-| [`s004`](./ali-mahmoud-alomari/s004/) | مقدمة شرح العقائد النسفية للتفتازاني | 13 | 13 | 100.0% | 13 (100.0%) |
-| [`s005`](./ali-mahmoud-alomari/s005/) | شرح الرسالة القشيرية (قسم اعتقاد القوم) | 4 | 4 | 100.0% | 4 (100.0%) |
-| [`s006`](./ali-mahmoud-alomari/s006/) | شرح المنهاج في شعب الإيمان للحليمي | 4 | 4 | 100.0% | 0 (0.0%) |
-| [`s007`](./ali-mahmoud-alomari/s007/) | شرح رسالة آداب سلوك المريد للإمام الحداد | 16 | 16 | 100.0% | 16 (100.0%) |
-| [`s008`](./ali-mahmoud-alomari/s008/) | شرح قواعد التصوف وشواهد التعرف للشيخ أحمد زروق | 2 | 2 | 100.0% | 0 (0.0%) |
-| [`s009`](./ali-mahmoud-alomari/s009/) | إيضاح المبهم من معاني السلم المنورق للدمنهوري | 14 | 14 | 100.0% | 14 (100.0%) |
-| [`s010`](./ali-mahmoud-alomari/s010/) | مغني الطلاب شرح متن إيساغوجي في المنطق | 28 | 28 | 100.0% | 28 (100.0%) |
-| [`s011`](./ali-mahmoud-alomari/s011/) | شرح الحسام الكاتي على متن إيساغوجي في المنطق | 32 | 32 | 100.0% | 32 (100.0%) |
-| [`s012`](./ali-mahmoud-alomari/s012/) | شرح معيار العلم للإمام الغزالي (مباحث الوجود) | 2 | 2 | 100.0% | 0 (0.0%) |
-| [`s013`](./ali-mahmoud-alomari/s013/) | دروس في الفلسفة الحديثة | 10 | 10 | 100.0% | 10 (100.0%) |
-| [`s014`](./ali-mahmoud-alomari/s014/) | محاضرات في فلسفة الدين | 4 | 4 | 100.0% | 4 (100.0%) |
-| [`s015`](./ali-mahmoud-alomari/s015/) | محاضرات في الفلسفة المعاصرة: العلاقة بين الدين والعلم | 2 | 2 | 100.0% | 2 (100.0%) |
-| [`s016`](./ali-mahmoud-alomari/s016/) | محاضرات وندوات في علم الكلام والفكر الحديث | 6 | 6 | 100.0% | 6 (100.0%) |
-| [`s017`](./ali-mahmoud-alomari/s017/) | لقاءات علمية ومناقشات | 3 | 3 | 100.0% | 3 (100.0%) |
-| [`s018`](./ali-mahmoud-alomari/s018/) | مقتطفات من دروس أم البراهين وفوائد كلامية | 17 | 20 | 85.0% | 0 (0.0%) |
-
 ### علي هاني العقرباوي (`ali-hani-aqrabawi`)
 - إجمالي الدروس المفرغة: **197** درساً (المحاذاة: **150**) في **14** سلسلة.
 
@@ -567,6 +543,13 @@
 | [`aouni-ibada`](./hatem-alaouni/aouni-ibada/) | العبادة في القرآن | 6 | 6 | 100.0% | 0 (0.0%) |
 | [`aouni-jabir`](./hatem-alaouni/aouni-jabir/) | قصة سيدنا جابر | 8 | 8 | 100.0% | 0 (0.0%) |
 | [`aouni-mousiqa`](./hatem-alaouni/aouni-mousiqa/) | الموسيقى والغناء في القرآن | 5 | 5 | 100.0% | 0 (0.0%) |
+
+### علي محمود العمري (`ali-mahmoud-alomari`)
+- إجمالي الدروس المفرغة: **14** درساً (المحاذاة: **14**) في **1** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`s003`](./ali-mahmoud-alomari/s003/) | شرح كتاب أم البراهين للإمام السنوسي (الدورة الثانية) | 14 | 14 | 100.0% | 14 (100.0%) |
 
 ### bilal-aji (`bilal-aji`)
 - إجمالي الدروس المفرغة: **6** درساً (المحاذاة: **0**) في **1** سلسلة.

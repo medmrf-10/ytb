@@ -1,43 +1,56 @@
 {
- "v": 1,
- "lid": "yt:AvUqdAhClNQ",
- "vid": "AvUqdAhClNQ",
- "sheikh": "ali-mahmoud-alomari",
- "row_id": "ali-mahmoud-alomari--alamri-barahin-kitab",
- "n": 14,
- "n_src": "trfile",
- "title": "الدرس الرابع عشر كتاب أم البراهين",
- "title_src": "yt_titles",
- "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
- "nh": "3e069237b7b97c077fb6b5ccd117b14640d6600070adb4eae2e6d975601eb8ca",
- "chars": 46187,
- "quality": "ok",
- "winner": {
-  "store": "irth",
-  "path": "irth/content/tube/alamriBarahinKitab-014/transcript.txt",
-  "commit_ts": 1791601929,
-  "head": "e35ede5"
- },
- "sources": [
-  {
-   "store": "irth",
-   "path": "irth/content/tube/alamriBarahinKitab-014/transcript.txt",
-   "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:AvUqdAhClNQ",
+  "vid": "AvUqdAhClNQ",
+  "sheikh": "ali-mahmoud-alomari",
+  "row_id": "ali-mahmoud-alomari--alamri-barahin-kitab",
+  "n": 14,
+  "n_src": "trfile",
+  "title": "الدرس الرابع عشر كتاب أم البراهين",
+  "title_src": "yt_titles",
+  "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
+  "nh": "3e069237b7b97c077fb6b5ccd117b14640d6600070adb4eae2e6d975601eb8ca",
+  "chars": 46187,
+  "quality": "ok",
+  "winner": {
+    "store": "irth",
+    "path": "irth/content/tube/alamriBarahinKitab-014/transcript.txt",
+    "commit_ts": 1791601929,
+    "head": "e35ede5"
   },
-  {
-   "store": "hw-tr",
-   "path": "hawshat/transcripts/alamri/barahin-kitab/barahin-kitab-14_AlAmri.txt",
-   "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
-   "rel": "identical"
-  },
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/alamri-barahin-kitab/14.txt",
-   "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "irth",
+      "path": "irth/content/tube/alamriBarahinKitab-014/transcript.txt",
+      "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
+      "rel": "identical"
+    },
+    {
+      "store": "hw-tr",
+      "path": "hawshat/transcripts/alamri/barahin-kitab/barahin-kitab-14_AlAmri.txt",
+      "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
+      "rel": "identical"
+    },
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/alamri-barahin-kitab/14.txt",
+      "sha256": "6852c941ed42ef7ef0e4207a0d2030e29599fa97b3567122c736261a84745a37",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9992,
+    "spoken_align_pct": 99.92,
+    "audio_span_pct": 99.93,
+    "words": 8532,
+    "aligned": 8517,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:46"
   }
- ],
- "variants": [],
- "also_in": []
 }
