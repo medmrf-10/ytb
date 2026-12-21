@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 6,878 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,293 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,308 درساً
 - **إجمالي الحجم النصي:** 161,680,550 حرفاً
 
 ---
@@ -33,7 +33,7 @@
 | 13 | علي محمود العمري | `ali-mahmoud-alomari` | 18 | 241 | 202 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
 | 14 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 15 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 16 | بن صايب | `bensaib` | 1 | 96 | 56 | [`bensaib/`](./bensaib/) |
+| 16 | بن صايب | `bensaib` | 1 | 96 | 71 | [`bensaib/`](./bensaib/) |
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
