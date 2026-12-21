@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:TZwYj8BbzXQ",
- "vid": "TZwYj8BbzXQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 3,
- "n_src": "read",
- "title": "خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري",
- "title_src": "filename",
- "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
- "nh": "9b3ca5602ce0eb73071f7e12f64079578db9932ecb7b0da754cc8d4920981878",
- "chars": 14066,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/003_خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/003_خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري.txt",
-   "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:TZwYj8BbzXQ",
+  "vid": "TZwYj8BbzXQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 3,
+  "n_src": "read",
+  "title": "خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري",
+  "title_src": "filename",
+  "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
+  "nh": "9b3ca5602ce0eb73071f7e12f64079578db9932ecb7b0da754cc8d4920981878",
+  "chars": 14066,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/003_خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/2.txt",
-   "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/003_خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري.txt",
+      "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/2.txt",
+      "sha256": "81a503cc9c86717494a359a830ecb71f12279800c0557f613659f1394ba03c8e",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.65,
+    "words": 2626,
+    "aligned": 2623,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:51"
   }
- ],
- "variants": [],
- "also_in": []
 }

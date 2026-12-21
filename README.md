@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 366 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,399 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,019 درساً
-- **إجمالي الحجم النصي:** 150,650,638 حرفاً
+- **السلاسل المفرّغة:** 351 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 6,272 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,928 درساً
+- **إجمالي الحجم النصي:** 147,192,400 حرفاً
 
 ---
 
@@ -27,9 +27,9 @@
 | 7 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 8 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 170 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 9 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 10 | مولود السريري | `mouloud-sariri` | 17 | 265 | 106 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
-| 12 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 10 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
+| 11 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 12 | مولود السريري | `mouloud-sariri` | 2 | 138 | 15 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 13 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 14 | سعيد الكملي | `said-kamali` | 2 | 102 | 100 | [`said-kamali/`](./said-kamali/) |
 | 15 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |

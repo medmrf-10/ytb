@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:0hufSAm6sc4",
- "vid": "0hufSAm6sc4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 14,
- "n_src": "read",
- "title": "خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
- "nh": "de884f1dc554e3030ce6a9150725788421936464e12765e4b37536f73721e9d5",
- "chars": 13971,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/014_خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/014_خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري.txt",
-   "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:0hufSAm6sc4",
+  "vid": "0hufSAm6sc4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 14,
+  "n_src": "read",
+  "title": "خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
+  "nh": "de884f1dc554e3030ce6a9150725788421936464e12765e4b37536f73721e9d5",
+  "chars": 13971,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/014_خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/13.txt",
-   "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/014_خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري.txt",
+      "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/13.txt",
+      "sha256": "73038f302c5591b366f1b6f1e9ed20942d0145e612ac695ae3817d74b5779d55",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9981,
+    "spoken_align_pct": 99.81,
+    "audio_span_pct": 99.64,
+    "words": 2633,
+    "aligned": 2628,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:55"
   }
- ],
- "variants": [],
- "also_in": []
 }

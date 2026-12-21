@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:iBkH1W_W-sw",
- "vid": "iBkH1W_W-sw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 7,
- "n_src": "read",
- "title": "خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
- "nh": "a6f524a75775c15f8f0b5135fdc2febc662c9b74eba0da6428436a833f7a92a3",
- "chars": 9549,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/007_خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/007_خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري.txt",
-   "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:iBkH1W_W-sw",
+  "vid": "iBkH1W_W-sw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 7,
+  "n_src": "read",
+  "title": "خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
+  "nh": "a6f524a75775c15f8f0b5135fdc2febc662c9b74eba0da6428436a833f7a92a3",
+  "chars": 9549,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/007_خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/6.txt",
-   "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/007_خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري.txt",
+      "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/6.txt",
+      "sha256": "2a1857e2a71f746ba928facf76c598721b443f396a2bd89ac2bac3b09fbc499b",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.54,
+    "words": 1804,
+    "aligned": 1804,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:53"
   }
- ],
- "variants": [],
- "also_in": []
 }
