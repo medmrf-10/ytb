@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:_Jff25iSF5k",
- "vid": "_Jff25iSF5k",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 45,
- "n_src": "read",
- "title": "الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
- "nh": "a136cdb3ef36446c0e8c1cac75017a2678aab513a331094b92e4f0c3ff6b3b6b",
- "chars": 9343,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/045_الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/045_الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:_Jff25iSF5k",
+  "vid": "_Jff25iSF5k",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 45,
+  "n_src": "read",
+  "title": "الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
+  "nh": "a136cdb3ef36446c0e8c1cac75017a2678aab513a331094b92e4f0c3ff6b3b6b",
+  "chars": 9343,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/045_الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/44.txt",
-   "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/045_الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/44.txt",
+      "sha256": "19b3b19efa2ff0c696462b159fdec71c5a81cab91f4b14b8bd12e1205735a993",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9988,
+    "spoken_align_pct": 99.88,
+    "audio_span_pct": 99.6,
+    "words": 1724,
+    "aligned": 1722,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:07"
   }
- ],
- "variants": [],
- "also_in": []
 }

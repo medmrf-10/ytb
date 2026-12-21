@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:rWs8EXz43WU",
- "vid": "rWs8EXz43WU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 43,
- "n_src": "read",
- "title": "خطب منبرية： حدود الإحسان بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
- "nh": "59f6c5a28c9632b60db221d7c386eddd57ae2cb2117e156277e204ebf386b9e7",
- "chars": 11460,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/043_خطب منبرية： حدود الإحسان  بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/043_خطب منبرية： حدود الإحسان  بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:rWs8EXz43WU",
+  "vid": "rWs8EXz43WU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 43,
+  "n_src": "read",
+  "title": "خطب منبرية： حدود الإحسان بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
+  "nh": "59f6c5a28c9632b60db221d7c386eddd57ae2cb2117e156277e204ebf386b9e7",
+  "chars": 11460,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/043_خطب منبرية： حدود الإحسان  بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/42.txt",
-   "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/043_خطب منبرية： حدود الإحسان  بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/42.txt",
+      "sha256": "dcc4e5e783c2c7d2065a792a52d2405c272a57bd180ddc63a088ff9c4bbf96d2",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.67,
+    "words": 2187,
+    "aligned": 2185,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:06"
   }
- ],
- "variants": [],
- "also_in": []
 }
