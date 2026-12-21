@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:Tu-U4BS69jU",
- "vid": "Tu-U4BS69jU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 17,
- "n_src": "read",
- "title": "خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
- "nh": "dbbafb5f732acf340f093f6c5ef668e684c8f45a1e6bf8d181baf9ba3a640af4",
- "chars": 11893,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/017_خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/017_خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري.txt",
-   "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:Tu-U4BS69jU",
+  "vid": "Tu-U4BS69jU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 17,
+  "n_src": "read",
+  "title": "خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
+  "nh": "dbbafb5f732acf340f093f6c5ef668e684c8f45a1e6bf8d181baf9ba3a640af4",
+  "chars": 11893,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/017_خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/16.txt",
-   "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/017_خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري.txt",
+      "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/16.txt",
+      "sha256": "1b659126d0c30c6f287a124b54dcfec2e2d58a83a0a870f486aa2d4d8f0bf235",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9996,
+    "spoken_align_pct": 99.96,
+    "audio_span_pct": 99.55,
+    "words": 2278,
+    "aligned": 2277,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:56"
   }
- ],
- "variants": [],
- "also_in": []
 }
