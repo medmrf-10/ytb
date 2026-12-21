@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 329 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 5,856 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,859 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,861 درساً
 - **إجمالي الحجم النصي:** 142,395,450 حرفاً
 
 ---
@@ -30,7 +30,7 @@
 | 10 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 13 | سعيد الكملي | `said-kamali` | 2 | 112 | 110 | [`said-kamali/`](./said-kamali/) |
+| 13 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
