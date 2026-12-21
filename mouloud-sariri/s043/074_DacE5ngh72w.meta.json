@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:DacE5ngh72w",
- "vid": "DacE5ngh72w",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 75,
- "n_src": "read",
- "title": "خطب منبرية： مراقبة النفس من آفة اللسان ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
- "nh": "b346a22a4111b221dd61f165199a72c82b94b5dd425007af4241b88100cea391",
- "chars": 8702,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/075_خطب منبرية： مراقبة النفس من آفة اللسان  ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/075_خطب منبرية： مراقبة النفس من آفة اللسان  ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:DacE5ngh72w",
+  "vid": "DacE5ngh72w",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 75,
+  "n_src": "read",
+  "title": "خطب منبرية： مراقبة النفس من آفة اللسان ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
+  "nh": "b346a22a4111b221dd61f165199a72c82b94b5dd425007af4241b88100cea391",
+  "chars": 8702,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/075_خطب منبرية： مراقبة النفس من آفة اللسان  ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/74.txt",
-   "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/075_خطب منبرية： مراقبة النفس من آفة اللسان  ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/74.txt",
+      "sha256": "03cc3705d2023316eb6baf82a260ccf7a6664b9ec7feddfe60894a328b238f75",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.35,
+    "words": 1656,
+    "aligned": 1655,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:18"
   }
- ],
- "variants": [],
- "also_in": []
 }

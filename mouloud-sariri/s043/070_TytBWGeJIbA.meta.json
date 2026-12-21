@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:TytBWGeJIbA",
- "vid": "TytBWGeJIbA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 71,
- "n_src": "read",
- "title": "خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
- "nh": "4da905b2da66f1b833612bb5f334a45f85be044795454ad9837c6dcc01e1440e",
- "chars": 10545,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/071_خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/071_خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:TytBWGeJIbA",
+  "vid": "TytBWGeJIbA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 71,
+  "n_src": "read",
+  "title": "خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
+  "nh": "4da905b2da66f1b833612bb5f334a45f85be044795454ad9837c6dcc01e1440e",
+  "chars": 10545,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/071_خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/70.txt",
-   "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/071_خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/70.txt",
+      "sha256": "a684eff95e873d5384a2a98d25787beca595f4e5eea4ce75f2be5ed923ece438",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.45,
+    "words": 1949,
+    "aligned": 1949,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:17"
   }
- ],
- "variants": [],
- "also_in": []
 }
