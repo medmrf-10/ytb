@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:1R45ERYqQOY",
- "vid": "1R45ERYqQOY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 52,
- "n_src": "read",
- "title": "خطب منبرية： تقديس اسم الله ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
- "nh": "25bbc55a265e6b72f701b6d4f736c27538343512850f03405fc638d53ef85fb1",
- "chars": 11519,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/052_خطب منبرية： تقديس اسم الله  ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/052_خطب منبرية： تقديس اسم الله  ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:1R45ERYqQOY",
+  "vid": "1R45ERYqQOY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 52,
+  "n_src": "read",
+  "title": "خطب منبرية： تقديس اسم الله ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
+  "nh": "25bbc55a265e6b72f701b6d4f736c27538343512850f03405fc638d53ef85fb1",
+  "chars": 11519,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/052_خطب منبرية： تقديس اسم الله  ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/51.txt",
-   "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/052_خطب منبرية： تقديس اسم الله  ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/51.txt",
+      "sha256": "8d23120ac46800135c18e54fb40ce2da002e53c29dd3a78cb6eaf26bfc333297",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.8,
+    "words": 2197,
+    "aligned": 2197,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:10"
   }
- ],
- "variants": [],
- "also_in": []
 }

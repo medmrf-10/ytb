@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:kHKg-7RNAjY",
- "vid": "kHKg-7RNAjY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 55,
- "n_src": "read",
- "title": "خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
- "nh": "852be3f696e4ea9769c872b922d7fc488e32305b8780038a1d12111c56a76880",
- "chars": 9190,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/055_خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/055_خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:kHKg-7RNAjY",
+  "vid": "kHKg-7RNAjY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 55,
+  "n_src": "read",
+  "title": "خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
+  "nh": "852be3f696e4ea9769c872b922d7fc488e32305b8780038a1d12111c56a76880",
+  "chars": 9190,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/055_خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/54.txt",
-   "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/055_خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/54.txt",
+      "sha256": "0564d8315a47e94d20a4b2c91897ce28420b85641d67fd3e48f994a90f65ab31",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.61,
+    "words": 1724,
+    "aligned": 1723,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:11"
   }
- ],
- "variants": [],
- "also_in": []
 }

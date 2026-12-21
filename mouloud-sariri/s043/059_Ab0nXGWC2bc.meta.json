@@ -1,37 +1,50 @@
 {
- "v": 1,
- "lid": "yt:Ab0nXGWC2bc",
- "vid": "Ab0nXGWC2bc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--55",
- "n": 60,
- "n_src": "read",
- "title": "خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري",
- "title_src": "filename",
- "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
- "nh": "06a6ef798830d66456c5404329a2acdd5e5fb4eb37be7bf3561a71559d1f8d17",
- "chars": 8758,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/55/060_خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/55/060_خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري.txt",
-   "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:Ab0nXGWC2bc",
+  "vid": "Ab0nXGWC2bc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--55",
+  "n": 60,
+  "n_src": "read",
+  "title": "خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري",
+  "title_src": "filename",
+  "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
+  "nh": "06a6ef798830d66456c5404329a2acdd5e5fb4eb37be7bf3561a71559d1f8d17",
+  "chars": 8758,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/55/060_خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/55/59.txt",
-   "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/55/060_خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري.txt",
+      "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/55/59.txt",
+      "sha256": "3056a86ca12829a20d355f223a4c99b380c8aa92034f89ab78c738d3ed08cd6e",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.52,
+    "words": 1668,
+    "aligned": 1668,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 00:13"
   }
- ],
- "variants": [],
- "also_in": []
 }
