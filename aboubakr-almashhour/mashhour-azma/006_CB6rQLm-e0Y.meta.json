@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:CB6rQLm-e0Y",
- "vid": "CB6rQLm-e0Y",
- "sheikh": "aboubakr-almashhour",
- "row_id": "aboubakr-almashhour--mashhour-azma",
- "n": 6,
- "n_src": "read",
- "title": "الحبيب أبوبكر المشهور | برنامج أزمة عصر الحلقة السادسة | أزمة التعليم ➀",
- "title_src": "yt_titles",
- "sha256": "d1b416b2286740212e58af95c475d87ff1ac697b2e54455f965c04b49ee8dfe7",
- "nh": "8e8b28c54be250ff566aff46d023293d9604da954ee5b27eceac5767d7f51463",
- "chars": 2713,
- "quality": "ok",
- "winner": {
-  "store": "hw-tr",
-  "path": "hawshat/transcripts/mashhour/azma/NA_CB6rQLm-e0Y.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-tr",
-   "path": "hawshat/transcripts/mashhour/azma/NA_CB6rQLm-e0Y.txt",
-   "sha256": "d1b416b2286740212e58af95c475d87ff1ac697b2e54455f965c04b49ee8dfe7",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:CB6rQLm-e0Y",
+  "vid": "CB6rQLm-e0Y",
+  "sheikh": "aboubakr-almashhour",
+  "row_id": "aboubakr-almashhour--mashhour-azma",
+  "n": 6,
+  "n_src": "read",
+  "title": "الحبيب أبوبكر المشهور | برنامج أزمة عصر الحلقة السادسة | أزمة التعليم ➀",
+  "title_src": "yt_titles",
+  "sha256": "d1b416b2286740212e58af95c475d87ff1ac697b2e54455f965c04b49ee8dfe7",
+  "nh": "8e8b28c54be250ff566aff46d023293d9604da954ee5b27eceac5767d7f51463",
+  "chars": 2713,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-tr",
+    "path": "hawshat/transcripts/mashhour/azma/NA_CB6rQLm-e0Y.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-tr",
+      "path": "hawshat/transcripts/mashhour/azma/NA_CB6rQLm-e0Y.txt",
+      "sha256": "d1b416b2286740212e58af95c475d87ff1ac697b2e54455f965c04b49ee8dfe7",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.6,
+    "words": 492,
+    "aligned": 492,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 20:14"
   }
- ],
- "variants": [],
- "also_in": []
 }
