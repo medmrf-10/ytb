@@ -3,7 +3,7 @@
 - **إجمالي المشايخ:** 29 شيخاً
 - **إجمالي السلاسل المفرغة:** 396 سلسلة
 - **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,848 درساً (160,974,141 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,249 درساً
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,250 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -26,7 +26,7 @@
 | 15 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 17 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 18 | بن صايب | `bensaib` | 1 | 88 | 12 | [`bensaib/`](./bensaib/) |
+| 18 | بن صايب | `bensaib` | 1 | 88 | 13 | [`bensaib/`](./bensaib/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
@@ -518,11 +518,11 @@
 | [`fadel-juz30`](./fadhel-sulaiman/fadel-juz30/) | تدبر سور الجزء الثلاثين | 47 | 47 | 100.0% | 0 (0.0%) |
 
 ### بن صايب (`bensaib`)
-- إجمالي الدروس المفرغة: **88** درساً (المحاذاة: **12**) في **1** سلسلة.
+- إجمالي الدروس المفرغة: **88** درساً (المحاذاة: **13**) في **1** سلسلة.
 
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
-| [`binsayib-akhadari`](./bensaib/binsayib-akhadari/) | شرح الأخضري | 88 | 96 | 91.7% | 12 (13.6%) |
+| [`binsayib-akhadari`](./bensaib/binsayib-akhadari/) | شرح الأخضري | 88 | 96 | 91.7% | 13 (14.8%) |
 
 ### سيف العصري (`saif-alasri`)
 - إجمالي الدروس المفرغة: **56** درساً (المحاذاة: **0**) في **1** سلسلة.
