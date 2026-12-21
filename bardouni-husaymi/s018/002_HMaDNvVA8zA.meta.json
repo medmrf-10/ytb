@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:HMaDNvVA8zA",
- "vid": "HMaDNvVA8zA",
- "sheikh": "bardouni-husaymi",
- "row_id": "bardouni-husaymi--997",
- "n": 2,
- "n_src": "read",
- "title": "شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي",
- "title_src": "filename",
- "sha256": "9b0cbb59fe673988f7fdf3a6646d50c747daeaf0f815205114456451e68d1f93",
- "nh": "a304b85ed6711fc625585d7fdd46cceca9bffc0220fe9062b658d4932c4679d8",
- "chars": 10325,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/997/002_شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/997/002_شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي.txt",
-   "sha256": "9b0cbb59fe673988f7fdf3a6646d50c747daeaf0f815205114456451e68d1f93",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:HMaDNvVA8zA",
+  "vid": "HMaDNvVA8zA",
+  "sheikh": "bardouni-husaymi",
+  "row_id": "bardouni-husaymi--997",
+  "n": 2,
+  "n_src": "read",
+  "title": "شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي",
+  "title_src": "filename",
+  "sha256": "9b0cbb59fe673988f7fdf3a6646d50c747daeaf0f815205114456451e68d1f93",
+  "nh": "a304b85ed6711fc625585d7fdd46cceca9bffc0220fe9062b658d4932c4679d8",
+  "chars": 10325,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/997/002_شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
+  },
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/997/002_شرح الحكم العطائية ｜ الدرس 2 ｜ الشيخ محمدالبردوني الحسيمي.txt",
+      "sha256": "9b0cbb59fe673988f7fdf3a6646d50c747daeaf0f815205114456451e68d1f93",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.71,
+    "words": 1834,
+    "aligned": 1834,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:13"
   }
- ],
- "variants": [],
- "also_in": []
 }

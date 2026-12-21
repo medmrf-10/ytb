@@ -1,46 +1,59 @@
 {
- "v": 1,
- "lid": "yt:SJffj3xM0iE",
- "vid": "SJffj3xM0iE",
- "sheikh": "bardouni-husaymi",
- "row_id": "bardouni-husaymi--997",
- "n": 11,
- "n_src": "read",
- "title": "شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي",
- "title_src": "filename",
- "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
- "nh": "f849e87add8799f19aaeace53a13c5b963b535253c1dce1cd91bbf5d7b643423",
- "chars": 9040,
- "quality": "ok",
- "winner": {
-  "store": "des-mut",
-  "path": "des/mutalaa/data/txt/997/011_شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي.txt",
-  "commit_ts": 1791881885,
-  "head": "d659a83"
- },
- "sources": [
-  {
-   "store": "des-mut",
-   "path": "des/mutalaa/data/txt/997/011_شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي.txt",
-   "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:SJffj3xM0iE",
+  "vid": "SJffj3xM0iE",
+  "sheikh": "bardouni-husaymi",
+  "row_id": "bardouni-husaymi--997",
+  "n": 11,
+  "n_src": "read",
+  "title": "شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي",
+  "title_src": "filename",
+  "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
+  "nh": "f849e87add8799f19aaeace53a13c5b963b535253c1dce1cd91bbf5d7b643423",
+  "chars": 9040,
+  "quality": "ok",
+  "winner": {
+    "store": "des-mut",
+    "path": "des/mutalaa/data/txt/997/011_شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي.txt",
+    "commit_ts": 1791881885,
+    "head": "d659a83"
   },
-  {
-   "store": "hw-tr",
-   "path": "hawshat/transcripts/gomaa/hikam-azhar/10.txt",
-   "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
-   "rel": "identical"
-  },
-  {
-   "store": "des-dur",
-   "path": "des/durus/transcripts/871/10.txt",
-   "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
-   "rel": "identical"
+  "sources": [
+    {
+      "store": "des-mut",
+      "path": "des/mutalaa/data/txt/997/011_شرح الحكم العطائية ｜ الدرس 11 ｜ الشيخ محمد البردوني الحسيمي.txt",
+      "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
+      "rel": "identical"
+    },
+    {
+      "store": "hw-tr",
+      "path": "hawshat/transcripts/gomaa/hikam-azhar/10.txt",
+      "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
+      "rel": "identical"
+    },
+    {
+      "store": "des-dur",
+      "path": "des/durus/transcripts/871/10.txt",
+      "sha256": "26d893bbaabe22d8b6ff3636bb60a73f8e6ff87db17093741dc4e41f58291e1e",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [
+    "ali-gomaa--871",
+    "ali-gomaa--gomaa-hikam-azhar"
+  ],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9951,
+    "spoken_align_pct": 99.51,
+    "audio_span_pct": 99.64,
+    "words": 1632,
+    "aligned": 1624,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-21 23:16"
   }
- ],
- "variants": [],
- "also_in": [
-  "ali-gomaa--871",
-  "ali-gomaa--gomaa-hikam-azhar"
- ]
 }
