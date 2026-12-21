@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,856 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 6,868 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 4,271 درساً
-- **إجمالي الحجم النصي:** 161,135,319 حرفاً
+- **إجمالي الحجم النصي:** 161,449,464 حرفاً
 
 ---
 
@@ -37,9 +37,9 @@
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 22 | سعيد الكملي | `said-kamali` | 2 | 31 | 11 | [`said-kamali/`](./said-kamali/) |
+| 20 | سعيد الكملي | `said-kamali` | 2 | 43 | 11 | [`said-kamali/`](./said-kamali/) |
+| 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |

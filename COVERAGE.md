@@ -2,7 +2,7 @@
 
 - **إجمالي المشايخ:** 29 شيخاً
 - **إجمالي السلاسل المفرغة:** 396 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,856 درساً (161,135,319 حرفاً)
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,868 درساً (161,449,464 حرفاً)
 - **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,271 درساً
 
 ## 1. جدول المشايخ الإجمالي
@@ -28,9 +28,9 @@
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 22 | سعيد الكملي | `said-kamali` | 2 | 31 | 11 | [`said-kamali/`](./said-kamali/) |
+| 20 | سعيد الكملي | `said-kamali` | 2 | 43 | 11 | [`said-kamali/`](./said-kamali/) |
+| 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
@@ -531,6 +531,14 @@
 |---|---|---:|---:|---:|---:|
 | [`alasri-arbaa`](./saif-alasri/alasri-arbaa/) | لقاء الأربعاء | 56 | 56 | 100.0% | 0 (0.0%) |
 
+### سعيد الكملي (`said-kamali`)
+- إجمالي الدروس المفرغة: **43** درساً (المحاذاة: **11**) في **2** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 32 | 371 | 8.6% | 0 (0.0%) |
+| [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
+
 ### أبو بكر المشهور (`aboubakr-almashhour`)
 - إجمالي الدروس المفرغة: **39** درساً (المحاذاة: **0**) في **6** سلسلة.
 
@@ -549,14 +557,6 @@
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
 | [`abdelwahid-tawassul`](./muhammad-abdelwahid-hanbali/abdelwahid-tawassul/) | التوسل والاستغاثة عند الحنابلة | 38 | 38 | 100.0% | 0 (0.0%) |
-
-### سعيد الكملي (`said-kamali`)
-- إجمالي الدروس المفرغة: **31** درساً (المحاذاة: **11**) في **2** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 20 | 371 | 5.4% | 0 (0.0%) |
-| [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
 
 ### الشيخة جميلة الشيخ أحمد (`jamila-sheikh-ahmad`)
 - إجمالي الدروس المفرغة: **27** درساً (المحاذاة: **27**) في **1** سلسلة.
