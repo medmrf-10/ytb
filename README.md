@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 6,888 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,323 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,333 درساً
 - **إجمالي الحجم النصي:** 161,910,923 حرفاً
 
 ---
@@ -33,7 +33,7 @@
 | 13 | علي محمود العمري | `ali-mahmoud-alomari` | 18 | 241 | 202 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
 | 14 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 15 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 16 | بن صايب | `bensaib` | 1 | 96 | 86 | [`bensaib/`](./bensaib/) |
+| 16 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سعيد الكملي | `said-kamali` | 2 | 63 | 11 | [`said-kamali/`](./said-kamali/) |
