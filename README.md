@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 395 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,804 درساً
+- **السلاسل المفرّغة:** 396 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 6,809 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 4,237 درساً
-- **إجمالي الحجم النصي:** 160,010,789 حرفاً
+- **إجمالي الحجم النصي:** 160,149,217 حرفاً
 
 ---
 
@@ -42,7 +42,7 @@
 | 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 23 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 24 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
-| 25 | سعيد الكملي | `said-kamali` | 1 | 11 | 11 | [`said-kamali/`](./said-kamali/) |
+| 25 | سعيد الكملي | `said-kamali` | 2 | 16 | 11 | [`said-kamali/`](./said-kamali/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
 | 27 | محمد بومعراف | `Boumaraf` | 1 | 3 | 0 | [`Boumaraf/`](./Boumaraf/) |
 | 28 | دروس غير منسوبة | `unattributed` | 1 | 1 | 0 | [`unattributed/`](./unattributed/) |

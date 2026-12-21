@@ -5694,13 +5694,27 @@
     },
     {
       "aligned": 11,
-      "chars": 89515,
-      "lessons": 11,
+      "chars": 227943,
+      "lessons": 16,
       "name": "سعيد الكملي",
       "path": "said-kamali/",
       "photo": "_meta/img/said-kamali.jpg",
-      "series": 1,
+      "series": 2,
       "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "الحديث",
+          "coverage": 0.0135,
+          "coverage_pct": "1.4%",
+          "declared_total": 371,
+          "dir": "muwatta-malik/",
+          "dur": 15203,
+          "key": "muwatta-malik",
+          "series_id": "said-kamali__muwatta-malik",
+          "title": "شرح موطأ الإمام مالك",
+          "transcribed": 5
+        },
         {
           "aligned": 11,
           "aligned_pct": "100.0%",
@@ -5881,9 +5895,9 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 160010789,
-    "lessons": 6804,
-    "series": 395,
+    "chars": 160149217,
+    "lessons": 6809,
+    "series": 396,
     "sheikhs": 29
   },
   "v": 2

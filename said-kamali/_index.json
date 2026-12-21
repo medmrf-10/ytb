@@ -3,6 +3,20 @@
   "name_display": "سعيد الكملي",
   "series": [
     {
+      "aligned": 0,
+      "aligned_pct": "0.0%",
+      "category": "الحديث",
+      "coverage": 0.0135,
+      "coverage_pct": "1.4%",
+      "declared_total": 371,
+      "dir": "muwatta-malik/",
+      "dur": 15203,
+      "key": "muwatta-malik",
+      "series_id": "said-kamali__muwatta-malik",
+      "title": "شرح موطأ الإمام مالك",
+      "transcribed": 5
+    },
+    {
       "aligned": 11,
       "aligned_pct": "100.0%",
       "category": "خطب ومحاضرات",
@@ -20,9 +34,9 @@
   "slug": "said-kamali",
   "totals": {
     "aligned": 11,
-    "chars": 89515,
-    "lessons": 11,
-    "series": 1
+    "chars": 227943,
+    "lessons": 16,
+    "series": 2
   },
   "v": 2
 }
