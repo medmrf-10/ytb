@@ -1,8 +1,8 @@
 {
-  "aligned": 46,
-  "aligned_ratio": 0.7419,
+  "aligned": 55,
+  "aligned_ratio": 0.8209,
   "category": "الحديث",
-  "coverage": 0.1671,
+  "coverage": 0.1806,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -18,8 +18,8 @@
       "vid": "kYSeP8nvAWY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26809,
       "dur": 2960,
       "file": "002_gpYfeSstYEo.txt",
@@ -51,8 +51,8 @@
       "vid": "toElAnKWLCc"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 28439,
       "dur": 3160,
       "file": "005_5thhLHORQCA.txt",
@@ -62,8 +62,8 @@
       "vid": "5thhLHORQCA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 28777,
       "dur": 3064,
       "file": "006_LMgIhzlT5wU.txt",
@@ -73,8 +73,8 @@
       "vid": "LMgIhzlT5wU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26170,
       "dur": 2791,
       "file": "007_Roo9xD4QmXg.txt",
@@ -84,8 +84,8 @@
       "vid": "Roo9xD4QmXg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26150,
       "dur": 2884,
       "file": "008_wMov4twT5gM.txt",
@@ -95,8 +95,8 @@
       "vid": "wMov4twT5gM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25444,
       "dur": 2882,
       "file": "009_poZIdhz4-HM.txt",
@@ -106,8 +106,8 @@
       "vid": "poZIdhz4-HM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 26025,
       "dur": 2991,
       "file": "010_zczhCZ-VblU.txt",
@@ -117,8 +117,8 @@
       "vid": "zczhCZ-VblU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 28981,
       "dur": 3098,
       "file": "011_VAb2mw8CIeQ.txt",
@@ -128,8 +128,8 @@
       "vid": "VAb2mw8CIeQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 29374,
       "dur": 3158,
       "file": "012_bL_2Qv_dMSI.txt",
@@ -687,12 +687,67 @@
       "stem": "065_wMAWNuS7qLE",
       "title": "شرح موطأ الإمام مالك الدرس 65 - سعيد محمد الكملي",
       "vid": "wMAWNuS7qLE"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 22008,
+      "dur": 2550,
+      "file": "066_QSWokGHIE24.txt",
+      "n": 66,
+      "stem": "066_QSWokGHIE24",
+      "title": "شرح موطأ الإمام مالك الدرس 66 - سعيد محمد الكملي",
+      "vid": "QSWokGHIE24"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21329,
+      "dur": 2533,
+      "file": "067_0hNDX9VkLcc.txt",
+      "n": 67,
+      "stem": "067_0hNDX9VkLcc",
+      "title": "شرح موطأ الإمام مالك الدرس 67 - سعيد محمد الكملي",
+      "vid": "0hNDX9VkLcc"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 22483,
+      "dur": 2480,
+      "file": "068_djUwkJbtYr4.txt",
+      "n": 68,
+      "stem": "068_djUwkJbtYr4",
+      "title": "شرح موطأ الإمام مالك الدرس 68 - سعيد محمد الكملي",
+      "vid": "djUwkJbtYr4"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 24992,
+      "dur": 2858,
+      "file": "069_S7LC_YaYvok.txt",
+      "n": 69,
+      "stem": "069_S7LC_YaYvok",
+      "title": "شرح موطأ الإمام مالك الدرس 69 - سعيد محمد الكملي",
+      "vid": "S7LC_YaYvok"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23921,
+      "dur": 2869,
+      "file": "070_M29LZ0KAiNg.txt",
+      "n": 70,
+      "stem": "070_M29LZ0KAiNg",
+      "title": "شرح موطأ الإمام مالك الدرس 70 - سعيد محمد الكملي",
+      "vid": "M29LZ0KAiNg"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 62,
+  "transcribed": 67,
   "v": 2
 }
