@@ -1,6 +1,6 @@
 {
-  "aligned": 71,
-  "aligned_ratio": 0.9861,
+  "aligned": 72,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
   "coverage": 0.1941,
   "declared_total": 371,
@@ -788,10 +788,10 @@
       "vid": "pdz37lMyuuI"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 20951,
-      "dur": 2445,
+      "dur": 2444,
       "file": "075_D5umH8enuFE.txt",
       "n": 75,
       "stem": "075_D5umH8enuFE",
