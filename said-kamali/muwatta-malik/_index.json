@@ -1,8 +1,8 @@
 {
   "aligned": 80,
-  "aligned_ratio": 1.0,
+  "aligned_ratio": 0.9877,
   "category": "الحديث",
-  "coverage": 0.2156,
+  "coverage": 0.2183,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -885,12 +885,23 @@
       "stem": "085_YwPtDwJj7g8",
       "title": "شرح موطأ الإمام مالك الدرس 85 - سعيد محمد الكملي",
       "vid": "YwPtDwJj7g8"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21256,
+      "dur": 2382,
+      "file": "086_0Uc7nI379GY.txt",
+      "n": 86,
+      "stem": "086_0Uc7nI379GY",
+      "title": "شرح موطأ الإمام مالك الدرس 86 - سعيد محمد الكملي",
+      "vid": "0Uc7nI379GY"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 80,
+  "transcribed": 81,
   "v": 2
 }
