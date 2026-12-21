@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 6,850 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,255 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,260 درساً
 - **إجمالي الحجم النصي:** 161,011,655 حرفاً
 
 ---
@@ -34,7 +34,7 @@
 | 14 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 15 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 17 | بن صايب | `bensaib` | 1 | 90 | 18 | [`bensaib/`](./bensaib/) |
+| 17 | بن صايب | `bensaib` | 1 | 90 | 23 | [`bensaib/`](./bensaib/) |
 | 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
