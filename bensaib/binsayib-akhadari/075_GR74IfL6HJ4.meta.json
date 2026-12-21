@@ -23,7 +23,7 @@
   "variants": [],
   "also_in": [],
   "align": {
-    "engine": "ctc-pure-mac-mps-fp32",
+    "engine": "ctc-pure-global-mac-mps-fp32",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
     "cov": 0.9973,
     "spoken_align_pct": 99.73,
@@ -33,6 +33,6 @@
     "interpolated": 8,
     "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-12-21 08:54"
+    "at": "2026-12-21 10:26"
   }
 }
