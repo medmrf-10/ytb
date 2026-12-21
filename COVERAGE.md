@@ -2,7 +2,7 @@
 
 - **إجمالي المشايخ:** 29 شيخاً
 - **إجمالي السلاسل المفرغة:** 396 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,809 درساً (160,149,217 حرفاً)
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 6,814 درساً (160,285,191 حرفاً)
 - **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 4,237 درساً
 
 ## 1. جدول المشايخ الإجمالي
@@ -31,9 +31,9 @@
 | 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 0 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
-| 23 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
-| 24 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
-| 25 | سعيد الكملي | `said-kamali` | 2 | 16 | 11 | [`said-kamali/`](./said-kamali/) |
+| 23 | سعيد الكملي | `said-kamali` | 2 | 21 | 11 | [`said-kamali/`](./said-kamali/) |
+| 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
+| 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
 | 27 | محمد بومعراف | `Boumaraf` | 1 | 3 | 0 | [`Boumaraf/`](./Boumaraf/) |
 | 28 | دروس غير منسوبة | `unattributed` | 1 | 1 | 0 | [`unattributed/`](./unattributed/) |
@@ -557,6 +557,14 @@
 |---|---|---:|---:|---:|---:|
 | [`s001`](./jamila-sheikh-ahmad/s001/) | مطهرة القلوب | 27 | 27 | 100.0% | 27 (100.0%) |
 
+### سعيد الكملي (`said-kamali`)
+- إجمالي الدروس المفرغة: **21** درساً (المحاذاة: **11**) في **2** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 10 | 371 | 2.7% | 0 (0.0%) |
+| [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
+
 ### أحمد عبد المنعم (`ahmed-abdelmonem`)
 - إجمالي الدروس المفرغة: **20** درساً (المحاذاة: **0**) في **1** سلسلة.
 
@@ -572,14 +580,6 @@
 | [`aouni-ibada`](./hatem-alaouni/aouni-ibada/) | العبادة في القرآن | 6 | 6 | 100.0% | 0 (0.0%) |
 | [`aouni-jabir`](./hatem-alaouni/aouni-jabir/) | قصة سيدنا جابر | 8 | 8 | 100.0% | 0 (0.0%) |
 | [`aouni-mousiqa`](./hatem-alaouni/aouni-mousiqa/) | الموسيقى والغناء في القرآن | 5 | 5 | 100.0% | 0 (0.0%) |
-
-### سعيد الكملي (`said-kamali`)
-- إجمالي الدروس المفرغة: **16** درساً (المحاذاة: **11**) في **2** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 5 | 371 | 1.4% | 0 (0.0%) |
-| [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
 
 ### bilal-aji (`bilal-aji`)
 - إجمالي الدروس المفرغة: **6** درساً (المحاذاة: **0**) في **1** سلسلة.

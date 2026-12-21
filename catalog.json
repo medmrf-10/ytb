@@ -5613,6 +5613,46 @@
       "slug": "jamila-sheikh-ahmad"
     },
     {
+      "aligned": 11,
+      "chars": 363917,
+      "lessons": 21,
+      "name": "سعيد الكملي",
+      "path": "said-kamali/",
+      "photo": "_meta/img/said-kamali.jpg",
+      "series": 2,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "الحديث",
+          "coverage": 0.027,
+          "coverage_pct": "2.7%",
+          "declared_total": 371,
+          "dir": "muwatta-malik/",
+          "dur": 30216,
+          "key": "muwatta-malik",
+          "series_id": "said-kamali__muwatta-malik",
+          "title": "شرح موطأ الإمام مالك",
+          "transcribed": 10
+        },
+        {
+          "aligned": 11,
+          "aligned_pct": "100.0%",
+          "category": "خطب ومحاضرات",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 11,
+          "dir": "s026/",
+          "dur": 9876,
+          "key": "s026",
+          "series_id": "kamali__s026",
+          "title": "خطب الجمعة والعيدين",
+          "transcribed": 11
+        }
+      ],
+      "slug": "said-kamali"
+    },
+    {
       "aligned": 0,
       "chars": 697911,
       "lessons": 20,
@@ -5691,46 +5731,6 @@
         }
       ],
       "slug": "hatem-alaouni"
-    },
-    {
-      "aligned": 11,
-      "chars": 227943,
-      "lessons": 16,
-      "name": "سعيد الكملي",
-      "path": "said-kamali/",
-      "photo": "_meta/img/said-kamali.jpg",
-      "series": 2,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "الحديث",
-          "coverage": 0.0135,
-          "coverage_pct": "1.4%",
-          "declared_total": 371,
-          "dir": "muwatta-malik/",
-          "dur": 15203,
-          "key": "muwatta-malik",
-          "series_id": "said-kamali__muwatta-malik",
-          "title": "شرح موطأ الإمام مالك",
-          "transcribed": 5
-        },
-        {
-          "aligned": 11,
-          "aligned_pct": "100.0%",
-          "category": "خطب ومحاضرات",
-          "coverage": 1.0,
-          "coverage_pct": "100.0%",
-          "declared_total": 11,
-          "dir": "s026/",
-          "dur": 9876,
-          "key": "s026",
-          "series_id": "kamali__s026",
-          "title": "خطب الجمعة والعيدين",
-          "transcribed": 11
-        }
-      ],
-      "slug": "said-kamali"
     },
     {
       "aligned": 0,
@@ -5895,8 +5895,8 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 160149217,
-    "lessons": 6809,
+    "chars": 160285191,
+    "lessons": 6814,
     "series": 396,
     "sheikhs": 29
   },
