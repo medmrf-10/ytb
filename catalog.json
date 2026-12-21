@@ -5414,6 +5414,32 @@
     },
     {
       "aligned": 0,
+      "chars": 1303821,
+      "lessons": 59,
+      "name": "بن صايب",
+      "path": "bensaib/",
+      "photo": "_meta/img/bensaib.jpg",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "",
+          "coverage": 0.6146,
+          "coverage_pct": "61.5%",
+          "declared_total": 96,
+          "dir": "binsayib-akhadari/",
+          "dur": 131183,
+          "key": "binsayib-akhadari",
+          "series_id": "bensaib__binsayib-akhadari",
+          "title": "شرح الأخضري",
+          "transcribed": 59
+        }
+      ],
+      "slug": "bensaib"
+    },
+    {
+      "aligned": 0,
       "chars": 1132274,
       "lessons": 56,
       "name": "سيف العصري",
@@ -5437,32 +5463,6 @@
         }
       ],
       "slug": "saif-alasri"
-    },
-    {
-      "aligned": 0,
-      "chars": 1200499,
-      "lessons": 54,
-      "name": "بن صايب",
-      "path": "bensaib/",
-      "photo": "_meta/img/bensaib.jpg",
-      "series": 1,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "",
-          "coverage": 0.5625,
-          "coverage_pct": "56.2%",
-          "declared_total": 96,
-          "dir": "binsayib-akhadari/",
-          "dur": 120295,
-          "key": "binsayib-akhadari",
-          "series_id": "bensaib__binsayib-akhadari",
-          "title": "شرح الأخضري",
-          "transcribed": 54
-        }
-      ],
-      "slug": "bensaib"
     },
     {
       "aligned": 0,
@@ -5881,8 +5881,8 @@
   ],
   "totals": {
     "aligned": 4237,
-    "chars": 159813755,
-    "lessons": 6794,
+    "chars": 159917077,
+    "lessons": 6799,
     "series": 395,
     "sheikhs": 29
   },
