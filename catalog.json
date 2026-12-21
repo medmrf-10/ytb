@@ -5359,6 +5359,32 @@
       "slug": "maath-hawa"
     },
     {
+      "aligned": 18,
+      "chars": 1838779,
+      "lessons": 90,
+      "name": "بن صايب",
+      "path": "bensaib/",
+      "photo": "_meta/img/bensaib.jpg",
+      "series": 1,
+      "series_list": [
+        {
+          "aligned": 18,
+          "aligned_pct": "20.0%",
+          "category": "",
+          "coverage": 0.9375,
+          "coverage_pct": "93.8%",
+          "declared_total": 96,
+          "dir": "binsayib-akhadari/",
+          "dur": 198911,
+          "key": "binsayib-akhadari",
+          "series_id": "bensaib__binsayib-akhadari",
+          "title": "شرح الأخضري",
+          "transcribed": 90
+        }
+      ],
+      "slug": "bensaib"
+    },
+    {
       "aligned": 0,
       "chars": 1283569,
       "lessons": 89,
@@ -5411,32 +5437,6 @@
         }
       ],
       "slug": "fadhel-sulaiman"
-    },
-    {
-      "aligned": 13,
-      "chars": 1801265,
-      "lessons": 88,
-      "name": "بن صايب",
-      "path": "bensaib/",
-      "photo": "_meta/img/bensaib.jpg",
-      "series": 1,
-      "series_list": [
-        {
-          "aligned": 13,
-          "aligned_pct": "14.8%",
-          "category": "",
-          "coverage": 0.9167,
-          "coverage_pct": "91.7%",
-          "declared_total": 96,
-          "dir": "binsayib-akhadari/",
-          "dur": 194890,
-          "key": "binsayib-akhadari",
-          "series_id": "bensaib__binsayib-akhadari",
-          "title": "شرح الأخضري",
-          "transcribed": 88
-        }
-      ],
-      "slug": "bensaib"
     },
     {
       "aligned": 0,
@@ -5894,9 +5894,9 @@
     }
   ],
   "totals": {
-    "aligned": 4250,
-    "chars": 160974141,
-    "lessons": 6848,
+    "aligned": 4255,
+    "chars": 161011655,
+    "lessons": 6850,
     "series": 396,
     "sheikhs": 29
   },

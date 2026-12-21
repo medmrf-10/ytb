@@ -1,8 +1,8 @@
 {
-  "aligned": 13,
-  "aligned_ratio": 0.1477,
+  "aligned": 18,
+  "aligned_ratio": 0.2,
   "category": "",
-  "coverage": 0.9167,
+  "coverage": 0.9375,
   "declared_total": 96,
   "key": "binsayib-akhadari",
   "lessons": [
@@ -766,10 +766,10 @@
       "vid": "Z9J5DAC6cd0"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 18565,
-      "dur": 1999,
+      "dur": 1998,
       "file": "070_7lXBi0W-PYY.txt",
       "n": 70,
       "stem": "070_7lXBi0W-PYY",
@@ -777,10 +777,10 @@
       "vid": "7lXBi0W-PYY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 15541,
-      "dur": 1801,
+      "dur": 1800,
       "file": "071_hLwY00haOS8.txt",
       "n": 71,
       "stem": "071_hLwY00haOS8",
@@ -788,10 +788,10 @@
       "vid": "hLwY00haOS8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 13785,
-      "dur": 1672,
+      "dur": 1671,
       "file": "072_fUyRaeF8D9M.txt",
       "n": 72,
       "stem": "072_fUyRaeF8D9M",
@@ -799,10 +799,10 @@
       "vid": "fUyRaeF8D9M"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 16427,
-      "dur": 1999,
+      "dur": 1998,
       "file": "073_C4wM3WHQrck.txt",
       "n": 73,
       "stem": "073_C4wM3WHQrck",
@@ -810,8 +810,8 @@
       "vid": "C4wM3WHQrck"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 15567,
       "dur": 1916,
       "file": "074_fH3ZInEiD_I.txt",
@@ -973,12 +973,34 @@
       "stem": "088_oEvjRJvcpR4",
       "title": "الدرس (88) : باب في السهو 25",
       "vid": "oEvjRJvcpR4"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 20550,
+      "dur": 2216,
+      "file": "089_8BhR5kZpT4c.txt",
+      "n": 89,
+      "stem": "089_8BhR5kZpT4c",
+      "title": "الدرس (89) : باب في السهو 26",
+      "vid": "8BhR5kZpT4c"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 16964,
+      "dur": 1809,
+      "file": "090_qhKL8jjDLoE.txt",
+      "n": 90,
+      "stem": "090_qhKL8jjDLoE",
+      "title": "الدرس (90) : باب في السهو 27",
+      "vid": "qhKL8jjDLoE"
     }
   ],
   "series_id": "bensaib__binsayib-akhadari",
   "sheikh": "bensaib",
   "sheikh_name": "بن صايب",
   "title": "شرح الأخضري",
-  "transcribed": 88,
+  "transcribed": 90,
   "v": 2
 }
