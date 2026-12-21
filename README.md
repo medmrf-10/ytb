@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 6,908 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,412 درساً
-- **إجمالي الحجم النصي:** 162,377,183 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 6,916 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,420 درساً
+- **إجمالي الحجم النصي:** 162,553,375 حرفاً
 
 ---
 
@@ -35,8 +35,8 @@
 | 15 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 16 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 17 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 18 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 19 | سعيد الكملي | `said-kamali` | 2 | 83 | 83 | [`said-kamali/`](./said-kamali/) |
+| 18 | سعيد الكملي | `said-kamali` | 2 | 91 | 91 | [`said-kamali/`](./said-kamali/) |
+| 19 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
 | 20 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
