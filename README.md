@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 351 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 6,277 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,048 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 4,049 درساً
 - **إجمالي الحجم النصي:** 147,301,613 حرفاً
 
 ---
@@ -29,7 +29,7 @@
 | 9 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 10 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
 | 11 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 12 | مولود السريري | `mouloud-sariri` | 2 | 138 | 135 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 12 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 13 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 14 | سعيد الكملي | `said-kamali` | 2 | 107 | 100 | [`said-kamali/`](./said-kamali/) |
 | 15 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
