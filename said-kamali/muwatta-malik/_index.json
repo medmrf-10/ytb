@@ -1,8 +1,8 @@
 {
-  "aligned": 273,
-  "aligned_ratio": 0.9964,
+  "aligned": 278,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
-  "coverage": 0.7385,
+  "coverage": 0.7493,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -3010,21 +3010,65 @@
       "vid": "-zEpcyBI__g"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21789,
-      "dur": 2397,
+      "dur": 2396,
       "file": "274_JlamUvXMRM8.txt",
       "n": 274,
       "stem": "274_JlamUvXMRM8",
       "title": "شرح موطأ الإمام مالك الدرس 274 - سعيد محمد الكملي",
       "vid": "JlamUvXMRM8"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 19668,
+      "dur": 2229,
+      "file": "275_7pR-SbZK9_4.txt",
+      "n": 275,
+      "stem": "275_7pR-SbZK9_4",
+      "title": "شرح موطأ الإمام مالك الدرس 275- سعيد محمد الكملي",
+      "vid": "7pR-SbZK9_4"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 22561,
+      "dur": 2568,
+      "file": "276_V-6wZEk6GqU.txt",
+      "n": 276,
+      "stem": "276_V-6wZEk6GqU",
+      "title": "شرح موطأ الإمام مالك الدرس 276- سعيد محمد الكملي",
+      "vid": "V-6wZEk6GqU"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 25632,
+      "dur": 2802,
+      "file": "277_xL-z0lFSqq4.txt",
+      "n": 277,
+      "stem": "277_xL-z0lFSqq4",
+      "title": "شرح موطأ الإمام مالك الدرس 277 - سعيد محمد الكملي",
+      "vid": "xL-z0lFSqq4"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 21168,
+      "dur": 2571,
+      "file": "278_ie9Qw7pn1sY.txt",
+      "n": 278,
+      "stem": "278_ie9Qw7pn1sY",
+      "title": "شرح موطأ الإمام مالك الدرس 278 - سعيد محمد الكملي",
+      "vid": "ie9Qw7pn1sY"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 274,
+  "transcribed": 278,
   "v": 2
 }
