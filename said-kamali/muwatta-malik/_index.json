@@ -1,8 +1,8 @@
 {
-  "aligned": 218,
-  "aligned_ratio": 0.9954,
+  "aligned": 222,
+  "aligned_ratio": 0.9955,
   "category": "الحديث",
-  "coverage": 0.5903,
+  "coverage": 0.6011,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -2405,21 +2405,65 @@
       "vid": "j4xA0C_FN-U"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 14672,
-      "dur": 1873,
+      "dur": 1872,
       "file": "219_GVZNmKb2Dj4.txt",
       "n": 219,
       "stem": "219_GVZNmKb2Dj4",
       "title": "شرح موطأ الإمام مالك الدرس 219 - سعيد محمد الكملي",
       "vid": "GVZNmKb2Dj4"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 25846,
+      "dur": 2802,
+      "file": "220_QECHSBjKvMU.txt",
+      "n": 220,
+      "stem": "220_QECHSBjKvMU",
+      "title": "شرح موطأ الإمام مالك الدرس 220 - سعيد محمد الكملي",
+      "vid": "QECHSBjKvMU"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 17496,
+      "dur": 2001,
+      "file": "221_ylvJXFXkxRQ.txt",
+      "n": 221,
+      "stem": "221_ylvJXFXkxRQ",
+      "title": "شرح موطأ الإمام مالك الدرس 221 - سعيد محمد الكملي",
+      "vid": "ylvJXFXkxRQ"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 16473,
+      "dur": 1953,
+      "file": "222_3qxZb2vcyU8.txt",
+      "n": 222,
+      "stem": "222_3qxZb2vcyU8",
+      "title": "شرح موطأ الإمام مالك الدرس 222 - سعيد محمد الكملي",
+      "vid": "3qxZb2vcyU8"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21121,
+      "dur": 2475,
+      "file": "223_-rEbsuTYNPE.txt",
+      "n": 223,
+      "stem": "223_-rEbsuTYNPE",
+      "title": "شرح موطأ الإمام مالك الدرس 223 - سعيد محمد الكملي",
+      "vid": "-rEbsuTYNPE"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 219,
+  "transcribed": 223,
   "v": 2
 }

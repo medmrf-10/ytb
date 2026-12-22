@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 261 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 4,439 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,090 درساً
-- **إجمالي الحجم النصي:** 104,716,383 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 4,443 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,094 درساً
+- **إجمالي الحجم النصي:** 104,797,319 حرفاً
 
 ---
 
@@ -23,7 +23,7 @@
 | 3 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 4 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 5 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 6 | سعيد الكملي | `said-kamali` | 2 | 230 | 229 | [`said-kamali/`](./said-kamali/) |
+| 6 | سعيد الكملي | `said-kamali` | 2 | 234 | 233 | [`said-kamali/`](./said-kamali/) |
 | 7 | محمد البردوني الحسيمي | `bardouni-husaymi` | 5 | 207 | 198 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
 | 8 | الحبيب علي الجفري | `habib-ali-aljifri` | 6 | 205 | 165 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
