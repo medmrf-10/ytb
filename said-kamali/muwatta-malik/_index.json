@@ -1,8 +1,8 @@
 {
   "aligned": 199,
-  "aligned_ratio": 1.0,
+  "aligned_ratio": 0.9755,
   "category": "الحديث",
-  "coverage": 0.5364,
+  "coverage": 0.5499,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -447,6 +447,17 @@
       "vid": "VJOmHYeKG10"
     },
     {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23860,
+      "dur": 2740,
+      "file": "041_KVNzAVGTIgY.txt",
+      "n": 41,
+      "stem": "041_KVNzAVGTIgY",
+      "title": "شرح موطأ الإمام مالك الدرس 41 - سعيد محمد الكملي",
+      "vid": "KVNzAVGTIgY"
+    },
+    {
       "align_coverage": 100.0,
       "aligned": true,
       "chars": 21338,
@@ -522,6 +533,17 @@
       "stem": "048_dnSkKutTklk",
       "title": "شرح موطأ الإمام مالك الدرس 48 - سعيد محمد الكملي",
       "vid": "dnSkKutTklk"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23916,
+      "dur": 2783,
+      "file": "049_Yfmb_qt7yAw.txt",
+      "n": 49,
+      "stem": "049_Yfmb_qt7yAw",
+      "title": "شرح موطأ الإمام مالك الدرس 49 - سعيد محمد الكملي",
+      "vid": "Yfmb_qt7yAw"
     },
     {
       "align_coverage": 100.0,
@@ -863,6 +885,39 @@
       "stem": "080_7Hp63vP9R34",
       "title": "شرح موطأ الإمام مالك الدرس 80 - سعيد محمد الكملي",
       "vid": "7Hp63vP9R34"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21384,
+      "dur": 2457,
+      "file": "081_TP8myKkEglI.txt",
+      "n": 81,
+      "stem": "081_TP8myKkEglI",
+      "title": "شرح موطأ الإمام مالك الدرس 81 - سعيد محمد الكملي",
+      "vid": "TP8myKkEglI"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21731,
+      "dur": 2508,
+      "file": "082_aS5c-eomB6M.txt",
+      "n": 82,
+      "stem": "082_aS5c-eomB6M",
+      "title": "شرح موطأ الإمام مالك الدرس 82 - سعيد محمد الكملي",
+      "vid": "aS5c-eomB6M"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 19965,
+      "dur": 2391,
+      "file": "083_qINuCaNHJ7M.txt",
+      "n": 83,
+      "stem": "083_qINuCaNHJ7M",
+      "title": "شرح موطأ الإمام مالك الدرس 83 - سعيد محمد الكملي",
+      "vid": "qINuCaNHJ7M"
     },
     {
       "align_coverage": 100.0,
@@ -2200,6 +2255,6 @@
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 199,
+  "transcribed": 204,
   "v": 2
 }
