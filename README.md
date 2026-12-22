@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 265 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 4,533 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 4,535 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 3,175 درساً
-- **إجمالي الحجم النصي:** 107,635,404 حرفاً
+- **إجمالي الحجم النصي:** 107,674,477 حرفاً
 
 ---
 
@@ -23,7 +23,7 @@
 | 3 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 4 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 5 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 6 | سعيد الكملي | `said-kamali` | 2 | 243 | 243 | [`said-kamali/`](./said-kamali/) |
+| 6 | سعيد الكملي | `said-kamali` | 2 | 245 | 243 | [`said-kamali/`](./said-kamali/) |
 | 7 | الحبيب علي الجفري | `habib-ali-aljifri` | 7 | 216 | 166 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
 | 8 | محمد البردوني الحسيمي | `bardouni-husaymi` | 5 | 207 | 198 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
