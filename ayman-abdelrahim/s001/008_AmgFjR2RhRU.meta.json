@@ -4,5 +4,18 @@
   "words": 15632,
   "wpm": 141.5,
   "model": "gemini-3.8-flash-high",
-  "ok": true
+  "ok": true,
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9919,
+    "spoken_align_pct": 99.19,
+    "audio_span_pct": 99.99,
+    "words": 15632,
+    "aligned": 15421,
+    "interpolated": 126,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-22 11:36"
+  }
 }
