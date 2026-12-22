@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 286 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,211 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,826 درساً
-- **إجمالي الحجم النصي:** 115,807,110 حرفاً
+- **السلاسل المفرّغة:** 288 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 5,376 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,991 درساً
+- **إجمالي الحجم النصي:** 119,206,314 حرفاً
 
 ---
 
@@ -25,17 +25,17 @@
 | 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 7 | سعيد الكملي | `said-kamali` | 2 | 210 | 210 | [`said-kamali/`](./said-kamali/) |
-| 8 | الحبيب علي الجفري | `habib-ali-aljifri` | 6 | 205 | 165 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
-| 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 12 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 13 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 14 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 15 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 17 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 18 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
+| 8 | محمد البردوني الحسيمي | `bardouni-husaymi` | 5 | 207 | 195 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
+| 9 | الحبيب علي الجفري | `habib-ali-aljifri` | 6 | 205 | 165 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
+| 10 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
+| 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 17 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 19 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 20 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 21 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |

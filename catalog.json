@@ -2927,6 +2927,88 @@
       "slug": "said-kamali"
     },
     {
+      "aligned": 195,
+      "chars": 3914816,
+      "lessons": 207,
+      "name": "محمد البردوني الحسيمي",
+      "path": "bardouni-husaymi/",
+      "photo": "_meta/img/bardouni-husaymi.jpg",
+      "series": 5,
+      "series_list": [
+        {
+          "aligned": 36,
+          "aligned_pct": "100.0%",
+          "category": "العقيدة وعلم الكلام",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 36,
+          "dir": "s002/",
+          "dur": 152101,
+          "key": "s002",
+          "series_id": "bardoni__s002",
+          "title": "شرح عقيدة أم البراهين للإمام السنوسي (كاملاً — الدروس 1 – 36)",
+          "transcribed": 36
+        },
+        {
+          "aligned": 0,
+          "aligned_pct": "0.0%",
+          "category": "الفقه المالكي وقواعده",
+          "coverage": 0.2143,
+          "coverage_pct": "21.4%",
+          "declared_total": 56,
+          "dir": "s005/",
+          "dur": 24320,
+          "key": "s005",
+          "series_id": "bardoni__s005",
+          "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الأول: من المقدمة إلى باب الصيام — الدروس 1 – 55)",
+          "transcribed": 12
+        },
+        {
+          "aligned": 129,
+          "aligned_pct": "100.0%",
+          "category": "الفقه المالكي وقواعده",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 129,
+          "dir": "s006/",
+          "dur": 309334,
+          "key": "s006",
+          "series_id": "bardoni__s006",
+          "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الثاني الموسع: من المقدمة إلى باب العدة والنفقة — الدروس 1 – 129)",
+          "transcribed": 129
+        },
+        {
+          "aligned": 9,
+          "aligned_pct": "100.0%",
+          "category": "المنطق وآداب البحث",
+          "coverage": 0.2143,
+          "coverage_pct": "21.4%",
+          "declared_total": 42,
+          "dir": "s015/",
+          "dur": 25367,
+          "key": "s015",
+          "series_id": "bardoni__s015",
+          "title": "شرح البناني على السلم المنورق في علم المنطق (كاملاً — الدروس 1 – 42)",
+          "transcribed": 9
+        },
+        {
+          "aligned": 21,
+          "aligned_pct": "100.0%",
+          "category": "التزكية والتصوف",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 21,
+          "dir": "s018/",
+          "dur": 34298,
+          "key": "s018",
+          "series_id": "bardoni__s018",
+          "title": "شرح الحكم العطائية لابن عطاء الله السكندري (من الحكمة الأولى إلى الحكمة الحادية والعشرين — 21 درساً)",
+          "transcribed": 21
+        }
+      ],
+      "slug": "bardouni-husaymi"
+    },
+    {
       "aligned": 165,
       "chars": 3904771,
       "lessons": 205,
@@ -3845,60 +3927,6 @@
       "slug": "saif-alasri"
     },
     {
-      "aligned": 30,
-      "chars": 515612,
-      "lessons": 42,
-      "name": "محمد البردوني الحسيمي",
-      "path": "bardouni-husaymi/",
-      "photo": "_meta/img/bardouni-husaymi.jpg",
-      "series": 3,
-      "series_list": [
-        {
-          "aligned": 0,
-          "aligned_pct": "0.0%",
-          "category": "الفقه المالكي وقواعده",
-          "coverage": 0.2143,
-          "coverage_pct": "21.4%",
-          "declared_total": 56,
-          "dir": "s005/",
-          "dur": 24320,
-          "key": "s005",
-          "series_id": "bardoni__s005",
-          "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الأول: من المقدمة إلى باب الصيام — الدروس 1 – 55)",
-          "transcribed": 12
-        },
-        {
-          "aligned": 9,
-          "aligned_pct": "100.0%",
-          "category": "المنطق وآداب البحث",
-          "coverage": 0.2143,
-          "coverage_pct": "21.4%",
-          "declared_total": 42,
-          "dir": "s015/",
-          "dur": 25367,
-          "key": "s015",
-          "series_id": "bardoni__s015",
-          "title": "شرح البناني على السلم المنورق في علم المنطق (كاملاً — الدروس 1 – 42)",
-          "transcribed": 9
-        },
-        {
-          "aligned": 21,
-          "aligned_pct": "100.0%",
-          "category": "التزكية والتصوف",
-          "coverage": 1.0,
-          "coverage_pct": "100.0%",
-          "declared_total": 21,
-          "dir": "s018/",
-          "dur": 34298,
-          "key": "s018",
-          "series_id": "bardoni__s018",
-          "title": "شرح الحكم العطائية لابن عطاء الله السكندري (من الحكمة الأولى إلى الحكمة الحادية والعشرين — 21 درساً)",
-          "transcribed": 21
-        }
-      ],
-      "slug": "bardouni-husaymi"
-    },
-    {
       "aligned": 7,
       "chars": 384249,
       "lessons": 39,
@@ -4354,10 +4382,10 @@
     }
   ],
   "totals": {
-    "aligned": 3826,
-    "chars": 115807110,
-    "lessons": 5211,
-    "series": 286,
+    "aligned": 3991,
+    "chars": 119206314,
+    "lessons": 5376,
+    "series": 288,
     "sheikhs": 29
   },
   "v": 2
