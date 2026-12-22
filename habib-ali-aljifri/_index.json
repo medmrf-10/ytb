@@ -17,6 +17,20 @@
       "transcribed": 45
     },
     {
+      "aligned": 1,
+      "aligned_pct": "9.1%",
+      "category": "شرح علمي",
+      "coverage": 0.3929,
+      "coverage_pct": "39.3%",
+      "declared_total": 28,
+      "dir": "s003/",
+      "dur": 24646,
+      "key": "s003",
+      "series_id": "jifri__s003",
+      "title": "البثوث المباشرة الكاملة لمجالس قبس النور المبين (المجالس 35 – 57)",
+      "transcribed": 11
+    },
+    {
       "aligned": 30,
       "aligned_pct": "100.0%",
       "category": "برنامج رمضاني",
@@ -89,10 +103,10 @@
   ],
   "slug": "habib-ali-aljifri",
   "totals": {
-    "aligned": 165,
-    "chars": 3904771,
-    "lessons": 205,
-    "series": 6
+    "aligned": 166,
+    "chars": 4107533,
+    "lessons": 216,
+    "series": 7
   },
   "v": 2
 }
