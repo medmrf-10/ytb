@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 296 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 5,212 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,729 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,744 درساً
 - **إجمالي الحجم النصي:** 118,652,104 حرفاً
 
 ---
@@ -33,7 +33,7 @@
 | 13 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 14 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 15 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 45 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 60 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 17 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 18 | الحبيب علي الجفري | `habib-ali-aljifri` | 1 | 45 | 4 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
 | 19 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |

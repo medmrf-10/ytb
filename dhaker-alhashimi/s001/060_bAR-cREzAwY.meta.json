@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:bAR-cREzAwY",
- "vid": "bAR-cREzAwY",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 60,
- "n_src": "read",
- "title": "مجالس فقه النفس 060 | ونفس 32 | فقه الألم 10 | سؤال الشر ومشكلته ومعضلته 04 | معنى الشر في فقه النفس",
- "title_src": "yt_titles",
- "sha256": "c4dbb947eec98c0176176574c7b97bbaff671dbd7e2185e42f9b11168c2d7231",
- "nh": "3e9ffff57e8771d23fc8060c2a53df4cd2f4a5b74902dc271d3ac267b65b68e5",
- "chars": 48502,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/060.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/060.txt",
-   "sha256": "c4dbb947eec98c0176176574c7b97bbaff671dbd7e2185e42f9b11168c2d7231",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:bAR-cREzAwY",
+  "vid": "bAR-cREzAwY",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 60,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 060 | ونفس 32 | فقه الألم 10 | سؤال الشر ومشكلته ومعضلته 04 | معنى الشر في فقه النفس",
+  "title_src": "yt_titles",
+  "sha256": "c4dbb947eec98c0176176574c7b97bbaff671dbd7e2185e42f9b11168c2d7231",
+  "nh": "3e9ffff57e8771d23fc8060c2a53df4cd2f4a5b74902dc271d3ac267b65b68e5",
+  "chars": 48502,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/060.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/060.txt",
+      "sha256": "c4dbb947eec98c0176176574c7b97bbaff671dbd7e2185e42f9b11168c2d7231",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9997,
+    "spoken_align_pct": 99.97,
+    "audio_span_pct": 99.94,
+    "words": 9345,
+    "aligned": 9342,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 03:08"
   }
- ],
- "variants": [],
- "also_in": []
 }
