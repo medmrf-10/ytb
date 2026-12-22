@@ -1,8 +1,8 @@
 {
-  "aligned": 159,
-  "aligned_ratio": 0.8785,
+  "aligned": 160,
+  "aligned_ratio": 0.8602,
   "category": "الحديث",
-  "coverage": 0.4879,
+  "coverage": 0.5013,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -1756,10 +1756,10 @@
       "vid": "H17-ogJk5Og"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 19153,
-      "dur": 2143,
+      "dur": 2142,
       "file": "165_u-EAg_fXaSA.txt",
       "n": 165,
       "stem": "165_u-EAg_fXaSA",
@@ -1996,12 +1996,67 @@
       "stem": "186_ucqVKdAA99U",
       "title": "شرح موطأ الإمام مالك الدرس 186 - سعيد محمد الكملي",
       "vid": "ucqVKdAA99U"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 16617,
+      "dur": 2271,
+      "file": "187_QNHPWUT8Vbk.txt",
+      "n": 187,
+      "stem": "187_QNHPWUT8Vbk",
+      "title": "شرح موطأ الإمام مالك الدرس 187 - سعيد محمد الكملي",
+      "vid": "QNHPWUT8Vbk"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 19068,
+      "dur": 2217,
+      "file": "188_vHOul3cbsn8.txt",
+      "n": 188,
+      "stem": "188_vHOul3cbsn8",
+      "title": "شرح موطأ الإمام مالك الدرس 188 - سعيد محمد الكملي",
+      "vid": "vHOul3cbsn8"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 20758,
+      "dur": 2198,
+      "file": "189_aATtPTwwGv0.txt",
+      "n": 189,
+      "stem": "189_aATtPTwwGv0",
+      "title": "شرح موطأ الإمام مالك الدرس 189 - سعيد محمد الكملي",
+      "vid": "aATtPTwwGv0"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21560,
+      "dur": 2406,
+      "file": "190_L-p8TfzVBpA.txt",
+      "n": 190,
+      "stem": "190_L-p8TfzVBpA",
+      "title": "شرح موطأ الإمام مالك الدرس 190 - سعيد محمد الكملي",
+      "vid": "L-p8TfzVBpA"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23612,
+      "dur": 2543,
+      "file": "191_F_x_JUuvnLs.txt",
+      "n": 191,
+      "stem": "191_F_x_JUuvnLs",
+      "title": "شرح موطأ الإمام مالك الدرس 191 - سعيد محمد الكملي",
+      "vid": "F_x_JUuvnLs"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 181,
+  "transcribed": 186,
   "v": 2
 }
