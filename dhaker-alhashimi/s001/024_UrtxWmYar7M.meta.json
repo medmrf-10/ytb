@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:UrtxWmYar7M",
- "vid": "UrtxWmYar7M",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 24,
- "n_src": "read",
- "title": "مجالس فقه النفس 024 | اقرأ 18 | ماذا أقرأ؟ ولماذا؟ وكيف؟",
- "title_src": "yt_titles",
- "sha256": "d8428dd968b6dc6e182876f645343a6cb34b7c8c7de2aeb5ac45febe4265def7",
- "nh": "1a2092821d5040629044f479961384a556d42e1828f02a0205897178e2b535d7",
- "chars": 136921,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/024.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/024.txt",
-   "sha256": "d8428dd968b6dc6e182876f645343a6cb34b7c8c7de2aeb5ac45febe4265def7",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:UrtxWmYar7M",
+  "vid": "UrtxWmYar7M",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 24,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 024 | اقرأ 18 | ماذا أقرأ؟ ولماذا؟ وكيف؟",
+  "title_src": "yt_titles",
+  "sha256": "d8428dd968b6dc6e182876f645343a6cb34b7c8c7de2aeb5ac45febe4265def7",
+  "nh": "1a2092821d5040629044f479961384a556d42e1828f02a0205897178e2b535d7",
+  "chars": 136921,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/024.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/024.txt",
+      "sha256": "d8428dd968b6dc6e182876f645343a6cb34b7c8c7de2aeb5ac45febe4265def7",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9969,
+    "spoken_align_pct": 99.69,
+    "audio_span_pct": 99.95,
+    "words": 24734,
+    "aligned": 24657,
+    "interpolated": 77,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-22 02:32"
   }
- ],
- "variants": [],
- "also_in": []
 }

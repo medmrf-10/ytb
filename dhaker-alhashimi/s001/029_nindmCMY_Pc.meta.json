@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:nindmCMY_Pc",
- "vid": "nindmCMY_Pc",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 29,
- "n_src": "read",
- "title": "مجالس فقه النفس 029 | ونفس 01 | موجز ما سبق + خطة ما يلي",
- "title_src": "yt_titles",
- "sha256": "ed2bffe32292628004c52590e53d5ac7d3be4047e58aa70079c865cf53aae4b9",
- "nh": "edef3a5ae09bd36f8cf56c2cefbf5ea25c81cab225ebb0bb16a833e20bbd82ae",
- "chars": 55786,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/029.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/029.txt",
-   "sha256": "ed2bffe32292628004c52590e53d5ac7d3be4047e58aa70079c865cf53aae4b9",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:nindmCMY_Pc",
+  "vid": "nindmCMY_Pc",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 29,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 029 | ونفس 01 | موجز ما سبق + خطة ما يلي",
+  "title_src": "yt_titles",
+  "sha256": "ed2bffe32292628004c52590e53d5ac7d3be4047e58aa70079c865cf53aae4b9",
+  "nh": "edef3a5ae09bd36f8cf56c2cefbf5ea25c81cab225ebb0bb16a833e20bbd82ae",
+  "chars": 55786,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/029.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/029.txt",
+      "sha256": "ed2bffe32292628004c52590e53d5ac7d3be4047e58aa70079c865cf53aae4b9",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9998,
+    "spoken_align_pct": 99.98,
+    "audio_span_pct": 99.92,
+    "words": 10420,
+    "aligned": 10411,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 02:40"
   }
- ],
- "variants": [],
- "also_in": []
 }
