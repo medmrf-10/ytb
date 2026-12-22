@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 281 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,038 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,626 درساً
-- **إجمالي الحجم النصي:** 113,158,133 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 5,043 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,639 درساً
+- **إجمالي الحجم النصي:** 113,280,800 حرفاً
 
 ---
 
@@ -24,8 +24,8 @@
 | 4 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 7 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 8 | سعيد الكملي | `said-kamali` | 2 | 197 | 171 | [`said-kamali/`](./said-kamali/) |
+| 7 | سعيد الكملي | `said-kamali` | 2 | 202 | 184 | [`said-kamali/`](./said-kamali/) |
+| 8 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 9 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 10 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 11 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
