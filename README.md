@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 329 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,856 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,861 درساً
-- **إجمالي الحجم النصي:** 142,395,450 حرفاً
+- **السلاسل المفرّغة:** 315 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 5,444 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,781 درساً
+- **إجمالي الحجم النصي:** 135,201,035 حرفاً
 
 ---
 
@@ -21,16 +21,16 @@
 | 1 | محمد سعيد رمضان البوطي | `said-bouti` | 34 | 1,165 | 1,135 | [`said-bouti/`](./said-bouti/) |
 | 2 | محمد متولي الشعراوي | `sharawi` | 48 | 648 | 471 | [`sharawi/`](./sharawi/) |
 | 3 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
-| 4 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 16 | 522 | 95 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 5 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
-| 6 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
-| 7 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 170 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 8 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 9 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
-| 10 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 13 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
+| 4 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
+| 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
+| 6 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 170 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 7 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
+| 8 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
+| 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 12 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
+| 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 15 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |

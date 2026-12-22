@@ -1,9 +1,9 @@
 # تقرير تغطية التفريغ والمحاذاة — مستودع `ytb`
 
 - **إجمالي المشايخ:** 29 شيخاً
-- **إجمالي السلاسل المفرغة:** 329 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,856 درساً (142,395,450 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,861 درساً
+- **إجمالي السلاسل المفرغة:** 315 سلسلة
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,444 درساً (135,201,035 حرفاً)
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,781 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -12,16 +12,16 @@
 | 1 | محمد سعيد رمضان البوطي | `said-bouti` | 34 | 1,165 | 1,135 | [`said-bouti/`](./said-bouti/) |
 | 2 | محمد متولي الشعراوي | `sharawi` | 48 | 648 | 471 | [`sharawi/`](./sharawi/) |
 | 3 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
-| 4 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 16 | 522 | 95 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 5 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
-| 6 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
-| 7 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 170 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 8 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 9 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
-| 10 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 13 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
+| 4 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
+| 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
+| 6 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 170 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 7 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
+| 8 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
+| 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 12 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
+| 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 15 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
 | 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
@@ -171,28 +171,6 @@
 | [`s052`](./adham-alasimi/s052/) | خطب الجمعة لعام 2025م | 29 | 29 | 100.0% | 29 (100.0%) |
 | [`s053`](./adham-alasimi/s053/) | خطب الجمعة (2026م) | 19 | 28 | 67.9% | 10 (52.6%) |
 | [`s057`](./adham-alasimi/s057/) | مقتطفات وفوائد من الدروس والخطب | 1 | 10 | 10.0% | 0 (0.0%) |
-
-### الحبيب عمر بن حفيظ (`habib-omar-ibn-hafiz`)
-- إجمالي الدروس المفرغة: **522** درساً (المحاذاة: **95**) في **16** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`duaa_tadarru`](./habib-omar-ibn-hafiz/duaa_tadarru/) | أدعية وابتهالات وتضرع إلى الله | 1 | 89 | 1.1% | 0 (0.0%) |
-| [`idah_asrar`](./habib-omar-ibn-hafiz/idah_asrar/) | شرح كتاب إيضاح أسرار علوم المقربين للحبيب محمد بن عبد الله العيدروس | 49 | 97 | 50.5% | 0 (0.0%) |
-| [`irshadat_suluk`](./habib-omar-ibn-hafiz/irshadat_suluk/) | سلسلة محاضرات إرشادات السلوك (مجلس ليلة الجمعة بدار المصطفى) | 75 | 659 | 11.4% | 0 (0.0%) |
-| [`jawalan_ruh_rusul`](./habib-omar-ibn-hafiz/jawalan_ruh_rusul/) | جولان الروح في سيرة رسول الله باب الفتوح (رسل رسول الله ﷺ) | 38 | 56 | 67.9% | 0 (0.0%) |
-| [`khuluquna`](./habib-omar-ibn-hafiz/khuluquna/) | شرح كتاب «خلقنا» للحبيب عمر بن حفيظ (Our Traits) | 11 | 13 | 84.6% | 0 (0.0%) |
-| [`khutab_jumaa`](./habib-omar-ibn-hafiz/khutab_jumaa/) | خطب الجمعة والعيدين والكسوف والخسوف | 72 | 337 | 21.4% | 0 (0.0%) |
-| [`kibrit_ahmar_jordan`](./habib-omar-ibn-hafiz/kibrit_ahmar_jordan/) | شرح كتاب الكبريت الأحمر للإمام العيدروس (دورة الأردن 1446هـ) | 19 | 19 | 100.0% | 19 (100.0%) |
-| [`kibrit_ahmar_tazkiah`](./habib-omar-ibn-hafiz/kibrit_ahmar_tazkiah/) | دروس التزكية الأسبوعية: شرح كتاب الكبريت الأحمر (الشرح الأول) | 16 | 19 | 84.2% | 0 (0.0%) |
-| [`ladhati_bidhati`](./habib-omar-ibn-hafiz/ladhati_bidhati/) | شرح قصيدة «لذاتي بذاتي» للشيخ عبد الله باكثير | 14 | 14 | 100.0% | 14 (100.0%) |
-| [`mamlakat_qalb`](./habib-omar-ibn-hafiz/mamlakat_qalb/) | شرح كتاب مملكة القلب والأعضاء للحبيب عمر بن حفيظ | 13 | 15 | 86.7% | 0 (0.0%) |
-| [`mukatabat_ataiyyah`](./habib-omar-ibn-hafiz/mukatabat_ataiyyah/) | شرح كتاب المكاتبات والمناجاة الإلهية لابن عطاء الله السكندري | 28 | 28 | 100.0% | 28 (100.0%) |
-| [`munqidh_dalal`](./habib-omar-ibn-hafiz/munqidh_dalal/) | شرح كتاب المنقذ من الضلال للإمام الغزالي | 8 | 8 | 100.0% | 8 (100.0%) |
-| [`qabas_noor_ihya`](./habib-omar-ibn-hafiz/qabas_noor_ihya/) | شرح كتاب قبس النور المبين من إحياء علوم الدين | 151 | 183 | 82.5% | 0 (0.0%) |
-| [`silat_aqrabin`](./habib-omar-ibn-hafiz/silat_aqrabin/) | شرح كتاب صلة الأقربين للحبيب عمر بن حفيظ | 14 | 14 | 100.0% | 14 (100.0%) |
-| [`sullam_tawfiq`](./habib-omar-ibn-hafiz/sullam_tawfiq/) | شرح كتاب سلم التوفيق إلى محبة الله على التحقيق | 1 | 18 | 5.6% | 0 (0.0%) |
-| [`tafsir_fatiha_qisar`](./habib-omar-ibn-hafiz/tafsir_fatiha_qisar/) | تفسير سورة الفاتحة وقصار السور | 12 | 12 | 100.0% | 12 (100.0%) |
 
 ### أحمد السيد (`ahmed-alsayed`)
 - إجمالي الدروس المفرغة: **483** درساً (المحاذاة: **371**) في **34** سلسلة.
@@ -412,6 +390,14 @@
 |---|---|---:|---:|---:|---:|
 | [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 101 | 371 | 27.2% | 101 (100.0%) |
 | [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
+
+### الحبيب عمر بن حفيظ (`habib-omar-ibn-hafiz`)
+- إجمالي الدروس المفرغة: **110** درساً (المحاذاة: **15**) في **2** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`jawalan_ruh_rusul`](./habib-omar-ibn-hafiz/jawalan_ruh_rusul/) | جولان الروح في سيرة رسول الله باب الفتوح (رسل رسول الله ﷺ) | 38 | 56 | 67.9% | 0 (0.0%) |
+| [`khutab_jumaa`](./habib-omar-ibn-hafiz/khutab_jumaa/) | خطب الجمعة والعيدين والكسوف والخسوف | 72 | 337 | 21.4% | 15 (20.8%) |
 
 ### بن صايب (`bensaib`)
 - إجمالي الدروس المفرغة: **96** درساً (المحاذاة: **96**) في **1** سلسلة.
