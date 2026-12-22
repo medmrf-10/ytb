@@ -1,8 +1,8 @@
 {
-  "aligned": 265,
-  "aligned_ratio": 0.9851,
+  "aligned": 269,
+  "aligned_ratio": 0.9963,
   "category": "الحديث",
-  "coverage": 0.7251,
+  "coverage": 0.7278,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -2922,10 +2922,10 @@
       "vid": "7iJFzlyLuM8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25918,
-      "dur": 2954,
+      "dur": 2953,
       "file": "266_UNGehhd7rSM.txt",
       "n": 266,
       "stem": "266_UNGehhd7rSM",
@@ -2933,8 +2933,8 @@
       "vid": "UNGehhd7rSM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21396,
       "dur": 2408,
       "file": "267_4iIBlY-Cgtw.txt",
@@ -2944,10 +2944,10 @@
       "vid": "4iIBlY-Cgtw"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 22559,
-      "dur": 2605,
+      "dur": 2604,
       "file": "268_4yP9hEIF_Ig.txt",
       "n": 268,
       "stem": "268_4yP9hEIF_Ig",
@@ -2955,21 +2955,32 @@
       "vid": "4yP9hEIF_Ig"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21138,
-      "dur": 2400,
+      "dur": 2399,
       "file": "269_JxTyRcyN34c.txt",
       "n": 269,
       "stem": "269_JxTyRcyN34c",
       "title": "شرح موطأ الإمام مالك الدرس 269 - سعيد محمد الكملي",
       "vid": "JxTyRcyN34c"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 16872,
+      "dur": 2007,
+      "file": "270_qF4a3sQeV-Q.txt",
+      "n": 270,
+      "stem": "270_qF4a3sQeV-Q",
+      "title": "شرح موطأ الإمام مالك الدرس 270 - سعيد محمد الكملي",
+      "vid": "qF4a3sQeV-Q"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 269,
+  "transcribed": 270,
   "v": 2
 }
