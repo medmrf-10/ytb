@@ -1,8 +1,8 @@
 {
-  "aligned": 118,
-  "aligned_ratio": 0.7564,
+  "aligned": 119,
+  "aligned_ratio": 0.7391,
   "category": "الحديث",
-  "coverage": 0.4205,
+  "coverage": 0.434,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -1305,8 +1305,8 @@
       "vid": "bFU4AMmmMog"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 19368,
       "dur": 2273,
       "file": "124_W1xHB5-KqRc.txt",
@@ -1721,12 +1721,67 @@
       "stem": "161_fVPrUx6CMwE",
       "title": "شرح موطأ الإمام مالك الدرس 161 - سعيد محمد الكملي",
       "vid": "fVPrUx6CMwE"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 18755,
+      "dur": 2140,
+      "file": "162_jmoSw403CIg.txt",
+      "n": 162,
+      "stem": "162_jmoSw403CIg",
+      "title": "شرح موطأ الإمام مالك الدرس 162 - سعيد محمد الكملي",
+      "vid": "jmoSw403CIg"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 23228,
+      "dur": 2602,
+      "file": "163_gV1mEHdfX6c.txt",
+      "n": 163,
+      "stem": "163_gV1mEHdfX6c",
+      "title": "شرح موطأ الإمام مالك الدرس 163 - سعيد محمد الكملي",
+      "vid": "gV1mEHdfX6c"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 21252,
+      "dur": 2424,
+      "file": "164_H17-ogJk5Og.txt",
+      "n": 164,
+      "stem": "164_H17-ogJk5Og",
+      "title": "شرح موطأ الإمام مالك الدرس 164 - سعيد محمد الكملي",
+      "vid": "H17-ogJk5Og"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 19153,
+      "dur": 2143,
+      "file": "165_u-EAg_fXaSA.txt",
+      "n": 165,
+      "stem": "165_u-EAg_fXaSA",
+      "title": "شرح موطأ الإمام مالك الدرس 165 - سعيد محمد الكملي",
+      "vid": "u-EAg_fXaSA"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 22734,
+      "dur": 2518,
+      "file": "166_xn4yA5vB9mM.txt",
+      "n": 166,
+      "stem": "166_xn4yA5vB9mM",
+      "title": "شرح موطأ الإمام مالك الدرس 166 - سعيد محمد الكملي",
+      "vid": "xn4yA5vB9mM"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 156,
+  "transcribed": 161,
   "v": 2
 }
