@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 281 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,048 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,651 درساً
-- **إجمالي الحجم النصي:** 113,400,646 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 5,051 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,656 درساً
+- **إجمالي الحجم النصي:** 113,463,643 حرفاً
 
 ---
 
@@ -24,7 +24,7 @@
 | 4 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 7 | سعيد الكملي | `said-kamali` | 2 | 207 | 196 | [`said-kamali/`](./said-kamali/) |
+| 7 | سعيد الكملي | `said-kamali` | 2 | 210 | 201 | [`said-kamali/`](./said-kamali/) |
 | 8 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 9 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 10 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
