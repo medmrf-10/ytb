@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 315 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,463 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 5,464 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 3,854 درساً
-- **إجمالي الحجم النصي:** 135,621,405 حرفاً
+- **إجمالي الحجم النصي:** 135,642,968 حرفاً
 
 ---
 
@@ -28,7 +28,7 @@
 | 8 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | سعيد الكملي | `said-kamali` | 2 | 131 | 129 | [`said-kamali/`](./said-kamali/) |
+| 11 | سعيد الكملي | `said-kamali` | 2 | 132 | 129 | [`said-kamali/`](./said-kamali/) |
 | 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
