@@ -1,8 +1,8 @@
 {
-  "aligned": 148,
-  "aligned_ratio": 0.8605,
+  "aligned": 155,
+  "aligned_ratio": 0.8807,
   "category": "الحديث",
-  "coverage": 0.4636,
+  "coverage": 0.4744,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -1635,10 +1635,10 @@
       "vid": "KL7FimOkI-I"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21488,
-      "dur": 2483,
+      "dur": 2482,
       "file": "154_wjXhxUaZNek.txt",
       "n": 154,
       "stem": "154_wjXhxUaZNek",
@@ -1646,10 +1646,10 @@
       "vid": "wjXhxUaZNek"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 19997,
-      "dur": 2344,
+      "dur": 2343,
       "file": "155_hyeQdsp8BFc.txt",
       "n": 155,
       "stem": "155_hyeQdsp8BFc",
@@ -1657,10 +1657,10 @@
       "vid": "hyeQdsp8BFc"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 20051,
-      "dur": 2308,
+      "dur": 2307,
       "file": "156_42O2FvE318M.txt",
       "n": 156,
       "stem": "156_42O2FvE318M",
@@ -1668,10 +1668,10 @@
       "vid": "42O2FvE318M"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 20435,
-      "dur": 2316,
+      "dur": 2315,
       "file": "157_j12dMaePdUA.txt",
       "n": 157,
       "stem": "157_j12dMaePdUA",
@@ -1679,10 +1679,10 @@
       "vid": "j12dMaePdUA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21313,
-      "dur": 2440,
+      "dur": 2439,
       "file": "158_e7NAH0nRByA.txt",
       "n": 158,
       "stem": "158_e7NAH0nRByA",
@@ -1690,10 +1690,10 @@
       "vid": "e7NAH0nRByA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 20141,
-      "dur": 2274,
+      "dur": 2273,
       "file": "159_qDJDwU1etbU.txt",
       "n": 159,
       "stem": "159_qDJDwU1etbU",
@@ -1701,10 +1701,10 @@
       "vid": "qDJDwU1etbU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21647,
-      "dur": 2481,
+      "dur": 2480,
       "file": "160_nM_t6R27llk.txt",
       "n": 160,
       "stem": "160_nM_t6R27llk",
@@ -1897,12 +1897,56 @@
       "stem": "177_DnZabatZ46Y",
       "title": "شرح موطأ الإمام مالك الدرس 177 - سعيد محمد الكملي",
       "vid": "DnZabatZ46Y"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 22591,
+      "dur": 2591,
+      "file": "178_iu9G2trsEhA.txt",
+      "n": 178,
+      "stem": "178_iu9G2trsEhA",
+      "title": "شرح موطأ الإمام مالك الدرس 178 - سعيد محمد الكملي",
+      "vid": "iu9G2trsEhA"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 22055,
+      "dur": 2466,
+      "file": "179_lOXBYxs8V9E.txt",
+      "n": 179,
+      "stem": "179_lOXBYxs8V9E",
+      "title": "شرح موطأ الإمام مالك الدرس 179 - سعيد محمد الكملي",
+      "vid": "lOXBYxs8V9E"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 19992,
+      "dur": 2264,
+      "file": "180_UyemvRSx02E.txt",
+      "n": 180,
+      "stem": "180_UyemvRSx02E",
+      "title": "شرح موطأ الإمام مالك الدرس 180 - سعيد محمد الكملي",
+      "vid": "UyemvRSx02E"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 18295,
+      "dur": 1926,
+      "file": "181_KzJBWm7X8iI.txt",
+      "n": 181,
+      "stem": "181_KzJBWm7X8iI",
+      "title": "شرح موطأ الإمام مالك الدرس 181 - سعيد محمد الكملي",
+      "vid": "KzJBWm7X8iI"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 172,
+  "transcribed": 176,
   "v": 2
 }
