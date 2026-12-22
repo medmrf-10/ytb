@@ -1,8 +1,8 @@
 {
   "aligned": 253,
-  "aligned_ratio": 1.0,
+  "aligned_ratio": 0.9961,
   "category": "الحديث",
-  "coverage": 0.6819,
+  "coverage": 0.6846,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -2788,12 +2788,23 @@
       "stem": "253_bKDnkJ09T8s",
       "title": "شرح موطأ الإمام مالك الدرس 253 - سعيد محمد الكملي",
       "vid": "bKDnkJ09T8s"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 20491,
+      "dur": 2416,
+      "file": "254_IVFRIzMy80E.txt",
+      "n": 254,
+      "stem": "254_IVFRIzMy80E",
+      "title": "شرح موطأ الإمام مالك الدرس 254 - سعيد محمد الكملي",
+      "vid": "IVFRIzMy80E"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 253,
+  "transcribed": 254,
   "v": 2
 }
