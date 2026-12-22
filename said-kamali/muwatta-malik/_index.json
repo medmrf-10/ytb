@@ -1,6 +1,6 @@
 {
-  "aligned": 213,
-  "aligned_ratio": 0.9953,
+  "aligned": 214,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
   "coverage": 0.5768,
   "declared_total": 371,
@@ -2350,10 +2350,10 @@
       "vid": "ltliPwS72KI"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25010,
-      "dur": 2964,
+      "dur": 2963,
       "file": "214_An4d1Cms6Zo.txt",
       "n": 214,
       "stem": "214_An4d1Cms6Zo",
