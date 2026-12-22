@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 315 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,469 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 5,474 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 3,854 درساً
-- **إجمالي الحجم النصي:** 135,751,262 حرفاً
+- **إجمالي الحجم النصي:** 135,867,849 حرفاً
 
 ---
 
@@ -27,8 +27,8 @@
 | 7 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 8 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | سعيد الكملي | `said-kamali` | 2 | 137 | 129 | [`said-kamali/`](./said-kamali/) |
+| 10 | سعيد الكملي | `said-kamali` | 2 | 142 | 129 | [`said-kamali/`](./said-kamali/) |
+| 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
