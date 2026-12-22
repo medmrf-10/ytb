@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 315 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 5,444 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 5,449 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 3,781 درساً
-- **إجمالي الحجم النصي:** 135,201,035 حرفاً
+- **إجمالي الحجم النصي:** 135,317,536 حرفاً
 
 ---
 
@@ -29,7 +29,7 @@
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
 | 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 12 | سعيد الكملي | `said-kamali` | 2 | 112 | 112 | [`said-kamali/`](./said-kamali/) |
+| 12 | سعيد الكملي | `said-kamali` | 2 | 117 | 112 | [`said-kamali/`](./said-kamali/) |
 | 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 15 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
 | 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
