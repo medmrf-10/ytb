@@ -1,6 +1,6 @@
 {
-  "aligned": 4,
-  "aligned_ratio": 0.0889,
+  "aligned": 5,
+  "aligned_ratio": 0.1111,
   "category": "شرح علمي",
   "coverage": 0.5357,
   "declared_total": 84,
@@ -18,10 +18,10 @@
       "vid": "m-k4KVlmDBY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 39492,
-      "dur": 4231,
+      "dur": 4215,
       "file": "002_oZ_Dm_Hslkg.txt",
       "n": 2,
       "stem": "002_oZ_Dm_Hslkg",

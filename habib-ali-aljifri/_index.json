@@ -3,26 +3,96 @@
   "name_display": "الحبيب علي الجفري",
   "series": [
     {
-      "aligned": 4,
-      "aligned_pct": "8.9%",
+      "aligned": 5,
+      "aligned_pct": "11.1%",
       "category": "شرح علمي",
       "coverage": 0.5357,
       "coverage_pct": "53.6%",
       "declared_total": 84,
       "dir": "s001/",
-      "dur": 189086,
+      "dur": 189070,
       "key": "s001",
       "series_id": "jifri__s001",
       "title": "شرح كتاب قبس النور المبين مختصر إحياء علوم الدين",
       "transcribed": 45
+    },
+    {
+      "aligned": 30,
+      "aligned_pct": "100.0%",
+      "category": "برنامج رمضاني",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 30,
+      "dir": "s014/",
+      "dur": 51685,
+      "key": "s014",
+      "series_id": "jifri__s014",
+      "title": "برنامج أيها المريد - الموسم الأول (أصول السلوك والتزكية)",
+      "transcribed": 30
+    },
+    {
+      "aligned": 30,
+      "aligned_pct": "100.0%",
+      "category": "برنامج رمضاني",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 30,
+      "dir": "s015/",
+      "dur": 47133,
+      "key": "s015",
+      "series_id": "jifri__s015",
+      "title": "برنامج أيها المريد - الموسم الثاني (العقبات السبع في الطريق إلى الله - مترجم للإنجليزية)",
+      "transcribed": 30
+    },
+    {
+      "aligned": 30,
+      "aligned_pct": "100.0%",
+      "category": "برنامج رمضاني",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 30,
+      "dir": "s016/",
+      "dur": 45473,
+      "key": "s016",
+      "series_id": "jifri__s016",
+      "title": "برنامج أيها المريد - الموسم الثالث (المقامات والأحوال في السير إلى الله - مترجم للإنجليزية)",
+      "transcribed": 30
+    },
+    {
+      "aligned": 29,
+      "aligned_pct": "100.0%",
+      "category": "برنامج فكري وتزكوي",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 29,
+      "dir": "s022/",
+      "dur": 29057,
+      "key": "s022",
+      "series_id": "jifri__s022",
+      "title": "برنامج الإنسانية قبل التدين - الموسم الثاني (البرنامج الرمضاني - مترجم للإنجليزية)",
+      "transcribed": 29
+    },
+    {
+      "aligned": 41,
+      "aligned_pct": "100.0%",
+      "category": "برنامج فكري وتزكوي",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 41,
+      "dir": "s025/",
+      "dur": 72552,
+      "key": "s025",
+      "series_id": "jifri__s025",
+      "title": "برنامج الشجرة الطيبة (أصول الأخلاق المحمدية وفروعها)",
+      "transcribed": 41
     }
   ],
   "slug": "habib-ali-aljifri",
   "totals": {
-    "aligned": 4,
-    "chars": 1561304,
-    "lessons": 45,
-    "series": 1
+    "aligned": 165,
+    "chars": 3904771,
+    "lessons": 205,
+    "series": 6
   },
   "v": 2
 }

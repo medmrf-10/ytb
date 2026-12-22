@@ -1,9 +1,9 @@
 # تقرير تغطية التفريغ والمحاذاة — مستودع `ytb`
 
 - **إجمالي المشايخ:** 29 شيخاً
-- **إجمالي السلاسل المفرغة:** 281 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,051 درساً (113,463,643 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,665 درساً
+- **إجمالي السلاسل المفرغة:** 286 سلسلة
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,211 درساً (115,807,110 حرفاً)
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,826 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -16,16 +16,16 @@
 | 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 7 | سعيد الكملي | `said-kamali` | 2 | 210 | 210 | [`said-kamali/`](./said-kamali/) |
-| 8 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 9 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 10 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 11 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 12 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 13 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 14 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 15 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 16 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 17 | الحبيب علي الجفري | `habib-ali-aljifri` | 1 | 45 | 4 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
+| 8 | الحبيب علي الجفري | `habib-ali-aljifri` | 6 | 205 | 165 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
+| 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 12 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
+| 13 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 14 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 15 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 17 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
 | 18 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
 | 19 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
 | 20 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
@@ -288,6 +288,18 @@
 | [`muwatta-malik`](./said-kamali/muwatta-malik/) | شرح موطأ الإمام مالك | 199 | 371 | 53.6% | 199 (100.0%) |
 | [`s026`](./said-kamali/s026/) | خطب الجمعة والعيدين | 11 | 11 | 100.0% | 11 (100.0%) |
 
+### الحبيب علي الجفري (`habib-ali-aljifri`)
+- إجمالي الدروس المفرغة: **205** درساً (المحاذاة: **165**) في **6** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`s001`](./habib-ali-aljifri/s001/) | شرح كتاب قبس النور المبين مختصر إحياء علوم الدين | 45 | 84 | 53.6% | 5 (11.1%) |
+| [`s014`](./habib-ali-aljifri/s014/) | برنامج أيها المريد - الموسم الأول (أصول السلوك والتزكية) | 30 | 30 | 100.0% | 30 (100.0%) |
+| [`s015`](./habib-ali-aljifri/s015/) | برنامج أيها المريد - الموسم الثاني (العقبات السبع في الطريق إلى الله - مترجم للإنجليزية) | 30 | 30 | 100.0% | 30 (100.0%) |
+| [`s016`](./habib-ali-aljifri/s016/) | برنامج أيها المريد - الموسم الثالث (المقامات والأحوال في السير إلى الله - مترجم للإنجليزية) | 30 | 30 | 100.0% | 30 (100.0%) |
+| [`s022`](./habib-ali-aljifri/s022/) | برنامج الإنسانية قبل التدين - الموسم الثاني (البرنامج الرمضاني - مترجم للإنجليزية) | 29 | 29 | 100.0% | 29 (100.0%) |
+| [`s025`](./habib-ali-aljifri/s025/) | برنامج الشجرة الطيبة (أصول الأخلاق المحمدية وفروعها) | 41 | 41 | 100.0% | 41 (100.0%) |
+
 ### علي هاني العقرباوي (`ali-hani-aqrabawi`)
 - إجمالي الدروس المفرغة: **197** درساً (المحاذاة: **150**) في **14** سلسلة.
 
@@ -392,13 +404,6 @@
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
 | [`alasri-arbaa`](./saif-alasri/alasri-arbaa/) | لقاء الأربعاء | 56 | 56 | 100.0% | 0 (0.0%) |
-
-### الحبيب علي الجفري (`habib-ali-aljifri`)
-- إجمالي الدروس المفرغة: **45** درساً (المحاذاة: **4**) في **1** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`s001`](./habib-ali-aljifri/s001/) | شرح كتاب قبس النور المبين مختصر إحياء علوم الدين | 45 | 84 | 53.6% | 4 (8.9%) |
 
 ### محمد البردوني الحسيمي (`bardouni-husaymi`)
 - إجمالي الدروس المفرغة: **42** درساً (المحاذاة: **30**) في **3** سلسلة.
