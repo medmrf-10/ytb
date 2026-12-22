@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:a7w2kW9bLrQ",
- "vid": "a7w2kW9bLrQ",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 49,
- "n_src": "read",
- "title": "مجالس فقه النفس 049 | ونفس 21 | المُسخّرات والنِعم 05 | طوفان الأقصى + إجابات أسئلة",
- "title_src": "yt_titles",
- "sha256": "a8c5fe6ebb78d6cad1e42a84671c70830b53e8452acafe665340ea9ddc2f4073",
- "nh": "9ceb405f43392728cd7b8191fca8898fbb4dca614d9a0bd2d412f400751dea83",
- "chars": 83745,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/049.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/049.txt",
-   "sha256": "a8c5fe6ebb78d6cad1e42a84671c70830b53e8452acafe665340ea9ddc2f4073",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:a7w2kW9bLrQ",
+  "vid": "a7w2kW9bLrQ",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 49,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 049 | ونفس 21 | المُسخّرات والنِعم 05 | طوفان الأقصى + إجابات أسئلة",
+  "title_src": "yt_titles",
+  "sha256": "a8c5fe6ebb78d6cad1e42a84671c70830b53e8452acafe665340ea9ddc2f4073",
+  "nh": "9ceb405f43392728cd7b8191fca8898fbb4dca614d9a0bd2d412f400751dea83",
+  "chars": 83745,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/049.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/049.txt",
+      "sha256": "a8c5fe6ebb78d6cad1e42a84671c70830b53e8452acafe665340ea9ddc2f4073",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9928,
+    "spoken_align_pct": 99.28,
+    "audio_span_pct": 99.94,
+    "words": 15525,
+    "aligned": 15398,
+    "interpolated": 111,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-22 02:59"
   }
- ],
- "variants": [],
- "also_in": []
 }

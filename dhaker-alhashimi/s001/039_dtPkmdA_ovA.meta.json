@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:dtPkmdA_ovA",
- "vid": "dtPkmdA_ovA",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 39,
- "n_src": "read",
- "title": "مجالس فقه النفس 039 | ونفس 11 | من فقه المخلوقية إلى الحاجة وسننها 06",
- "title_src": "yt_titles",
- "sha256": "633cc09cb1617cab5516f1463b8aaea768105b8576b966b8a158dacfc0a012cd",
- "nh": "22f290a77dca34587fd68e952329bbb28f4b39df0fa05fcc32a57bc2cd8a594a",
- "chars": 52840,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/039.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/039.txt",
-   "sha256": "633cc09cb1617cab5516f1463b8aaea768105b8576b966b8a158dacfc0a012cd",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:dtPkmdA_ovA",
+  "vid": "dtPkmdA_ovA",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 39,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 039 | ونفس 11 | من فقه المخلوقية إلى الحاجة وسننها 06",
+  "title_src": "yt_titles",
+  "sha256": "633cc09cb1617cab5516f1463b8aaea768105b8576b966b8a158dacfc0a012cd",
+  "nh": "22f290a77dca34587fd68e952329bbb28f4b39df0fa05fcc32a57bc2cd8a594a",
+  "chars": 52840,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/039.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/039.txt",
+      "sha256": "633cc09cb1617cab5516f1463b8aaea768105b8576b966b8a158dacfc0a012cd",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.95,
+    "words": 10248,
+    "aligned": 10223,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 02:55"
   }
- ],
- "variants": [],
- "also_in": []
 }

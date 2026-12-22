@@ -1,31 +1,44 @@
 {
- "v": 1,
- "lid": "yt:oNJF2iD4Rlg",
- "vid": "oNJF2iD4Rlg",
- "sheikh": "dhaker-alhashimi",
- "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
- "n": 52,
- "n_src": "read",
- "title": "مجالس فقه النفس 052 | ونفس 24 | فقه الألم 02 | محاولات تعريف الألم | ماذا؟ ولماذا؟ وكيف؟",
- "title_src": "yt_titles",
- "sha256": "fd511f3764bec00ce0de7fb9c0ee0d470c684b6974937ce38aa4e904e1b6bc42",
- "nh": "9a981ff940e18a7d622569c3fe7c20a767a85ad290f6fbb41118371dcb7d5931",
- "chars": 64884,
- "quality": "ok",
- "winner": {
-  "store": "hw-ls",
-  "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/052.txt",
-  "commit_ts": 1791587745,
-  "head": "8a8b281"
- },
- "sources": [
-  {
-   "store": "hw-ls",
-   "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/052.txt",
-   "sha256": "fd511f3764bec00ce0de7fb9c0ee0d470c684b6974937ce38aa4e904e1b6bc42",
-   "rel": "identical"
+  "v": 1,
+  "lid": "yt:oNJF2iD4Rlg",
+  "vid": "oNJF2iD4Rlg",
+  "sheikh": "dhaker-alhashimi",
+  "row_id": "dhaker-alhashimi--hashimi-fiqh-nafs",
+  "n": 52,
+  "n_src": "read",
+  "title": "مجالس فقه النفس 052 | ونفس 24 | فقه الألم 02 | محاولات تعريف الألم | ماذا؟ ولماذا؟ وكيف؟",
+  "title_src": "yt_titles",
+  "sha256": "fd511f3764bec00ce0de7fb9c0ee0d470c684b6974937ce38aa4e904e1b6bc42",
+  "nh": "9a981ff940e18a7d622569c3fe7c20a767a85ad290f6fbb41118371dcb7d5931",
+  "chars": 64884,
+  "quality": "ok",
+  "winner": {
+    "store": "hw-ls",
+    "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/052.txt",
+    "commit_ts": 1791587745,
+    "head": "8a8b281"
+  },
+  "sources": [
+    {
+      "store": "hw-ls",
+      "path": "hawshat/playlists/lessons/hashimi-fiqh-nafs/052.txt",
+      "sha256": "fd511f3764bec00ce0de7fb9c0ee0d470c684b6974937ce38aa4e904e1b6bc42",
+      "rel": "identical"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9977,
+    "spoken_align_pct": 99.77,
+    "audio_span_pct": 99.91,
+    "words": 12586,
+    "aligned": 12551,
+    "interpolated": 29,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 03:02"
   }
- ],
- "variants": [],
- "also_in": []
 }
