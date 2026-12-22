@@ -1,6 +1,6 @@
 {
-  "aligned": 212,
-  "aligned_ratio": 0.9953,
+  "aligned": 213,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
   "coverage": 0.5741,
   "declared_total": 371,
@@ -2339,10 +2339,10 @@
       "vid": "qqd3CUk-Wfw"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 22482,
-      "dur": 2670,
+      "dur": 2669,
       "file": "213_ltliPwS72KI.txt",
       "n": 213,
       "stem": "213_ltliPwS72KI",
