@@ -3,6 +3,34 @@
   "name_display": "علي محمود العمري",
   "series": [
     {
+      "aligned": 46,
+      "aligned_pct": "100.0%",
+      "category": "العقيدة وعلم الكلام",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 46,
+      "dir": "s001/",
+      "dur": 191302,
+      "key": "s001",
+      "series_id": "omari__s001",
+      "title": "شرح كتاب الاقتصاد في الاعتقاد للإمام الغزالي",
+      "transcribed": 46
+    },
+    {
+      "aligned": 24,
+      "aligned_pct": "100.0%",
+      "category": "العقيدة وعلم الكلام",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 24,
+      "dir": "s002/",
+      "dur": 103825,
+      "key": "s002",
+      "series_id": "omari__s002",
+      "title": "شرح كتاب شرح أم البراهين للإمام السنوسي (الشرح المطوّل)",
+      "transcribed": 24
+    },
+    {
       "aligned": 14,
       "aligned_pct": "100.0%",
       "category": "العقيدة وعلم الكلام",
@@ -15,14 +43,70 @@
       "series_id": "omari__s003",
       "title": "شرح كتاب أم البراهين للإمام السنوسي (الدورة الثانية)",
       "transcribed": 14
+    },
+    {
+      "aligned": 14,
+      "aligned_pct": "100.0%",
+      "category": "المنطق والفلسفة",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 14,
+      "dir": "s009/",
+      "dur": 68865,
+      "key": "s009",
+      "series_id": "omari__s009",
+      "title": "إيضاح المبهم من معاني السلم المنورق للدمنهوري",
+      "transcribed": 14
+    },
+    {
+      "aligned": 28,
+      "aligned_pct": "100.0%",
+      "category": "المنطق والفلسفة",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 28,
+      "dir": "s010/",
+      "dur": 82166,
+      "key": "s010",
+      "series_id": "omari__s010",
+      "title": "مغني الطلاب شرح متن إيساغوجي في المنطق",
+      "transcribed": 28
+    },
+    {
+      "aligned": 32,
+      "aligned_pct": "100.0%",
+      "category": "المنطق والفلسفة",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 32,
+      "dir": "s011/",
+      "dur": 35928,
+      "key": "s011",
+      "series_id": "omari__s011",
+      "title": "شرح الحسام الكاتي على متن إيساغوجي في المنطق",
+      "transcribed": 32
+    },
+    {
+      "aligned": 10,
+      "aligned_pct": "100.0%",
+      "category": "المنطق والفلسفة",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 10,
+      "dir": "s013/",
+      "dur": 49684,
+      "key": "s013",
+      "series_id": "omari__s013",
+      "title": "دروس في الفلسفة الحديثة",
+      "transcribed": 10
     }
   ],
   "slug": "ali-mahmoud-alomari",
   "totals": {
-    "aligned": 14,
-    "chars": 509082,
-    "lessons": 14,
-    "series": 1
+    "aligned": 168,
+    "chars": 4973863,
+    "lessons": 168,
+    "series": 7
   },
   "v": 2
 }

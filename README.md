@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 255 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 4,265 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 2,910 درساً
-- **إجمالي الحجم النصي:** 99,801,535 حرفاً
+- **السلاسل المفرّغة:** 261 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 4,419 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,064 درساً
+- **إجمالي الحجم النصي:** 104,266,316 حرفاً
 
 ---
 
@@ -27,22 +27,22 @@
 | 7 | محمد البردوني الحسيمي | `bardouni-husaymi` | 5 | 207 | 195 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
 | 8 | الحبيب علي الجفري | `habib-ali-aljifri` | 6 | 205 | 165 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
 | 9 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 12 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 13 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 14 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 15 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 17 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 18 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
-| 19 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 20 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 21 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |
-| 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
-| 23 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
-| 24 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
-| 25 | علي محمود العمري | `ali-mahmoud-alomari` | 1 | 14 | 14 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
+| 10 | علي محمود العمري | `ali-mahmoud-alomari` | 7 | 168 | 168 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
+| 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
+| 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 17 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
+| 19 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
+| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
+| 22 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |
+| 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
+| 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
+| 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
 | 26 | bilal-aji | `bilal-aji` | 1 | 6 | 0 | [`bilal-aji/`](./bilal-aji/) |
 | 27 | محمد بومعراف | `Boumaraf` | 1 | 3 | 0 | [`Boumaraf/`](./Boumaraf/) |
 | 28 | دروس غير منسوبة | `unattributed` | 1 | 1 | 0 | [`unattributed/`](./unattributed/) |
