@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 7,114 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 7,115 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 4,964 درساً
-- **إجمالي الحجم النصي:** 166,872,562 حرفاً
+- **إجمالي الحجم النصي:** 166,892,696 حرفاً
 
 ---
 
@@ -27,7 +27,7 @@
 | 7 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 8 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 241 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 9 | محمد البردوني الحسيمي | `bardouni-husaymi` | 16 | 343 | 285 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 10 | سعيد الكملي | `said-kamali` | 2 | 289 | 289 | [`said-kamali/`](./said-kamali/) |
+| 10 | سعيد الكملي | `said-kamali` | 2 | 290 | 289 | [`said-kamali/`](./said-kamali/) |
 | 11 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 12 | مولود السريري | `mouloud-sariri` | 17 | 265 | 242 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 13 | محمد الحسن الددو | `daddo` | 17 | 244 | 205 | [`daddo/`](./daddo/) |
@@ -49,4 +49,22 @@
 | 29 | khutab | `khutab` | 5 | 0 | 0 | [`khutab/`](./khutab/) |
 
 > التفاصيل الكاملة لكل سلسلة داخل كل شيخ موجودة في [`COVERAGE.md`](./COVERAGE.md) وفي [`catalog.json`](./catalog.json).
+
+---
+
+## 3. هيكل المستودع القياسي
+
+```text
+ytb/
+  README.md                       # الواجهة الرئيسية والإحصاءات العامة
+  COVERAGE.md                     # تقرير التغطية التفصيلي لكل شيخ وسلسلة
+  catalog.json                    # الفهرس المركزي المهيكل
+  <sheikh-slug>/                  # مجلد الشيخ + _sheikh.json + _index.json
+    <s_code>/                     # مجلد السلسلة القياسي (مثل s001) + _meta.json + _index.json
+      <NNN>_<vid>.txt             # النص العربي المطهّر للمحاضرة
+      <NNN>_<vid>.align.json      # المحاذاة الصوتية الدقيقة (كلمة بكلمة بالثانية)
+      <NNN>_<vid>.meta.json       # البيانات الوصفية للمحاضرة
+  tools/                          # أدوات الفهرسة والتحقق (build_index.py)
+  _meta/                          # سجلات الجرد والتحقق المرجعية
+```
 
