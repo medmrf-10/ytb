@@ -35,7 +35,7 @@
   "variants": [],
   "also_in": [],
   "align": {
-    "engine": "ctc-pure-mac-mps",
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
     "cov": 0.9998,
     "spoken_align_pct": 99.98,
@@ -43,8 +43,8 @@
     "words": 4440,
     "aligned": 4428,
     "interpolated": 1,
-    "retried_without_silence_compact": false,
+    "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-10-21 08:47"
+    "at": "2026-12-22 11:21"
   }
 }
