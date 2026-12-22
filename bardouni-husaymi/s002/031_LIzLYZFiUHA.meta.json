@@ -44,16 +44,16 @@
     "adham-alasimi--alasimi-um-baraheen"
   ],
   "align": {
-    "engine": "ctc-pure-mac-mps",
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-    "cov": 0.9999,
-    "spoken_align_pct": 99.99,
+    "cov": 0.9996,
+    "spoken_align_pct": 99.96,
     "audio_span_pct": 99.89,
     "words": 6799,
-    "aligned": 6798,
-    "interpolated": 1,
-    "retried_without_silence_compact": false,
+    "aligned": 6796,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-10-20 20:41"
+    "at": "2026-12-22 05:28"
   }
 }
