@@ -6,16 +6,16 @@
   "model": "gemini-3.8-flash-high",
   "ok": true,
   "align": {
-    "engine": "ctc-pure-mac-mps",
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-    "cov": 0.9925,
-    "spoken_align_pct": 99.25,
-    "audio_span_pct": 99.97,
+    "cov": 0.9651,
+    "spoken_align_pct": 96.51,
+    "audio_span_pct": 99.95,
     "words": 7700,
-    "aligned": 7427,
-    "interpolated": 56,
-    "retried_without_silence_compact": false,
+    "aligned": 7222,
+    "interpolated": 261,
+    "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-10-20 15:19"
+    "at": "2026-12-22 11:44"
   }
 }
