@@ -47,16 +47,16 @@
     "archive": "_fix/english-preamble/ali-mahmoud-alomari__alamri-mughni__003_Y1Wt5gzzcNo.txt.orig"
   },
   "align": {
-    "engine": "ctc-pure-mac-mps",
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-    "cov": 0.9981,
-    "spoken_align_pct": 99.81,
-    "audio_span_pct": 99.96,
+    "cov": 0.999,
+    "spoken_align_pct": 99.9,
+    "audio_span_pct": 99.97,
     "words": 1031,
-    "aligned": 1025,
-    "interpolated": 2,
-    "retried_without_silence_compact": false,
+    "aligned": 1026,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-10-20 14:39"
+    "at": "2026-12-22 09:38"
   }
 }
