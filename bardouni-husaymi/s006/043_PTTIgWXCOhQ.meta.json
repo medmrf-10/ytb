@@ -29,19 +29,16 @@
   "variants": [],
   "also_in": [],
   "align": {
-    "engine": "ctc-pure-mac-mps",
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
     "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-    "cov": 0.9969,
-    "spoken_align_pct": 99.69,
-    "audio_span_pct": 100.0,
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.99,
     "words": 3588,
-    "aligned": 3577,
-    "interpolated": 11,
-    "retried_without_silence_compact": false,
+    "aligned": 3586,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
     "local_agc_applied": false,
-    "at": "2026-10-23 20:32",
-    "stripped_reasons": [
-      "METADATA_HEADER"
-    ]
+    "at": "2026-12-22 05:40"
   }
 }
