@@ -9,7 +9,7 @@
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
 - **الدروس المفرّغة نصياً (`.txt`):** 7,154 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 4,994 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 5,004 درساً
 - **إجمالي الحجم النصي:** 167,764,302 حرفاً
 
 ---
@@ -27,7 +27,7 @@
 | 7 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 8 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 241 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 9 | محمد البردوني الحسيمي | `bardouni-husaymi` | 16 | 343 | 285 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 10 | سعيد الكملي | `said-kamali` | 2 | 329 | 319 | [`said-kamali/`](./said-kamali/) |
+| 10 | سعيد الكملي | `said-kamali` | 2 | 329 | 329 | [`said-kamali/`](./said-kamali/) |
 | 11 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 12 | مولود السريري | `mouloud-sariri` | 17 | 265 | 242 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 13 | محمد الحسن الددو | `daddo` | 17 | 244 | 205 | [`daddo/`](./daddo/) |
