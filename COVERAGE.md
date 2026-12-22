@@ -1,9 +1,9 @@
 # تقرير تغطية التفريغ والمحاذاة — مستودع `ytb`
 
 - **إجمالي المشايخ:** 29 شيخاً
-- **إجمالي السلاسل المفرغة:** 296 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,247 درساً (119,398,742 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,796 درساً
+- **إجمالي السلاسل المفرغة:** 281 سلسلة
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 5,033 درساً (113,056,518 حرفاً)
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,625 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -15,21 +15,21 @@
 | 4 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 5 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 7 | محمد الحسن الددو | `daddo` | 17 | 244 | 193 | [`daddo/`](./daddo/) |
-| 8 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
-| 9 | سعيد الكملي | `said-kamali` | 2 | 192 | 170 | [`said-kamali/`](./said-kamali/) |
-| 10 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
-| 11 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
-| 12 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 13 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 14 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 15 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 16 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 17 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 18 | الحبيب علي الجفري | `habib-ali-aljifri` | 1 | 45 | 4 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
-| 19 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
+| 7 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
+| 8 | سعيد الكملي | `said-kamali` | 2 | 192 | 170 | [`said-kamali/`](./said-kamali/) |
+| 9 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 10 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
+| 11 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 71 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
+| 12 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 13 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 14 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 15 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 16 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
+| 17 | الحبيب علي الجفري | `habib-ali-aljifri` | 1 | 45 | 4 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
+| 18 | محمد البردوني الحسيمي | `bardouni-husaymi` | 3 | 42 | 30 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
+| 19 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 20 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
+| 21 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |
 | 22 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 23 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 24 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
@@ -280,29 +280,6 @@
 | [`s101`](./ali-gomaa/s101/) | برنامج والله أعلم (قناة CBC - الحلقات والفقرات والفتاوى) | 104 | 1645 | 6.3% | 0 (0.0%) |
 | [`s106`](./ali-gomaa/s106/) | مقتطفات من البرامج الفكرية والحوارية (بودكاست مع نور الدين، وقال الإمام، الرد على خوارج العصر، مكونات العقل المسلم، ودرجات المعرفة) | 3 | 740 | 0.4% | 0 (0.0%) |
 
-### محمد الحسن الددو (`daddo`)
-- إجمالي الدروس المفرغة: **244** درساً (المحاذاة: **193**) في **17** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`ahadith_fitan_malihim`](./daddo/ahadith_fitan_malihim/) | سلسلة أحاديث الفتن والملاحم وأشراط الساعة | 22 | 22 | 100.0% | 22 (100.0%) |
-| [`barnamaj_abu_bashariya_adam`](./daddo/barnamaj_abu_bashariya_adam/) | برنامج «أبو البشرية آدم عليه السلام» (الحلقات ١ - ٢٧ كاملة) | 27 | 27 | 100.0% | 27 (100.0%) |
-| [`barnamaj_maalim_s1`](./daddo/barnamaj_maalim_s1/) | برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج) | 13 | 20 | 65.0% | 0 (0.0%) |
-| [`barnamaj_maalim_s2`](./daddo/barnamaj_maalim_s2/) | برنامج «معالم ٢» — الموسم الثاني (الحلقات الكاملة ١ - ٢٠: القصص القرآني، الإلحاد، الطلاق) | 20 | 20 | 100.0% | 20 (100.0%) |
-| [`barnamaj_maalim_s4`](./daddo/barnamaj_maalim_s4/) | برنامج «معالم ٤» — الموسم الرابع (الحلقات الكاملة: الإرهاب، الربا، المعاملات المالية) | 4 | 4 | 100.0% | 4 (100.0%) |
-| [`barnamaj_maalim_s5`](./daddo/barnamaj_maalim_s5/) | برنامج «معالم ٥» — الموسم الخامس (الحلقات الكاملة ١ - ٢٠) | 22 | 22 | 100.0% | 22 (100.0%) |
-| [`barnamaj_mafaheem_full`](./daddo/barnamaj_mafaheem_full/) | برنامج «مفاهيم» — الحلقات الكاملة (المواسم ٣، ٤، ٥، ٦) | 28 | 28 | 100.0% | 28 (100.0%) |
-| [`dawrat_amr_bil_maroof`](./daddo/dawrat_amr_bil_maroof/) | دورة الأمر بالمعروف والنهي عن المنكر وضوابط الاحتساب (الحلقات ١ - ٣) | 6 | 6 | 100.0% | 6 (100.0%) |
-| [`dawrat_sinaat_fatwa_nawazil`](./daddo/dawrat_sinaat_fatwa_nawazil/) | دورة صناعة الفتوى وأصول الإفتاء عند المالكية وفقه النوازل المعاصرة | 10 | 17 | 58.8% | 0 (0.0%) |
-| [`fiqh_muamalat`](./daddo/fiqh_muamalat/) | سلسلة دروس «فقه المعاملات» (الدروس ١ - ٦) | 7 | 7 | 100.0% | 7 (100.0%) |
-| [`madakhil_uloom_manhajiya`](./daddo/madakhil_uloom_manhajiya/) | سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي | 17 | 25 | 68.0% | 10 (58.8%) |
-| [`seerah_qadaya_s2`](./daddo/seerah_qadaya_s2/) | برنامج «السيرة النبوية وقضايا الأمة» — الموسم الثاني (الحلقات ١ - ٢٩) | 10 | 29 | 34.5% | 0 (0.0%) |
-| [`sharh_akhlaq_wa_siyar`](./daddo/sharh_akhlaq_wa_siyar/) | شرح كتاب «الأخلاق والسير في مداواة النفوس» لابن حزم (الدروس ١ - ١٦) | 18 | 18 | 100.0% | 18 (100.0%) |
-| [`sharh_jami_adab`](./daddo/sharh_jami_adab/) | شرح نظم «الجامع في الآداب الشرعية» للشيخ محمد سالم ولد عدود (الدروس ١ - ٩) | 6 | 10 | 60.0% | 4 (66.7%) |
-| [`sharh_manzouma_adoudiya`](./daddo/sharh_manzouma_adoudiya/) | شرح «المنظومة العدودية في عقيدة أهل السنة والجماعة» للشيخ محمد سالم ولد عدود (الدروس ١ - ٧) | 7 | 7 | 100.0% | 7 (100.0%) |
-| [`sharh_miftah_wusool`](./daddo/sharh_miftah_wusool/) | شرح كتاب «مفتاح الوصول إلى بناء الفروع على الأصول» للتلمساني (الدروس ١ - ١٩) | 16 | 25 | 64.0% | 7 (43.8%) |
-| [`sharh_waraqat`](./daddo/sharh_waraqat/) | شرح «متن الورقات» في أصول الفقه لإمام الحرمين الجويني (الدروس ١ - ١١) | 11 | 11 | 100.0% | 11 (100.0%) |
-
 ### علي هاني العقرباوي (`ali-hani-aqrabawi`)
 - إجمالي الدروس المفرغة: **197** درساً (المحاذاة: **150**) في **14** سلسلة.
 
@@ -450,6 +427,14 @@
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
 | [`abdelwahid-tawassul`](./muhammad-abdelwahid-hanbali/abdelwahid-tawassul/) | التوسل والاستغاثة عند الحنابلة | 38 | 38 | 100.0% | 0 (0.0%) |
+
+### محمد الحسن الددو (`daddo`)
+- إجمالي الدروس المفرغة: **30** درساً (المحاذاة: **22**) في **2** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`barnamaj_maalim_s1`](./daddo/barnamaj_maalim_s1/) | برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج) | 13 | 20 | 65.0% | 12 (92.3%) |
+| [`madakhil_uloom_manhajiya`](./daddo/madakhil_uloom_manhajiya/) | سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي | 17 | 25 | 68.0% | 10 (58.8%) |
 
 ### الشيخة جميلة الشيخ أحمد (`jamila-sheikh-ahmad`)
 - إجمالي الدروس المفرغة: **27** درساً (المحاذاة: **27**) في **1** سلسلة.
