@@ -7,10 +7,10 @@
 ## 1. الإحصاءات العامة
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
-- **السلاسل المفرّغة:** 261 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 4,444 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 3,096 درساً
-- **إجمالي الحجم النصي:** 104,812,082 حرفاً
+- **السلاسل المفرّغة:** 264 سلسلة
+- **الدروس المفرّغة نصياً (`.txt`):** 4,514 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 3,166 درساً
+- **إجمالي الحجم النصي:** 107,269,617 حرفاً
 
 ---
 
@@ -31,15 +31,15 @@
 | 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 75 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 17 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 19 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
-| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 22 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |
+| 14 | محمد الحسن الددو | `daddo` | 5 | 100 | 92 | [`daddo/`](./daddo/) |
+| 15 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 17 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 18 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
+| 20 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
+| 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |

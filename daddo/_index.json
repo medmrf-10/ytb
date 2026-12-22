@@ -17,6 +17,48 @@
       "transcribed": 13
     },
     {
+      "aligned": 20,
+      "aligned_pct": "100.0%",
+      "category": "برامج وحوارات",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 20,
+      "dir": "barnamaj_maalim_s2/",
+      "dur": 60718,
+      "key": "barnamaj_maalim_s2",
+      "series_id": "dedew__barnamaj_maalim_s2",
+      "title": "برنامج «معالم ٢» — الموسم الثاني (الحلقات الكاملة ١ - ٢٠: القصص القرآني، الإلحاد، الطلاق)",
+      "transcribed": 20
+    },
+    {
+      "aligned": 22,
+      "aligned_pct": "100.0%",
+      "category": "برامج وحوارات",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 22,
+      "dir": "barnamaj_maalim_s5/",
+      "dur": 63948,
+      "key": "barnamaj_maalim_s5",
+      "series_id": "dedew__barnamaj_maalim_s5",
+      "title": "برنامج «معالم ٥» — الموسم الخامس (الحلقات الكاملة ١ - ٢٠)",
+      "transcribed": 22
+    },
+    {
+      "aligned": 28,
+      "aligned_pct": "100.0%",
+      "category": "برامج وحوارات",
+      "coverage": 1.0,
+      "coverage_pct": "100.0%",
+      "declared_total": 28,
+      "dir": "barnamaj_mafaheem_full/",
+      "dur": 86144,
+      "key": "barnamaj_mafaheem_full",
+      "series_id": "dedew__barnamaj_mafaheem_full",
+      "title": "برنامج «مفاهيم» — الحلقات الكاملة (المواسم ٣، ٤، ٥، ٦)",
+      "transcribed": 28
+    },
+    {
       "aligned": 10,
       "aligned_pct": "58.8%",
       "category": "شرح علمي",
@@ -33,10 +75,10 @@
   ],
   "slug": "daddo",
   "totals": {
-    "aligned": 22,
-    "chars": 985298,
-    "lessons": 30,
-    "series": 2
+    "aligned": 92,
+    "chars": 3442833,
+    "lessons": 100,
+    "series": 5
   },
   "v": 2
 }

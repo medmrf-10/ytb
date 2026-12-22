@@ -1,9 +1,9 @@
 # تقرير تغطية التفريغ والمحاذاة — مستودع `ytb`
 
 - **إجمالي المشايخ:** 29 شيخاً
-- **إجمالي السلاسل المفرغة:** 261 سلسلة
-- **إجمالي الدروس المفرغة نصياً (`.txt`):** 4,444 درساً (104,812,082 حرفاً)
-- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,096 درساً
+- **إجمالي السلاسل المفرغة:** 264 سلسلة
+- **إجمالي الدروس المفرغة نصياً (`.txt`):** 4,514 درساً (107,269,617 حرفاً)
+- **إجمالي الدروس المحاذاة صوتياً (`.align.json`):** 3,166 درساً
 
 ## 1. جدول المشايخ الإجمالي
 
@@ -22,15 +22,15 @@
 | 11 | مولود السريري | `mouloud-sariri` | 2 | 138 | 136 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 12 | أيمن عبد الرحيم | `ayman-abdelrahim` | 20 | 130 | 119 | [`ayman-abdelrahim/`](./ayman-abdelrahim/) |
 | 13 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 2 | 110 | 75 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 14 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
-| 15 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
-| 16 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
-| 17 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
-| 18 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
-| 19 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
-| 20 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
-| 21 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
-| 22 | محمد الحسن الددو | `daddo` | 2 | 30 | 22 | [`daddo/`](./daddo/) |
+| 14 | محمد الحسن الددو | `daddo` | 5 | 100 | 92 | [`daddo/`](./daddo/) |
+| 15 | بن صايب | `bensaib` | 1 | 96 | 96 | [`bensaib/`](./bensaib/) |
+| 16 | معاذ سعيد حوى | `maath-hawa` | 7 | 92 | 92 | [`maath-hawa/`](./maath-hawa/) |
+| 17 | فاضل سليمان | `fadhel-sulaiman` | 3 | 89 | 0 | [`fadhel-sulaiman/`](./fadhel-sulaiman/) |
+| 18 | ذاكر الهاشمي | `dhaker-alhashimi` | 1 | 71 | 71 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
+| 19 | سيف العصري | `saif-alasri` | 1 | 56 | 0 | [`saif-alasri/`](./saif-alasri/) |
+| 20 | محمد سعيد رمضان البوطي | `said-bouti` | 1 | 54 | 54 | [`said-bouti/`](./said-bouti/) |
+| 21 | أبو بكر المشهور | `aboubakr-almashhour` | 6 | 39 | 7 | [`aboubakr-almashhour/`](./aboubakr-almashhour/) |
+| 22 | محمد عبد الواحد الحنبلي | `muhammad-abdelwahid-hanbali` | 1 | 38 | 0 | [`muhammad-abdelwahid-hanbali/`](./muhammad-abdelwahid-hanbali/) |
 | 23 | الشيخة جميلة الشيخ أحمد | `jamila-sheikh-ahmad` | 1 | 27 | 27 | [`jamila-sheikh-ahmad/`](./jamila-sheikh-ahmad/) |
 | 24 | أحمد عبد المنعم | `ahmed-abdelmonem` | 1 | 20 | 0 | [`ahmed-abdelmonem/`](./ahmed-abdelmonem/) |
 | 25 | حاتم العوني | `hatem-alaouni` | 3 | 19 | 0 | [`hatem-alaouni/`](./hatem-alaouni/) |
@@ -346,6 +346,17 @@
 | [`jawalan_ruh_rusul`](./habib-omar-ibn-hafiz/jawalan_ruh_rusul/) | جولان الروح في سيرة رسول الله باب الفتوح (رسل رسول الله ﷺ) | 38 | 56 | 67.9% | 4 (10.5%) |
 | [`khutab_jumaa`](./habib-omar-ibn-hafiz/khutab_jumaa/) | خطب الجمعة والعيدين والكسوف والخسوف | 72 | 337 | 21.4% | 71 (98.6%) |
 
+### محمد الحسن الددو (`daddo`)
+- إجمالي الدروس المفرغة: **100** درساً (المحاذاة: **92**) في **5** سلسلة.
+
+| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
+|---|---|---:|---:|---:|---:|
+| [`barnamaj_maalim_s1`](./daddo/barnamaj_maalim_s1/) | برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج) | 13 | 20 | 65.0% | 12 (92.3%) |
+| [`barnamaj_maalim_s2`](./daddo/barnamaj_maalim_s2/) | برنامج «معالم ٢» — الموسم الثاني (الحلقات الكاملة ١ - ٢٠: القصص القرآني، الإلحاد، الطلاق) | 20 | 20 | 100.0% | 20 (100.0%) |
+| [`barnamaj_maalim_s5`](./daddo/barnamaj_maalim_s5/) | برنامج «معالم ٥» — الموسم الخامس (الحلقات الكاملة ١ - ٢٠) | 22 | 22 | 100.0% | 22 (100.0%) |
+| [`barnamaj_mafaheem_full`](./daddo/barnamaj_mafaheem_full/) | برنامج «مفاهيم» — الحلقات الكاملة (المواسم ٣، ٤، ٥، ٦) | 28 | 28 | 100.0% | 28 (100.0%) |
+| [`madakhil_uloom_manhajiya`](./daddo/madakhil_uloom_manhajiya/) | سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي | 17 | 25 | 68.0% | 10 (58.8%) |
+
 ### بن صايب (`bensaib`)
 - إجمالي الدروس المفرغة: **96** درساً (المحاذاة: **96**) في **1** سلسلة.
 
@@ -414,14 +425,6 @@
 | الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
 |---|---|---:|---:|---:|---:|
 | [`abdelwahid-tawassul`](./muhammad-abdelwahid-hanbali/abdelwahid-tawassul/) | التوسل والاستغاثة عند الحنابلة | 38 | 38 | 100.0% | 0 (0.0%) |
-
-### محمد الحسن الددو (`daddo`)
-- إجمالي الدروس المفرغة: **30** درساً (المحاذاة: **22**) في **2** سلسلة.
-
-| الكود | عنوان السلسلة | المفرغ | المعلن | نسبة التفريغ | المحاذاة |
-|---|---|---:|---:|---:|---:|
-| [`barnamaj_maalim_s1`](./daddo/barnamaj_maalim_s1/) | برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج) | 13 | 20 | 65.0% | 12 (92.3%) |
-| [`madakhil_uloom_manhajiya`](./daddo/madakhil_uloom_manhajiya/) | سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي | 17 | 25 | 68.0% | 10 (58.8%) |
 
 ### الشيخة جميلة الشيخ أحمد (`jamila-sheikh-ahmad`)
 - إجمالي الدروس المفرغة: **27** درساً (المحاذاة: **27**) في **1** سلسلة.

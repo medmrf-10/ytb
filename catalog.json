@@ -3307,6 +3307,88 @@
       "slug": "habib-omar-ibn-hafiz"
     },
     {
+      "aligned": 92,
+      "chars": 3442833,
+      "lessons": 100,
+      "name": "محمد الحسن الددو",
+      "path": "daddo/",
+      "photo": "_meta/img/daddo.jpg",
+      "series": 5,
+      "series_list": [
+        {
+          "aligned": 12,
+          "aligned_pct": "92.3%",
+          "category": "برامج وحوارات",
+          "coverage": 0.65,
+          "coverage_pct": "65.0%",
+          "declared_total": 20,
+          "dir": "barnamaj_maalim_s1/",
+          "dur": 39615,
+          "key": "barnamaj_maalim_s1",
+          "series_id": "dedew__barnamaj_maalim_s1",
+          "title": "برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج)",
+          "transcribed": 13
+        },
+        {
+          "aligned": 20,
+          "aligned_pct": "100.0%",
+          "category": "برامج وحوارات",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 20,
+          "dir": "barnamaj_maalim_s2/",
+          "dur": 60718,
+          "key": "barnamaj_maalim_s2",
+          "series_id": "dedew__barnamaj_maalim_s2",
+          "title": "برنامج «معالم ٢» — الموسم الثاني (الحلقات الكاملة ١ - ٢٠: القصص القرآني، الإلحاد، الطلاق)",
+          "transcribed": 20
+        },
+        {
+          "aligned": 22,
+          "aligned_pct": "100.0%",
+          "category": "برامج وحوارات",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 22,
+          "dir": "barnamaj_maalim_s5/",
+          "dur": 63948,
+          "key": "barnamaj_maalim_s5",
+          "series_id": "dedew__barnamaj_maalim_s5",
+          "title": "برنامج «معالم ٥» — الموسم الخامس (الحلقات الكاملة ١ - ٢٠)",
+          "transcribed": 22
+        },
+        {
+          "aligned": 28,
+          "aligned_pct": "100.0%",
+          "category": "برامج وحوارات",
+          "coverage": 1.0,
+          "coverage_pct": "100.0%",
+          "declared_total": 28,
+          "dir": "barnamaj_mafaheem_full/",
+          "dur": 86144,
+          "key": "barnamaj_mafaheem_full",
+          "series_id": "dedew__barnamaj_mafaheem_full",
+          "title": "برنامج «مفاهيم» — الحلقات الكاملة (المواسم ٣، ٤، ٥، ٦)",
+          "transcribed": 28
+        },
+        {
+          "aligned": 10,
+          "aligned_pct": "58.8%",
+          "category": "شرح علمي",
+          "coverage": 0.68,
+          "coverage_pct": "68.0%",
+          "declared_total": 25,
+          "dir": "madakhil_uloom_manhajiya/",
+          "dur": 50186,
+          "key": "madakhil_uloom_manhajiya",
+          "series_id": "dedew__madakhil_uloom_manhajiya",
+          "title": "سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي",
+          "transcribed": 17
+        }
+      ],
+      "slug": "daddo"
+    },
+    {
       "aligned": 96,
       "chars": 1962464,
       "lessons": 96,
@@ -3697,46 +3779,6 @@
       "slug": "muhammad-abdelwahid-hanbali"
     },
     {
-      "aligned": 22,
-      "chars": 985298,
-      "lessons": 30,
-      "name": "محمد الحسن الددو",
-      "path": "daddo/",
-      "photo": "_meta/img/daddo.jpg",
-      "series": 2,
-      "series_list": [
-        {
-          "aligned": 12,
-          "aligned_pct": "92.3%",
-          "category": "برامج وحوارات",
-          "coverage": 0.65,
-          "coverage_pct": "65.0%",
-          "declared_total": 20,
-          "dir": "barnamaj_maalim_s1/",
-          "dur": 39615,
-          "key": "barnamaj_maalim_s1",
-          "series_id": "dedew__barnamaj_maalim_s1",
-          "title": "برنامج «معالم» — الموسم الأول (الحلقات الكاملة ١ - ٢٠: الجمعة، الجنة والنار، الزواج)",
-          "transcribed": 13
-        },
-        {
-          "aligned": 10,
-          "aligned_pct": "58.8%",
-          "category": "شرح علمي",
-          "coverage": 0.68,
-          "coverage_pct": "68.0%",
-          "declared_total": 25,
-          "dir": "madakhil_uloom_manhajiya/",
-          "dur": 50186,
-          "key": "madakhil_uloom_manhajiya",
-          "series_id": "dedew__madakhil_uloom_manhajiya",
-          "title": "سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي",
-          "transcribed": 17
-        }
-      ],
-      "slug": "daddo"
-    },
-    {
       "aligned": 27,
       "chars": 771674,
       "lessons": 27,
@@ -4004,10 +4046,10 @@
     }
   ],
   "totals": {
-    "aligned": 3096,
-    "chars": 104812082,
-    "lessons": 4444,
-    "series": 261,
+    "aligned": 3166,
+    "chars": 107269617,
+    "lessons": 4514,
+    "series": 264,
     "sheikhs": 29
   },
   "v": 2
