@@ -1,8 +1,8 @@
 {
-  "aligned": 261,
-  "aligned_ratio": 0.9886,
+  "aligned": 265,
+  "aligned_ratio": 0.9962,
   "category": "الحديث",
-  "coverage": 0.7116,
+  "coverage": 0.717,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -2878,8 +2878,8 @@
       "vid": "8CjKL2KazEE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25465,
       "dur": 2944,
       "file": "262_Vgm9-0Thltg.txt",
@@ -2889,10 +2889,10 @@
       "vid": "Vgm9-0Thltg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25522,
-      "dur": 2790,
+      "dur": 2789,
       "file": "263_pnUOoiOK5wI.txt",
       "n": 263,
       "stem": "263_pnUOoiOK5wI",
@@ -2900,8 +2900,8 @@
       "vid": "pnUOoiOK5wI"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25089,
       "dur": 2879,
       "file": "264_8y7WuhwYtoc.txt",
@@ -2909,12 +2909,34 @@
       "stem": "264_8y7WuhwYtoc",
       "title": "شرح موطأ الإمام مالك الدرس 264 - سعيد محمد الكملي",
       "vid": "8y7WuhwYtoc"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 24359,
+      "dur": 2721,
+      "file": "265_7iJFzlyLuM8.txt",
+      "n": 265,
+      "stem": "265_7iJFzlyLuM8",
+      "title": "شرح موطأ الإمام مالك الدرس 265 - سعيد محمد الكملي",
+      "vid": "7iJFzlyLuM8"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 25918,
+      "dur": 2954,
+      "file": "266_UNGehhd7rSM.txt",
+      "n": 266,
+      "stem": "266_UNGehhd7rSM",
+      "title": "شرح موطأ الإمام مالك الدرس 266 - سعيد محمد الكملي",
+      "vid": "UNGehhd7rSM"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 264,
+  "transcribed": 266,
   "v": 2
 }
