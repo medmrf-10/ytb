@@ -1,6 +1,6 @@
 {
-  "aligned": 0,
-  "aligned_ratio": 0.0,
+  "aligned": 3,
+  "aligned_ratio": 0.25,
   "category": "الفقه المالكي وقواعده",
   "coverage": 0.2143,
   "declared_total": 56,
@@ -62,10 +62,10 @@
       "vid": "sw1eYoznEms"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 10770,
-      "dur": 2049,
+      "dur": 2048,
       "file": "006_xIAhpY7RBR8.txt",
       "n": 6,
       "stem": "006_xIAhpY7RBR8",
@@ -95,10 +95,10 @@
       "vid": "HStLszjMlhI"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 4330,
-      "dur": 2026,
+      "dur": 2025,
       "file": "009_8UTwOh7dlL4.txt",
       "n": 9,
       "stem": "009_8UTwOh7dlL4",
@@ -117,8 +117,8 @@
       "vid": "MVXDryd-S4E"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 3157,
       "dur": 1764,
       "file": "011_A4lnMaNQ_Es.txt",
