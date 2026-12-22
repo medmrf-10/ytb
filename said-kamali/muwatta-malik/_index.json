@@ -1,6 +1,6 @@
 {
-  "aligned": 238,
-  "aligned_ratio": 0.9958,
+  "aligned": 239,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
   "coverage": 0.6442,
   "declared_total": 371,
@@ -2625,8 +2625,8 @@
       "vid": "h7Q2WP6z2FE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 23139,
       "dur": 2571,
       "file": "239_MWS_DLAqU20.txt",
