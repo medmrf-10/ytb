@@ -4,5 +4,18 @@
   "n": 37,
   "dur_s": 1592,
   "words": 2315,
-  "wpm": 87.2
+  "wpm": 87.2,
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.87,
+    "words": 2315,
+    "aligned": 2287,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 01:05"
+  }
 }
