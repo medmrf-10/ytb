@@ -1,0 +1,38 @@
+{
+  "v": 1,
+  "lid": "yt:hw8Za1t5cg0",
+  "vid": "hw8Za1t5cg0",
+  "sheikh": "said-kamali",
+  "row_id": "said-kamali--muwatta-malik",
+  "n": 251,
+  "n_src": "curated_yt",
+  "title": "شرح موطأ الإمام مالك الدرس 251- سعيد محمد الكملي",
+  "title_src": "yt_titles",
+  "dur_s": 2451,
+  "sha256": "f626d734000d05803b5767180282f987c26400a8930b0d7c2cdcf03ea1ce4cd4",
+  "nh": "d0bce73f260e94e960e7fcd188a7b3338b912a8c5456ee31c277f3355d6520d7",
+  "chars": 19507,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-ram",
+    "model": "gemini-4-hydrogen-low",
+    "mode": "2-half",
+    "ts": 1797946832
+  },
+  "sources": [],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9968,
+    "spoken_align_pct": 99.68,
+    "audio_span_pct": 99.95,
+    "words": 3727,
+    "aligned": 3713,
+    "interpolated": 12,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-22 15:10"
+  }
+}

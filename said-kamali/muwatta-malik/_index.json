@@ -1,8 +1,8 @@
 {
-  "aligned": 248,
-  "aligned_ratio": 0.996,
+  "aligned": 253,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
-  "coverage": 0.6712,
+  "coverage": 0.6819,
   "declared_total": 371,
   "key": "muwatta-malik",
   "lessons": [
@@ -2735,8 +2735,8 @@
       "vid": "Zw-LG5jSqTs"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 14013,
       "dur": 1665,
       "file": "249__UsJVs_cbJI.txt",
@@ -2744,12 +2744,56 @@
       "stem": "249__UsJVs_cbJI",
       "title": "شرح موطأ الإمام مالك الدرس 249- سعيد محمد الكملي",
       "vid": "_UsJVs_cbJI"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 16852,
+      "dur": 2067,
+      "file": "250_RapNEbueS4U.txt",
+      "n": 250,
+      "stem": "250_RapNEbueS4U",
+      "title": "شرح موطأ الإمام مالك الدرس 250- سعيد محمد الكملي",
+      "vid": "RapNEbueS4U"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 19507,
+      "dur": 2450,
+      "file": "251_hw8Za1t5cg0.txt",
+      "n": 251,
+      "stem": "251_hw8Za1t5cg0",
+      "title": "شرح موطأ الإمام مالك الدرس 251- سعيد محمد الكملي",
+      "vid": "hw8Za1t5cg0"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 21131,
+      "dur": 2421,
+      "file": "252_CmERqjVcOOE.txt",
+      "n": 252,
+      "stem": "252_CmERqjVcOOE",
+      "title": "شرح موطأ الإمام مالك الدرس 252 - سعيد محمد الكملي",
+      "vid": "CmERqjVcOOE"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 19222,
+      "dur": 2266,
+      "file": "253_bKDnkJ09T8s.txt",
+      "n": 253,
+      "stem": "253_bKDnkJ09T8s",
+      "title": "شرح موطأ الإمام مالك الدرس 253 - سعيد محمد الكملي",
+      "vid": "bKDnkJ09T8s"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 249,
+  "transcribed": 253,
   "v": 2
 }
