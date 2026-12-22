@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 246 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 4,446 درساً
+- **الدروس المفرّغة نصياً (`.txt`):** 4,449 درساً
 - **الدروس المحاذاة صوتياً (`.align.json`):** 3,098 درساً
-- **إجمالي الحجم النصي:** 100,383,794 حرفاً
+- **إجمالي الحجم النصي:** 100,448,887 حرفاً
 
 ---
 
@@ -22,7 +22,7 @@
 | 2 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
 | 3 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 4 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
-| 5 | سعيد الكملي | `said-kamali` | 2 | 277 | 276 | [`said-kamali/`](./said-kamali/) |
+| 5 | سعيد الكملي | `said-kamali` | 2 | 280 | 276 | [`said-kamali/`](./said-kamali/) |
 | 6 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 7 | الحبيب علي الجفري | `habib-ali-aljifri` | 7 | 216 | 166 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
 | 8 | محمد البردوني الحسيمي | `bardouni-husaymi` | 5 | 207 | 198 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
