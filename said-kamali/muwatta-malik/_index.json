@@ -1,6 +1,6 @@
 {
-  "aligned": 222,
-  "aligned_ratio": 0.9911,
+  "aligned": 224,
+  "aligned_ratio": 1.0,
   "category": "الحديث",
   "coverage": 0.6038,
   "declared_total": 371,
@@ -2449,10 +2449,10 @@
       "vid": "3qxZb2vcyU8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 21121,
-      "dur": 2475,
+      "dur": 2474,
       "file": "223_-rEbsuTYNPE.txt",
       "n": 223,
       "stem": "223_-rEbsuTYNPE",
@@ -2460,10 +2460,10 @@
       "vid": "-rEbsuTYNPE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 14763,
-      "dur": 1762,
+      "dur": 1761,
       "file": "224_6fjmFRcaAD0.txt",
       "n": 224,
       "stem": "224_6fjmFRcaAD0",
