@@ -1,8 +1,8 @@
 {
   "aligned": 318,
-  "aligned_ratio": 0.876,
+  "aligned_ratio": 0.8712,
   "category": "الحديث",
-  "coverage": 0.9706,
+  "coverage": 0.9759,
   "declared_total": 374,
   "key": "muwatta-malik",
   "lessons": [
@@ -3175,6 +3175,17 @@
       "vid": "1y3rDxkuq1s"
     },
     {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 27768,
+      "dur": 3055,
+      "file": "289_DnIVg0Fyzd0.txt",
+      "n": 289,
+      "stem": "289_DnIVg0Fyzd0",
+      "title": "شرح موطأ الإمام مالك الدرس 289 - سعيد محمد الكملي",
+      "vid": "DnIVg0Fyzd0"
+    },
+    {
       "align_coverage": 100.0,
       "aligned": true,
       "chars": 18771,
@@ -3998,12 +4009,23 @@
       "stem": "373_wLSY05cQY6Q",
       "title": "مجالس الموطأ - 373- كتاب الاعتكاف ـ الشَّيخ سَعيد الكَمَلي",
       "vid": "wLSY05cQY6Q"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 26764,
+      "dur": 3009,
+      "file": "374_n8qb2wlN3Yo.txt",
+      "n": 374,
+      "stem": "374_n8qb2wlN3Yo",
+      "title": "مجالس الموطأ - 374- كتاب الاعتكاف ـ الشَّيخ سَعيد الكَمَلي",
+      "vid": "n8qb2wlN3Yo"
     }
   ],
   "series_id": "said-kamali__muwatta-malik",
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 363,
+  "transcribed": 365,
   "v": 2
 }
