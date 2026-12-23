@@ -1,8 +1,8 @@
 {
   "aligned": 318,
-  "aligned_ratio": 0.8712,
+  "aligned_ratio": 0.8641,
   "category": "الحديث",
-  "coverage": 0.9759,
+  "coverage": 0.984,
   "declared_total": 374,
   "key": "muwatta-malik",
   "lessons": [
@@ -3186,6 +3186,39 @@
       "vid": "DnIVg0Fyzd0"
     },
     {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 24422,
+      "dur": 2774,
+      "file": "290_HZMLfjc7shA.txt",
+      "n": 290,
+      "stem": "290_HZMLfjc7shA",
+      "title": "شرح موطأ الإمام مالك الدرس 290 - سعيد محمد الكملي",
+      "vid": "HZMLfjc7shA"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 26198,
+      "dur": 3307,
+      "file": "291_1nPc5YO002o.txt",
+      "n": 291,
+      "stem": "291_1nPc5YO002o",
+      "title": "شرح موطأ الإمام مالك الدرس 291- سعيد محمد الكملي",
+      "vid": "1nPc5YO002o"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 24609,
+      "dur": 3036,
+      "file": "292_u7C4EOGIRm0.txt",
+      "n": 292,
+      "stem": "292_u7C4EOGIRm0",
+      "title": "شرح موطأ الإمام مالك الدرس 292 - سعيد محمد الكملي",
+      "vid": "u7C4EOGIRm0"
+    },
+    {
       "align_coverage": 100.0,
       "aligned": true,
       "chars": 18771,
@@ -4026,6 +4059,6 @@
   "sheikh": "said-kamali",
   "sheikh_name": "سعيد الكملي",
   "title": "شرح موطأ الإمام مالك",
-  "transcribed": 365,
+  "transcribed": 368,
   "v": 2
 }
