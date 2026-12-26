@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:7Dy96eDxsQs",
- "vid": "7Dy96eDxsQs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 49,
- "n_src": "manifest",
- "title": "الدرس 46: موجبات الغسل | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5057,
- "sha256": "a478a0a52d274bacfbb79e548d28431e1d3e78411cecebaea6d7d09f551a88c4",
- "nh": "699c94351c24f9907cd2375bcd26fc41cf1c97fc10b549a8735321d6d85d997f",
- "chars": 39912,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(7.89cps)",
-  "transcribed_at": "2026-12-26T10:21:06.828667+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "7Dy96eDxsQs",
-   "url": "https://www.youtube.com/watch?v=7Dy96eDxsQs"
+  "v": 1,
+  "lid": "yt:7Dy96eDxsQs",
+  "vid": "7Dy96eDxsQs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 49,
+  "n_src": "manifest",
+  "title": "الدرس 46: موجبات الغسل | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5057,
+  "sha256": "a478a0a52d274bacfbb79e548d28431e1d3e78411cecebaea6d7d09f551a88c4",
+  "nh": "699c94351c24f9907cd2375bcd26fc41cf1c97fc10b549a8735321d6d85d997f",
+  "chars": 39912,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(7.89cps)",
+    "transcribed_at": "2026-12-26T10:21:06.828667+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "7Dy96eDxsQs",
+      "url": "https://www.youtube.com/watch?v=7Dy96eDxsQs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9971,
+    "spoken_align_pct": 99.71,
+    "audio_span_pct": 99.86,
+    "words": 7628,
+    "aligned": 7585,
+    "interpolated": 22,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:50"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,8 +1,8 @@
 {
-  "aligned": 44,
-  "aligned_ratio": 0.9167,
+  "aligned": 46,
+  "aligned_ratio": 0.92,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.0462,
+  "coverage": 0.0481,
   "declared_total": 1040,
   "key": "s001",
   "lessons": [
@@ -491,8 +491,8 @@
       "vid": "hOlE4_nwTSQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 46066,
       "dur": 5357,
       "file": "046_xx2tP1sbclM.txt",
@@ -502,8 +502,8 @@
       "vid": "xx2tP1sbclM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 39913,
       "dur": 5057,
       "file": "049_7Dy96eDxsQs.txt",
@@ -533,12 +533,34 @@
       "stem": "427_Shyyc7lQF0A",
       "title": "شرح مختصر خليل： العلامة الفقيه مولود السريري ｜ المحاضرة 422｜ كتاب الحج ｜ مواقيت",
       "vid": "Shyyc7lQF0A"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 26522,
+      "dur": 3132,
+      "file": "781_tgxWvWHTfMA.txt",
+      "n": 781,
+      "stem": "781_tgxWvWHTfMA",
+      "title": "الدرس 777: تتمة باب في النكاح | شرح مختصر خليل",
+      "vid": "tgxWvWHTfMA"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 25455,
+      "dur": 2919,
+      "file": "784_MgWadnIc-jA.txt",
+      "n": 784,
+      "stem": "784_MgWadnIc-jA",
+      "title": "الدرس 780: عيوب الرد من باب النكاح | شرح مختصر خليل",
+      "vid": "MgWadnIc-jA"
     }
   ],
   "series_id": "sariri__s001",
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل الإيلاء — الدروس 1 – 1036)",
-  "transcribed": 48,
+  "transcribed": 50,
   "v": 2
 }
