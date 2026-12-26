@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:vFNSQ800EY8",
- "vid": "vFNSQ800EY8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 861,
- "n_src": "manifest",
- "title": "الدرس 857: تتمة أحكام الصداق | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4394,
- "sha256": "f30aac8e5ae95e2093d9b08adf7d165323a13b053724a4dd2f834ac97ede27e9",
- "nh": "68509863b02289d16c62fba5dff03dcbf878cf597801418f50c490b49bd8a7bc",
- "chars": 39544,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.00cps)",
-  "transcribed_at": "2026-12-26T11:35:16.521735+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "vFNSQ800EY8",
-   "url": "https://www.youtube.com/watch?v=vFNSQ800EY8"
+  "v": 1,
+  "lid": "yt:vFNSQ800EY8",
+  "vid": "vFNSQ800EY8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 861,
+  "n_src": "manifest",
+  "title": "الدرس 857: تتمة أحكام الصداق | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4394,
+  "sha256": "f30aac8e5ae95e2093d9b08adf7d165323a13b053724a4dd2f834ac97ede27e9",
+  "nh": "68509863b02289d16c62fba5dff03dcbf878cf597801418f50c490b49bd8a7bc",
+  "chars": 39544,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.00cps)",
+    "transcribed_at": "2026-12-26T11:35:16.521735+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "vFNSQ800EY8",
+      "url": "https://www.youtube.com/watch?v=vFNSQ800EY8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9935,
+    "spoken_align_pct": 99.35,
+    "audio_span_pct": 100.0,
+    "words": 7559,
+    "aligned": 7467,
+    "interpolated": 49,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 13:33"
   }
- ],
- "variants": [],
- "also_in": []
 }
