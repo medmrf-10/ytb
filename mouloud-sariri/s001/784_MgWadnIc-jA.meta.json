@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:MgWadnIc-jA",
- "vid": "MgWadnIc-jA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 784,
- "n_src": "manifest",
- "title": "الدرس 780: عيوب الرد من باب النكاح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 2919,
- "sha256": "ca47c4da22e16eeaa9e51d333eb38169adeabbe6e5c1525982f95837fd9f2e97",
- "nh": "54e9913cf72854910f7978dc60712edca10f6f092412cc923be7319a95834eef",
- "chars": 25454,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(8.72cps)",
-  "transcribed_at": "2026-12-26T10:50:40.758779+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "MgWadnIc-jA",
-   "url": "https://www.youtube.com/watch?v=MgWadnIc-jA"
+  "v": 1,
+  "lid": "yt:MgWadnIc-jA",
+  "vid": "MgWadnIc-jA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 784,
+  "n_src": "manifest",
+  "title": "الدرس 780: عيوب الرد من باب النكاح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 2919,
+  "sha256": "ca47c4da22e16eeaa9e51d333eb38169adeabbe6e5c1525982f95837fd9f2e97",
+  "nh": "54e9913cf72854910f7978dc60712edca10f6f092412cc923be7319a95834eef",
+  "chars": 25454,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(8.72cps)",
+    "transcribed_at": "2026-12-26T10:50:40.758779+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "MgWadnIc-jA",
+      "url": "https://www.youtube.com/watch?v=MgWadnIc-jA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.98,
+    "words": 4891,
+    "aligned": 4859,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 12:09"
   }
- ],
- "variants": [],
- "also_in": []
 }
