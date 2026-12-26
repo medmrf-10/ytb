@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:YB3SPmlLQrE",
- "vid": "YB3SPmlLQrE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 18,
- "n_src": "manifest",
- "title": "الدرس 18: تتمة ما يعسر الاحتراز منه والمعفو عنه من النجس | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6625,
- "sha256": "301305afeeb5bc068cb16ee0460661cc16f5666c94fba3e3b3024007f40c1483",
- "nh": "800d16c7d1a9cb0aa6e7de4dd8ae220125e379d74f70c3d3508ef376a3c62b54",
- "chars": 51383,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "8-chunks(7.76cps)",
-  "transcribed_at": "2026-12-26T09:16:59.090953+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "YB3SPmlLQrE",
-   "url": "https://www.youtube.com/watch?v=YB3SPmlLQrE"
+  "v": 1,
+  "lid": "yt:YB3SPmlLQrE",
+  "vid": "YB3SPmlLQrE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 18,
+  "n_src": "manifest",
+  "title": "الدرس 18: تتمة ما يعسر الاحتراز منه والمعفو عنه من النجس | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6625,
+  "sha256": "301305afeeb5bc068cb16ee0460661cc16f5666c94fba3e3b3024007f40c1483",
+  "nh": "800d16c7d1a9cb0aa6e7de4dd8ae220125e379d74f70c3d3508ef376a3c62b54",
+  "chars": 51383,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "8-chunks(7.76cps)",
+    "transcribed_at": "2026-12-26T09:16:59.090953+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "YB3SPmlLQrE",
+      "url": "https://www.youtube.com/watch?v=YB3SPmlLQrE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9954,
+    "spoken_align_pct": 99.54,
+    "audio_span_pct": 99.9,
+    "words": 9713,
+    "aligned": 9642,
+    "interpolated": 45,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:26"
   }
- ],
- "variants": [],
- "also_in": []
 }

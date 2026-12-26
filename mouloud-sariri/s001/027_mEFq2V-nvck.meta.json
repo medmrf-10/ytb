@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:mEFq2V-nvck",
- "vid": "mEFq2V-nvck",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 27,
- "n_src": "manifest",
- "title": "الدرس 25: تتمة فرائض الوضوء: غسل الرجلين | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4944,
- "sha256": "cb8ad037b75f78a6b0fb4eb4b01827949379b5177082842c20a4ace5f902e4a1",
- "nh": "30d3ec720f8985d7ab4a76d553cce6b03b944768931c0c7ca5c3508002c565c6",
- "chars": 40063,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(8.10cps)",
-  "transcribed_at": "2026-12-26T09:16:47.606097+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "mEFq2V-nvck",
-   "url": "https://www.youtube.com/watch?v=mEFq2V-nvck"
+  "v": 1,
+  "lid": "yt:mEFq2V-nvck",
+  "vid": "mEFq2V-nvck",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 27,
+  "n_src": "manifest",
+  "title": "الدرس 25: تتمة فرائض الوضوء: غسل الرجلين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4944,
+  "sha256": "cb8ad037b75f78a6b0fb4eb4b01827949379b5177082842c20a4ace5f902e4a1",
+  "nh": "30d3ec720f8985d7ab4a76d553cce6b03b944768931c0c7ca5c3508002c565c6",
+  "chars": 40063,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(8.10cps)",
+    "transcribed_at": "2026-12-26T09:16:47.606097+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "mEFq2V-nvck",
+      "url": "https://www.youtube.com/watch?v=mEFq2V-nvck"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.993,
+    "spoken_align_pct": 99.3,
+    "audio_span_pct": 99.87,
+    "words": 7260,
+    "aligned": 7142,
+    "interpolated": 50,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:37"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:GzmBUKyWzt0",
- "vid": "GzmBUKyWzt0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 20,
- "n_src": "manifest",
- "title": "الدرس 19 (الجزء 2): تتمة المعفو عنه من النجس 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 1439,
- "sha256": "74f119772b27599b913f2a61ca745e736e846313889a8312bcdab25b153e03db",
- "nh": "9d7ed273170a3fdccfe8bed12fa50dbf1607bfbfb3352f0ca17f9852e2043152",
- "chars": 14069,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "2-chunks(9.78cps)",
-  "transcribed_at": "2026-12-26T09:01:19.358881+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "GzmBUKyWzt0",
-   "url": "https://www.youtube.com/watch?v=GzmBUKyWzt0"
+  "v": 1,
+  "lid": "yt:GzmBUKyWzt0",
+  "vid": "GzmBUKyWzt0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 20,
+  "n_src": "manifest",
+  "title": "الدرس 19 (الجزء 2): تتمة المعفو عنه من النجس 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 1439,
+  "sha256": "74f119772b27599b913f2a61ca745e736e846313889a8312bcdab25b153e03db",
+  "nh": "9d7ed273170a3fdccfe8bed12fa50dbf1607bfbfb3352f0ca17f9852e2043152",
+  "chars": 14069,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "2-chunks(9.78cps)",
+    "transcribed_at": "2026-12-26T09:01:19.358881+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "GzmBUKyWzt0",
+      "url": "https://www.youtube.com/watch?v=GzmBUKyWzt0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9884,
+    "spoken_align_pct": 98.84,
+    "audio_span_pct": 99.56,
+    "words": 2601,
+    "aligned": 2555,
+    "interpolated": 30,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:28"
   }
- ],
- "variants": [],
- "also_in": []
 }

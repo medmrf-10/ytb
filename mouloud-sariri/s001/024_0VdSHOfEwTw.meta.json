@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:0VdSHOfEwTw",
- "vid": "0VdSHOfEwTw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 24,
- "n_src": "manifest",
- "title": "الدرس 23: تتمة فرائض الوضوء: غسل اليدين إلى المرفقين | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5218,
- "sha256": "ff8c22e36584acc7714e933813f3cb07f11ba3539889812397b70bb62ff27e60",
- "nh": "7f52b3b0e92cffe71c4b13319cfb70ad5452c779ad1528f4480d12bbca52a453",
- "chars": 44598,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(8.55cps)",
-  "transcribed_at": "2026-12-26T09:13:45.878827+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "0VdSHOfEwTw",
-   "url": "https://www.youtube.com/watch?v=0VdSHOfEwTw"
+  "v": 1,
+  "lid": "yt:0VdSHOfEwTw",
+  "vid": "0VdSHOfEwTw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 24,
+  "n_src": "manifest",
+  "title": "الدرس 23: تتمة فرائض الوضوء: غسل اليدين إلى المرفقين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5218,
+  "sha256": "ff8c22e36584acc7714e933813f3cb07f11ba3539889812397b70bb62ff27e60",
+  "nh": "7f52b3b0e92cffe71c4b13319cfb70ad5452c779ad1528f4480d12bbca52a453",
+  "chars": 44598,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(8.55cps)",
+    "transcribed_at": "2026-12-26T09:13:45.878827+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "0VdSHOfEwTw",
+      "url": "https://www.youtube.com/watch?v=0VdSHOfEwTw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9972,
+    "spoken_align_pct": 99.72,
+    "audio_span_pct": 99.89,
+    "words": 8456,
+    "aligned": 8418,
+    "interpolated": 24,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:34"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:S0flIKJ78NA",
- "vid": "S0flIKJ78NA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 21,
- "n_src": "manifest",
- "title": "الدرس 20: تتمة المعفو عنه من النجس 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5320,
- "sha256": "23d631efbeb93e9fb6ed56602b79ffb0563b9cabc6040229ab2d7822ce7ff332",
- "nh": "cad3259464a50e118189d29a39bae718ecec6f65111a4d6e4842c724909ab577",
- "chars": 41871,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(7.87cps)",
-  "transcribed_at": "2026-12-26T09:13:48.735721+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "S0flIKJ78NA",
-   "url": "https://www.youtube.com/watch?v=S0flIKJ78NA"
+  "v": 1,
+  "lid": "yt:S0flIKJ78NA",
+  "vid": "S0flIKJ78NA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 21,
+  "n_src": "manifest",
+  "title": "الدرس 20: تتمة المعفو عنه من النجس 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5320,
+  "sha256": "23d631efbeb93e9fb6ed56602b79ffb0563b9cabc6040229ab2d7822ce7ff332",
+  "nh": "cad3259464a50e118189d29a39bae718ecec6f65111a4d6e4842c724909ab577",
+  "chars": 41871,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(7.87cps)",
+    "transcribed_at": "2026-12-26T09:13:48.735721+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "S0flIKJ78NA",
+      "url": "https://www.youtube.com/watch?v=S0flIKJ78NA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9996,
+    "spoken_align_pct": 99.96,
+    "audio_span_pct": 99.88,
+    "words": 7991,
+    "aligned": 7986,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:30"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,8 +1,8 @@
 {
-  "aligned": 16,
-  "aligned_ratio": 0.5333,
+  "aligned": 29,
+  "aligned_ratio": 0.8056,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.0288,
+  "coverage": 0.0346,
   "declared_total": 1040,
   "key": "s001",
   "lessons": [
@@ -172,8 +172,8 @@
       "vid": "RECQJnGuK8w"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 53566,
       "dur": 6846,
       "file": "016_dVtUlKHT2b8.txt",
@@ -194,8 +194,8 @@
       "vid": "eXC_qIgaDvw"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 51384,
       "dur": 6625,
       "file": "018_YB3SPmlLQrE.txt",
@@ -205,8 +205,8 @@
       "vid": "YB3SPmlLQrE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 45203,
       "dur": 5450,
       "file": "019_6DykqLtm82Y.txt",
@@ -216,10 +216,10 @@
       "vid": "6DykqLtm82Y"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 14070,
-      "dur": 1439,
+      "dur": 1438,
       "file": "020_GzmBUKyWzt0.txt",
       "n": 20,
       "stem": "020_GzmBUKyWzt0",
@@ -227,8 +227,8 @@
       "vid": "GzmBUKyWzt0"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 41872,
       "dur": 5320,
       "file": "021_S0flIKJ78NA.txt",
@@ -238,8 +238,8 @@
       "vid": "S0flIKJ78NA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 44026,
       "dur": 5219,
       "file": "022_qvv__epCXkU.txt",
@@ -249,8 +249,8 @@
       "vid": "qvv__epCXkU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 44874,
       "dur": 5454,
       "file": "023_5exoQK9KaP8.txt",
@@ -260,8 +260,8 @@
       "vid": "5exoQK9KaP8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 44599,
       "dur": 5218,
       "file": "024_0VdSHOfEwTw.txt",
@@ -271,8 +271,8 @@
       "vid": "0VdSHOfEwTw"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 44580,
       "dur": 5438,
       "file": "025_5LUkgFzMRWE.txt",
@@ -282,8 +282,8 @@
       "vid": "5LUkgFzMRWE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 12953,
       "dur": 1302,
       "file": "026_aGrAj3AqoAA.txt",
@@ -293,8 +293,8 @@
       "vid": "aGrAj3AqoAA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 40064,
       "dur": 4944,
       "file": "027_mEFq2V-nvck.txt",
@@ -304,8 +304,52 @@
       "vid": "mEFq2V-nvck"
     },
     {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 46142,
+      "dur": 5439,
+      "file": "028_q_C0UYCkO0c.txt",
+      "n": 28,
+      "stem": "028_q_C0UYCkO0c",
+      "title": "الدرس 26: تتمة فرائض الوضوء: حقيقة الدلك والموالاة والنية | شرح مختصر خليل",
+      "vid": "q_C0UYCkO0c"
+    },
+    {
       "align_coverage": null,
       "aligned": false,
+      "chars": 49330,
+      "dur": 6262,
+      "file": "029_a1yNOVQHVNc.txt",
+      "n": 29,
+      "stem": "029_a1yNOVQHVNc",
+      "title": "الدرس 27: تتمة فرائض الوضوء: مسائل متعلقة بالنية | شرح مختصر خليل",
+      "vid": "a1yNOVQHVNc"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 43529,
+      "dur": 5448,
+      "file": "030_mHm46WHH_uM.txt",
+      "n": 30,
+      "stem": "030_mHm46WHH_uM",
+      "title": "الدرس 28: تتمة مسائل النية 02 - وسنن الوضوء | شرح مختصر خليل",
+      "vid": "mHm46WHH_uM"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 50019,
+      "dur": 5950,
+      "file": "031_jQ6fLO5TuN0.txt",
+      "n": 31,
+      "stem": "031_jQ6fLO5TuN0",
+      "title": "الدرس 29: تتمة سنن الوضوء 02 | شرح مختصر خليل",
+      "vid": "jQ6fLO5TuN0"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 22099,
       "dur": 2867,
       "file": "032_JK3HsQkmqw4.txt",
@@ -313,6 +357,28 @@
       "stem": "032_JK3HsQkmqw4",
       "title": "الدرس 30 (الجزء 1): تتمة سنن الوضوء 03 - فضائل الوضوء | شرح مختصر خليل",
       "vid": "JK3HsQkmqw4"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 29147,
+      "dur": 3232,
+      "file": "033_e7_XxZHEtt0.txt",
+      "n": 33,
+      "stem": "033_e7_XxZHEtt0",
+      "title": "الدرس 30 (الجزء 2): تتمة سنن الوضوء وفضائله | شرح مختصر خليل",
+      "vid": "e7_XxZHEtt0"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 53376,
+      "dur": 5910,
+      "file": "034_KAm8QskEsRg.txt",
+      "n": 34,
+      "stem": "034_KAm8QskEsRg",
+      "title": "الدرس 31: تتمة فضائل الوضوء 02 | شرح مختصر خليل",
+      "vid": "KAm8QskEsRg"
     },
     {
       "align_coverage": null,
@@ -341,6 +407,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل الإيلاء — الدروس 1 – 1036)",
-  "transcribed": 30,
+  "transcribed": 36,
   "v": 2
 }

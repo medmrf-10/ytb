@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:dVtUlKHT2b8",
- "vid": "dVtUlKHT2b8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 16,
- "n_src": "manifest",
- "title": "الدرس 16: تتمة أحكام إزالة النجاسة وما يعفى عنه منها | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6846,
- "sha256": "99e9f44333dd64a271325d4b5f17c0e5a180760aee438452c0ebdf0508b1fe92",
- "nh": "0ac7c100fc2bb563d26c4a6b22e95457eb455dd4bb6a6ea4812fabb17cb0f683",
- "chars": 53565,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "8-chunks(7.82cps)",
-  "transcribed_at": "2026-12-26T08:59:15.430829+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "dVtUlKHT2b8",
-   "url": "https://www.youtube.com/watch?v=dVtUlKHT2b8"
+  "v": 1,
+  "lid": "yt:dVtUlKHT2b8",
+  "vid": "dVtUlKHT2b8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 16,
+  "n_src": "manifest",
+  "title": "الدرس 16: تتمة أحكام إزالة النجاسة وما يعفى عنه منها | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6846,
+  "sha256": "99e9f44333dd64a271325d4b5f17c0e5a180760aee438452c0ebdf0508b1fe92",
+  "nh": "0ac7c100fc2bb563d26c4a6b22e95457eb455dd4bb6a6ea4812fabb17cb0f683",
+  "chars": 53565,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "8-chunks(7.82cps)",
+    "transcribed_at": "2026-12-26T08:59:15.430829+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "dVtUlKHT2b8",
+      "url": "https://www.youtube.com/watch?v=dVtUlKHT2b8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9986,
+    "spoken_align_pct": 99.86,
+    "audio_span_pct": 99.95,
+    "words": 10030,
+    "aligned": 9986,
+    "interpolated": 14,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:26"
   }
- ],
- "variants": [],
- "also_in": []
 }
