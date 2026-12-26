@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:x1DLHEgk-Gw",
- "vid": "x1DLHEgk-Gw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 821,
- "n_src": "manifest",
- "title": "الدرس 817: تتمة أحكام الصداق - باب النكاح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3848,
- "sha256": "25acc304615b69c0266442311698c66bee5a75c0128def9fa6d33568d95d1bbf",
- "nh": "ed036b6a9160610b7dac844901d5d83fe6d8feae59f2e95c2f13c7af6e0f292c",
- "chars": 35921,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.33cps)",
-  "transcribed_at": "2026-12-26T11:13:09.559809+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "x1DLHEgk-Gw",
-   "url": "https://www.youtube.com/watch?v=x1DLHEgk-Gw"
+  "v": 1,
+  "lid": "yt:x1DLHEgk-Gw",
+  "vid": "x1DLHEgk-Gw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 821,
+  "n_src": "manifest",
+  "title": "الدرس 817: تتمة أحكام الصداق - باب النكاح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3848,
+  "sha256": "25acc304615b69c0266442311698c66bee5a75c0128def9fa6d33568d95d1bbf",
+  "nh": "ed036b6a9160610b7dac844901d5d83fe6d8feae59f2e95c2f13c7af6e0f292c",
+  "chars": 35921,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.33cps)",
+    "transcribed_at": "2026-12-26T11:13:09.559809+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "x1DLHEgk-Gw",
+      "url": "https://www.youtube.com/watch?v=x1DLHEgk-Gw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9966,
+    "spoken_align_pct": 99.66,
+    "audio_span_pct": 99.96,
+    "words": 6867,
+    "aligned": 6834,
+    "interpolated": 23,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 12:52"
   }
- ],
- "variants": [],
- "also_in": []
 }
