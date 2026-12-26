@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 7,210 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 5,060 درساً
-- **إجمالي الحجم النصي:** 168,971,739 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 7,237 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 5,075 درساً
+- **إجمالي الحجم النصي:** 170,184,172 حرفاً
 
 ---
 
@@ -28,8 +28,8 @@
 | 8 | سعيد الكملي | `said-kamali` | 2 | 385 | 385 | [`said-kamali/`](./said-kamali/) |
 | 9 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 241 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 10 | محمد البردوني الحسيمي | `bardouni-husaymi` | 16 | 343 | 285 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 11 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
-| 12 | مولود السريري | `mouloud-sariri` | 17 | 265 | 242 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 11 | مولود السريري | `mouloud-sariri` | 17 | 292 | 257 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 12 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 13 | محمد الحسن الددو | `daddo` | 17 | 244 | 205 | [`daddo/`](./daddo/) |
 | 14 | علي محمود العمري | `ali-mahmoud-alomari` | 18 | 241 | 216 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
 | 15 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |

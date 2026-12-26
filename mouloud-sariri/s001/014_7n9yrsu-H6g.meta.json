@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:7n9yrsu-H6g",
- "vid": "7n9yrsu-H6g",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 14,
- "n_src": "manifest",
- "title": "الدرس 14: تتمة أحكام المحلى بالنقدين | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6468,
- "sha256": "40b62693ac5350d866ae9bebb5f635e7c39b739879af218953082c7601e815c4",
- "nh": "59a8fbc340394db90c384984aa562d34cede59021998d06583eec951869191af",
- "chars": 55813,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "8-chunks(8.63cps)",
-  "transcribed_at": "2026-12-26T08:46:20.149820+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "7n9yrsu-H6g",
-   "url": "https://www.youtube.com/watch?v=7n9yrsu-H6g"
+  "v": 1,
+  "lid": "yt:7n9yrsu-H6g",
+  "vid": "7n9yrsu-H6g",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 14,
+  "n_src": "manifest",
+  "title": "الدرس 14: تتمة أحكام المحلى بالنقدين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6468,
+  "sha256": "40b62693ac5350d866ae9bebb5f635e7c39b739879af218953082c7601e815c4",
+  "nh": "59a8fbc340394db90c384984aa562d34cede59021998d06583eec951869191af",
+  "chars": 55813,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "8-chunks(8.63cps)",
+    "transcribed_at": "2026-12-26T08:46:20.149820+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "7n9yrsu-H6g",
+      "url": "https://www.youtube.com/watch?v=7n9yrsu-H6g"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9968,
+    "spoken_align_pct": 99.68,
+    "audio_span_pct": 99.91,
+    "words": 10515,
+    "aligned": 10423,
+    "interpolated": 33,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:19"
   }
- ],
- "variants": [],
- "also_in": []
 }
