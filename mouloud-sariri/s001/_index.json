@@ -1,38 +1,189 @@
 {
-  "aligned": 0,
-  "aligned_ratio": 0.0,
-  "category": "الفقه المالكي وأصوله",
-  "coverage": 0.0019,
-  "declared_total": 1040,
-  "key": "s001",
-  "lessons": [
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 41680,
-      "dur": 4795,
-      "file": "143_t6eoBPh3J4U.txt",
-      "n": 143,
-      "stem": "143_t6eoBPh3J4U",
-      "title": "شرح مختصر خليل： العلامة الفقيه مولود السريري⧸المحاضرة 139 (الأفعال المغتفرة في ا",
-      "vid": "t6eoBPh3J4U"
-    },
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 28202,
-      "dur": 3745,
-      "file": "427_Shyyc7lQF0A.txt",
-      "n": 427,
-      "stem": "427_Shyyc7lQF0A",
-      "title": "شرح مختصر خليل： العلامة الفقيه مولود السريري ｜ المحاضرة 422｜ كتاب الحج ｜ مواقيت",
-      "vid": "Shyyc7lQF0A"
-    }
-  ],
-  "series_id": "sariri__s001",
-  "sheikh": "mouloud-sariri",
-  "sheikh_name": "مولود السريري",
-  "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل الإيلاء — الدروس 1 – 1036)",
-  "transcribed": 2,
-  "v": 2
+ "v": 2,
+ "sheikh": "mouloud-sariri",
+ "key": "s001",
+ "series_id": "sariri__s001",
+ "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل الإيلاء — الدروس 1 – 1036)",
+ "category": "الفقه المالكي وأصوله",
+ "declared_total": 1040,
+ "transcribed": 19,
+ "aligned": 1,
+ "aligned_pct": "5.3%",
+ "coverage": 0.0183,
+ "coverage_pct": "1.8%",
+ "chars": 898700,
+ "dur": 111928,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "pXUZMVKJqtg",
+   "title": "الدرس 1: مقدمة في التعريف بمختصر خليل وبيان حقيقة الفقه | شرح مختصر خليل",
+   "file": "001_pXUZMVKJqtg.txt",
+   "chars": 34117,
+   "dur_s": 4088,
+   "aligned": false
+  },
+  {
+   "n": 2,
+   "vid": "IAY1Gc53LBc",
+   "title": "الدرس 2: المقدمة | شرح مختصر خليل",
+   "file": "002_IAY1Gc53LBc.txt",
+   "chars": 32706,
+   "dur_s": 4413,
+   "aligned": true
+  },
+  {
+   "n": 3,
+   "vid": "h3drio1U-gU",
+   "title": "الدرس 3: تعريف الطهارة وما يرفع به الحدث | شرح مختصر خليل",
+   "file": "003_h3drio1U-gU.txt",
+   "chars": 45415,
+   "dur_s": 6153,
+   "aligned": false
+  },
+  {
+   "n": 4,
+   "vid": "iWWrI2MwXDs",
+   "title": "الدرس 4: الماء المطلق وما انطوى تحته من جزئيات | شرح مختصر خليل",
+   "file": "004_iWWrI2MwXDs.txt",
+   "chars": 35704,
+   "dur_s": 5074,
+   "aligned": false
+  },
+  {
+   "n": 5,
+   "vid": "N3Bvk3nO-Z4",
+   "title": "الدرس 5: تتمة ما انطوى تحت الماء المطلق - وحكم تغير الماء المطلق بالمفارق / شرح مختصر خليل [5] | شرح مختصر خليل",
+   "file": "005_N3Bvk3nO-Z4.txt",
+   "chars": 40943,
+   "dur_s": 5172,
+   "aligned": false
+  },
+  {
+   "n": 6,
+   "vid": "KC0vDuz8PY0",
+   "title": "الدرس 6: حكم تغير الماء المطلق بالمفارق غالبا - الماء الطاهر المطهر المكروه الاستعمال | شرح مختصر خليل",
+   "file": "006_KC0vDuz8PY0.txt",
+   "chars": 50162,
+   "dur_s": 5819,
+   "aligned": false
+  },
+  {
+   "n": 7,
+   "vid": "9SIW9gWXHE0",
+   "title": "الدرس 7: الماء الطاهر المطهر المكروه الاستعمال 02 | شرح مختصر خليل",
+   "file": "007_9SIW9gWXHE0.txt",
+   "chars": 50771,
+   "dur_s": 6372,
+   "aligned": false
+  },
+  {
+   "n": 8,
+   "vid": "sVYTruWKeaw",
+   "title": "الدرس 8: الأعيان الطاهرة 01 | شرح مختصر خليل",
+   "file": "008_sVYTruWKeaw.txt",
+   "chars": 53024,
+   "dur_s": 6967,
+   "aligned": false
+  },
+  {
+   "n": 9,
+   "vid": "efnX8eltQUQ",
+   "title": "الدرس 9: تتمة الأعيان الطاهرة 02 | شرح مختصر خليل",
+   "file": "009_efnX8eltQUQ.txt",
+   "chars": 62809,
+   "dur_s": 7202,
+   "aligned": false
+  },
+  {
+   "n": 10,
+   "vid": "HX-SywB1Fqo",
+   "title": "الدرس 10: الأعيان النجسة 01 | شرح مختصر خليل",
+   "file": "010_HX-SywB1Fqo.txt",
+   "chars": 52570,
+   "dur_s": 6727,
+   "aligned": false
+  },
+  {
+   "n": 11,
+   "vid": "cjzyvH32cBc",
+   "title": "الدرس 11: تتمة الأعيان النجسة 02 | شرح مختصر خليل",
+   "file": "011_cjzyvH32cBc.txt",
+   "chars": 60405,
+   "dur_s": 6956,
+   "aligned": false
+  },
+  {
+   "n": 12,
+   "vid": "f4B00QJInwI",
+   "title": "الدرس 12: تتمة الأعيان النجسة 03 | شرح مختصر خليل",
+   "file": "012_f4B00QJInwI.txt",
+   "chars": 49105,
+   "dur_s": 6217,
+   "aligned": false
+  },
+  {
+   "n": 13,
+   "vid": "9JGtkhw7_tY",
+   "title": "الدرس 13: حكم الانتفاع بالمتنجس والمحلى بالنقدين | شرح مختصر خليل",
+   "file": "013_9JGtkhw7_tY.txt",
+   "chars": 50445,
+   "dur_s": 6271,
+   "aligned": false
+  },
+  {
+   "n": 14,
+   "vid": "7n9yrsu-H6g",
+   "title": "الدرس 14: تتمة أحكام المحلى بالنقدين | شرح مختصر خليل",
+   "file": "014_7n9yrsu-H6g.txt",
+   "chars": 55813,
+   "dur_s": 6468,
+   "aligned": false
+  },
+  {
+   "n": 15,
+   "vid": "RECQJnGuK8w",
+   "title": "الدرس 15: حكم إزالة النجاسة | شرح مختصر خليل",
+   "file": "015_RECQJnGuK8w.txt",
+   "chars": 51991,
+   "dur_s": 6475,
+   "aligned": false
+  },
+  {
+   "n": 16,
+   "vid": "dVtUlKHT2b8",
+   "title": "الدرس 16: تتمة أحكام إزالة النجاسة وما يعفى عنه منها | شرح مختصر خليل",
+   "file": "016_dVtUlKHT2b8.txt",
+   "chars": 53565,
+   "dur_s": 6846,
+   "aligned": false
+  },
+  {
+   "n": 17,
+   "vid": "eXC_qIgaDvw",
+   "title": "الدرس 17: ما يعفى عنه من النجاسة 02 | شرح مختصر خليل",
+   "file": "017_eXC_qIgaDvw.txt",
+   "chars": 49275,
+   "dur_s": 6168,
+   "aligned": false
+  },
+  {
+   "n": 143,
+   "vid": "t6eoBPh3J4U",
+   "title": "شرح مختصر خليل： العلامة الفقيه مولود السريري⧸المحاضرة 139 (الأفعال المغتفرة في ا",
+   "file": "143_t6eoBPh3J4U.txt",
+   "chars": 41679,
+   "dur_s": 4795,
+   "aligned": false
+  },
+  {
+   "n": 427,
+   "vid": "Shyyc7lQF0A",
+   "title": "شرح مختصر خليل： العلامة الفقيه مولود السريري ｜ المحاضرة 422｜ كتاب الحج ｜ مواقيت",
+   "file": "427_Shyyc7lQF0A.txt",
+   "chars": 28201,
+   "dur_s": 3745,
+   "aligned": false
+  }
+ ]
 }
