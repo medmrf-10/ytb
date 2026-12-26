@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:gLitPBJMDEo",
- "vid": "gLitPBJMDEo",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 848,
- "n_src": "manifest",
- "title": "الدرس 844: تتمة أحكام الصداق | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3791,
- "sha256": "024c5b526ffab1f029b01059948ab3821a1c60e10cf98ce31587c9ea1529e134",
- "nh": "f172efac9a88162ffc8fe0f50ec7dcb7eb5d78d26be012a7d1528b8d7df2eb50",
- "chars": 34730,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.16cps)",
-  "transcribed_at": "2026-12-26T11:29:14.867893+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "gLitPBJMDEo",
-   "url": "https://www.youtube.com/watch?v=gLitPBJMDEo"
+  "v": 1,
+  "lid": "yt:gLitPBJMDEo",
+  "vid": "gLitPBJMDEo",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 848,
+  "n_src": "manifest",
+  "title": "الدرس 844: تتمة أحكام الصداق | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3791,
+  "sha256": "024c5b526ffab1f029b01059948ab3821a1c60e10cf98ce31587c9ea1529e134",
+  "nh": "f172efac9a88162ffc8fe0f50ec7dcb7eb5d78d26be012a7d1528b8d7df2eb50",
+  "chars": 34730,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.16cps)",
+    "transcribed_at": "2026-12-26T11:29:14.867893+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "gLitPBJMDEo",
+      "url": "https://www.youtube.com/watch?v=gLitPBJMDEo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.99,
+    "words": 6732,
+    "aligned": 6713,
+    "interpolated": 6,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 13:18"
   }
- ],
- "variants": [],
- "also_in": []
 }
