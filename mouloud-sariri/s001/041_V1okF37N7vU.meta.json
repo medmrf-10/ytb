@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:V1okF37N7vU",
- "vid": "V1okF37N7vU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 41,
- "n_src": "manifest",
- "title": "الدرس 38: شروط المستجمَر به | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5618,
- "sha256": "0d6ff91f5a315547c90d864219b86ce11abdc2c265777ec853ff0388c4b488b0",
- "nh": "98b07a0dde61703a3136aeb0a11d739f68f8b6cf7d5b860a0f9b7a00b02a5fda",
- "chars": 48552,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.64cps)",
-  "transcribed_at": "2026-12-26T10:15:43.780565+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "V1okF37N7vU",
-   "url": "https://www.youtube.com/watch?v=V1okF37N7vU"
+  "v": 1,
+  "lid": "yt:V1okF37N7vU",
+  "vid": "V1okF37N7vU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 41,
+  "n_src": "manifest",
+  "title": "الدرس 38: شروط المستجمَر به | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5618,
+  "sha256": "0d6ff91f5a315547c90d864219b86ce11abdc2c265777ec853ff0388c4b488b0",
+  "nh": "98b07a0dde61703a3136aeb0a11d739f68f8b6cf7d5b860a0f9b7a00b02a5fda",
+  "chars": 48552,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.64cps)",
+    "transcribed_at": "2026-12-26T10:15:43.780565+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "V1okF37N7vU",
+      "url": "https://www.youtube.com/watch?v=V1okF37N7vU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9964,
+    "spoken_align_pct": 99.64,
+    "audio_span_pct": 99.88,
+    "words": 9120,
+    "aligned": 9082,
+    "interpolated": 33,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:44"
   }
- ],
- "variants": [],
- "also_in": []
 }

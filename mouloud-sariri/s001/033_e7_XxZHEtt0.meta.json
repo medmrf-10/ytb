@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:e7_XxZHEtt0",
- "vid": "e7_XxZHEtt0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 33,
- "n_src": "manifest",
- "title": "الدرس 30 (الجزء 2): تتمة سنن الوضوء وفضائله | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3232,
- "sha256": "d45ed9c2c2e7a8fb865d1b31560ebdce4abf65958698399fe809bc38abcec842",
- "nh": "7eb8c13e51fc8946bf6154dac412fb8fe5ea393e46bc819e4eb7b572cf8f5682",
- "chars": 29146,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(9.02cps)",
-  "transcribed_at": "2026-12-26T09:28:42.297007+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "e7_XxZHEtt0",
-   "url": "https://www.youtube.com/watch?v=e7_XxZHEtt0"
+  "v": 1,
+  "lid": "yt:e7_XxZHEtt0",
+  "vid": "e7_XxZHEtt0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 33,
+  "n_src": "manifest",
+  "title": "الدرس 30 (الجزء 2): تتمة سنن الوضوء وفضائله | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3232,
+  "sha256": "d45ed9c2c2e7a8fb865d1b31560ebdce4abf65958698399fe809bc38abcec842",
+  "nh": "7eb8c13e51fc8946bf6154dac412fb8fe5ea393e46bc819e4eb7b572cf8f5682",
+  "chars": 29146,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(9.02cps)",
+    "transcribed_at": "2026-12-26T09:28:42.297007+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "e7_XxZHEtt0",
+      "url": "https://www.youtube.com/watch?v=e7_XxZHEtt0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.993,
+    "spoken_align_pct": 99.3,
+    "audio_span_pct": 99.88,
+    "words": 5496,
+    "aligned": 5423,
+    "interpolated": 38,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:31"
   }
- ],
- "variants": [],
- "also_in": []
 }

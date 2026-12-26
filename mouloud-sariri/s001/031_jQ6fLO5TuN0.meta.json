@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:jQ6fLO5TuN0",
- "vid": "jQ6fLO5TuN0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 31,
- "n_src": "manifest",
- "title": "الدرس 29: تتمة سنن الوضوء 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5950,
- "sha256": "d677c8e8908ee04ab5a1923974d7425b0c88552b8577bd9b84c89c68fc5a0699",
- "nh": "318e01a1d689c2584cb711e4fbd660930b3928312620c07fd6e2942e9814d8e7",
- "chars": 50018,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.41cps)",
-  "transcribed_at": "2026-12-26T09:29:01.109946+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "jQ6fLO5TuN0",
-   "url": "https://www.youtube.com/watch?v=jQ6fLO5TuN0"
+  "v": 1,
+  "lid": "yt:jQ6fLO5TuN0",
+  "vid": "jQ6fLO5TuN0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 31,
+  "n_src": "manifest",
+  "title": "الدرس 29: تتمة سنن الوضوء 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5950,
+  "sha256": "d677c8e8908ee04ab5a1923974d7425b0c88552b8577bd9b84c89c68fc5a0699",
+  "nh": "318e01a1d689c2584cb711e4fbd660930b3928312620c07fd6e2942e9814d8e7",
+  "chars": 50018,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.41cps)",
+    "transcribed_at": "2026-12-26T09:29:01.109946+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "jQ6fLO5TuN0",
+      "url": "https://www.youtube.com/watch?v=jQ6fLO5TuN0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9941,
+    "spoken_align_pct": 99.41,
+    "audio_span_pct": 99.86,
+    "words": 9497,
+    "aligned": 9409,
+    "interpolated": 56,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:29"
   }
- ],
- "variants": [],
- "also_in": []
 }

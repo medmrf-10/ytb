@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:PDTuQlhOeBQ",
- "vid": "PDTuQlhOeBQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 42,
- "n_src": "manifest",
- "title": "الدرس 39: نواقض  الوضوء | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5569,
- "sha256": "d569e8cabf7aca0d376566a274011e956e8e3c7407abc45b9867cfdbf2081177",
- "nh": "557aca2682f282f054d3cb167166f0c6ddb1a9a338063dc7a2b95d5ffc5a2ace",
- "chars": 44306,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(7.96cps)",
-  "transcribed_at": "2026-12-26T10:16:31.734399+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "PDTuQlhOeBQ",
-   "url": "https://www.youtube.com/watch?v=PDTuQlhOeBQ"
+  "v": 1,
+  "lid": "yt:PDTuQlhOeBQ",
+  "vid": "PDTuQlhOeBQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 42,
+  "n_src": "manifest",
+  "title": "الدرس 39: نواقض  الوضوء | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5569,
+  "sha256": "d569e8cabf7aca0d376566a274011e956e8e3c7407abc45b9867cfdbf2081177",
+  "nh": "557aca2682f282f054d3cb167166f0c6ddb1a9a338063dc7a2b95d5ffc5a2ace",
+  "chars": 44306,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(7.96cps)",
+    "transcribed_at": "2026-12-26T10:16:31.734399+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "PDTuQlhOeBQ",
+      "url": "https://www.youtube.com/watch?v=PDTuQlhOeBQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9965,
+    "spoken_align_pct": 99.65,
+    "audio_span_pct": 99.86,
+    "words": 8300,
+    "aligned": 8262,
+    "interpolated": 29,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:46"
   }
- ],
- "variants": [],
- "also_in": []
 }

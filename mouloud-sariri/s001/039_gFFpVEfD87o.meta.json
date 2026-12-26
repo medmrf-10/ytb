@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:gFFpVEfD87o",
- "vid": "gFFpVEfD87o",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 39,
- "n_src": "manifest",
- "title": "الدرس 36: تتمة آداب قضاء الحاجة 04 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5231,
- "sha256": "27f1856876770fa71c4a0a16755ff2c4e1c97b192a11575fa3cd4e67d36ada9f",
- "nh": "0fc39698c224ce97793dcc557347185054c6f9f3b9d4f22c9b05d991e5b9f223",
- "chars": 48707,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(9.31cps)",
-  "transcribed_at": "2026-12-26T09:45:25.774975+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "gFFpVEfD87o",
-   "url": "https://www.youtube.com/watch?v=gFFpVEfD87o"
+  "v": 1,
+  "lid": "yt:gFFpVEfD87o",
+  "vid": "gFFpVEfD87o",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 39,
+  "n_src": "manifest",
+  "title": "الدرس 36: تتمة آداب قضاء الحاجة 04 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5231,
+  "sha256": "27f1856876770fa71c4a0a16755ff2c4e1c97b192a11575fa3cd4e67d36ada9f",
+  "nh": "0fc39698c224ce97793dcc557347185054c6f9f3b9d4f22c9b05d991e5b9f223",
+  "chars": 48707,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(9.31cps)",
+    "transcribed_at": "2026-12-26T09:45:25.774975+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "gFFpVEfD87o",
+      "url": "https://www.youtube.com/watch?v=gFFpVEfD87o"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9927,
+    "spoken_align_pct": 99.27,
+    "audio_span_pct": 99.84,
+    "words": 9031,
+    "aligned": 8954,
+    "interpolated": 66,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:41"
   }
- ],
- "variants": [],
- "also_in": []
 }

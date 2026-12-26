@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Lr__PeaNSIg",
- "vid": "Lr__PeaNSIg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 43,
- "n_src": "manifest",
- "title": "الدرس 40: تتمة نواقض  الوضوء 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5937,
- "sha256": "8e4dbc8f1bb69e71f511d94f0ec3cc4053bcde71897c6af23ea49f3fec991292",
- "nh": "140d5f3317d8241301eaa740f2441128553f1e7a3f707cb1f1fea565de76f84d",
- "chars": 50194,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.45cps)",
-  "transcribed_at": "2026-12-26T10:18:25.887988+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Lr__PeaNSIg",
-   "url": "https://www.youtube.com/watch?v=Lr__PeaNSIg"
+  "v": 1,
+  "lid": "yt:Lr__PeaNSIg",
+  "vid": "Lr__PeaNSIg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 43,
+  "n_src": "manifest",
+  "title": "الدرس 40: تتمة نواقض  الوضوء 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5937,
+  "sha256": "8e4dbc8f1bb69e71f511d94f0ec3cc4053bcde71897c6af23ea49f3fec991292",
+  "nh": "140d5f3317d8241301eaa740f2441128553f1e7a3f707cb1f1fea565de76f84d",
+  "chars": 50194,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.45cps)",
+    "transcribed_at": "2026-12-26T10:18:25.887988+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Lr__PeaNSIg",
+      "url": "https://www.youtube.com/watch?v=Lr__PeaNSIg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9967,
+    "spoken_align_pct": 99.67,
+    "audio_span_pct": 99.88,
+    "words": 9534,
+    "aligned": 9489,
+    "interpolated": 31,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 11:47"
   }
- ],
- "variants": [],
- "also_in": []
 }
