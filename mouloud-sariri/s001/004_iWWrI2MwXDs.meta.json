@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:iWWrI2MwXDs",
- "vid": "iWWrI2MwXDs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 4,
- "n_src": "manifest",
- "title": "الدرس 4: الماء المطلق وما انطوى تحته من جزئيات | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5074,
- "sha256": "a6cc26c59afdd5a95116f8d6cf48e6c19837f56e6c7f2ae180b2d00b3dfe96ad",
- "nh": "953d3eb8a001b3b12798068c3c6ba7aeca5ae13611fd3880553636c42b563a2e",
- "chars": 35704,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(7.04cps)",
-  "transcribed_at": "2026-12-26T07:44:31.473644+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "iWWrI2MwXDs",
-   "url": "https://www.youtube.com/watch?v=iWWrI2MwXDs"
+  "v": 1,
+  "lid": "yt:iWWrI2MwXDs",
+  "vid": "iWWrI2MwXDs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 4,
+  "n_src": "manifest",
+  "title": "الدرس 4: الماء المطلق وما انطوى تحته من جزئيات | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5074,
+  "sha256": "a6cc26c59afdd5a95116f8d6cf48e6c19837f56e6c7f2ae180b2d00b3dfe96ad",
+  "nh": "953d3eb8a001b3b12798068c3c6ba7aeca5ae13611fd3880553636c42b563a2e",
+  "chars": 35704,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(7.04cps)",
+    "transcribed_at": "2026-12-26T07:44:31.473644+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "iWWrI2MwXDs",
+      "url": "https://www.youtube.com/watch?v=iWWrI2MwXDs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.996,
+    "spoken_align_pct": 99.6,
+    "audio_span_pct": 99.88,
+    "words": 6731,
+    "aligned": 6661,
+    "interpolated": 27,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:04"
   }
- ],
- "variants": [],
- "also_in": []
 }

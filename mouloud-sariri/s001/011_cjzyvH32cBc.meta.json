@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:cjzyvH32cBc",
- "vid": "cjzyvH32cBc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 11,
- "n_src": "manifest",
- "title": "الدرس 11: تتمة الأعيان النجسة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6956,
- "sha256": "a792ce712be9727676f44a16e63c196d4e3a9a2f994658542e942a6d57f72bce",
- "nh": "edc27fb6c2b1b6694abe213f90183ae4994b50eece05f4db6708b27ef892092d",
- "chars": 60405,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "8-chunks(8.68cps)",
-  "transcribed_at": "2026-12-26T08:54:02.695981+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "cjzyvH32cBc",
-   "url": "https://www.youtube.com/watch?v=cjzyvH32cBc"
+  "v": 1,
+  "lid": "yt:cjzyvH32cBc",
+  "vid": "cjzyvH32cBc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 11,
+  "n_src": "manifest",
+  "title": "الدرس 11: تتمة الأعيان النجسة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6956,
+  "sha256": "a792ce712be9727676f44a16e63c196d4e3a9a2f994658542e942a6d57f72bce",
+  "nh": "edc27fb6c2b1b6694abe213f90183ae4994b50eece05f4db6708b27ef892092d",
+  "chars": 60405,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "8-chunks(8.68cps)",
+    "transcribed_at": "2026-12-26T08:54:02.695981+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "cjzyvH32cBc",
+      "url": "https://www.youtube.com/watch?v=cjzyvH32cBc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.994,
+    "spoken_align_pct": 99.4,
+    "audio_span_pct": 99.92,
+    "words": 11343,
+    "aligned": 11258,
+    "interpolated": 68,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:14"
   }
- ],
- "variants": [],
- "also_in": []
 }

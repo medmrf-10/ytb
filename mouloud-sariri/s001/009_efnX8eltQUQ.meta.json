@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:efnX8eltQUQ",
- "vid": "efnX8eltQUQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 9,
- "n_src": "manifest",
- "title": "الدرس 9: تتمة الأعيان الطاهرة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 7202,
- "sha256": "0f13b7a27f920d450878d6125e4d2ffb9d43d744265ad1bd52aa6aed09421546",
- "nh": "60901b8c6c0695e98c5a89f039a3cbeffb5f92b01f960f647ba46ce4459379a9",
- "chars": 62809,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "9-chunks(8.72cps)",
-  "transcribed_at": "2026-12-26T08:53:59.686115+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "efnX8eltQUQ",
-   "url": "https://www.youtube.com/watch?v=efnX8eltQUQ"
+  "v": 1,
+  "lid": "yt:efnX8eltQUQ",
+  "vid": "efnX8eltQUQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 9,
+  "n_src": "manifest",
+  "title": "الدرس 9: تتمة الأعيان الطاهرة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 7202,
+  "sha256": "0f13b7a27f920d450878d6125e4d2ffb9d43d744265ad1bd52aa6aed09421546",
+  "nh": "60901b8c6c0695e98c5a89f039a3cbeffb5f92b01f960f647ba46ce4459379a9",
+  "chars": 62809,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "9-chunks(8.72cps)",
+    "transcribed_at": "2026-12-26T08:53:59.686115+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "efnX8eltQUQ",
+      "url": "https://www.youtube.com/watch?v=efnX8eltQUQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9923,
+    "spoken_align_pct": 99.23,
+    "audio_span_pct": 99.97,
+    "words": 11725,
+    "aligned": 11599,
+    "interpolated": 90,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:11"
   }
- ],
- "variants": [],
- "also_in": []
 }

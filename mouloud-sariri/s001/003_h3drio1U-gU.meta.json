@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:h3drio1U-gU",
- "vid": "h3drio1U-gU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 3,
- "n_src": "manifest",
- "title": "الدرس 3: تعريف الطهارة وما يرفع به الحدث | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6153,
- "sha256": "127c98e946868aa3e5a7abbafe8160b10e7db09304d257b167ca4d90ce026494",
- "nh": "7d24f74b9bf89d86bff8278e97422d17acdb060ef536a1a3bbf7b623644ce745",
- "chars": 45415,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(7.38cps)",
-  "transcribed_at": "2026-12-26T07:50:50.366639+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "h3drio1U-gU",
-   "url": "https://www.youtube.com/watch?v=h3drio1U-gU"
+  "v": 1,
+  "lid": "yt:h3drio1U-gU",
+  "vid": "h3drio1U-gU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 3,
+  "n_src": "manifest",
+  "title": "الدرس 3: تعريف الطهارة وما يرفع به الحدث | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6153,
+  "sha256": "127c98e946868aa3e5a7abbafe8160b10e7db09304d257b167ca4d90ce026494",
+  "nh": "7d24f74b9bf89d86bff8278e97422d17acdb060ef536a1a3bbf7b623644ce745",
+  "chars": 45415,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(7.38cps)",
+    "transcribed_at": "2026-12-26T07:50:50.366639+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "h3drio1U-gU",
+      "url": "https://www.youtube.com/watch?v=h3drio1U-gU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.95,
+    "words": 8388,
+    "aligned": 8333,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-26 10:01"
   }
- ],
- "variants": [],
- "also_in": []
 }
