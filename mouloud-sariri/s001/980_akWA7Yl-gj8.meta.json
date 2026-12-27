@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:akWA7Yl-gj8",
- "vid": "akWA7Yl-gj8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 980,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 976 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3802,
- "sha256": "450f4d3b7c80beffeb31fc6ef97d89f264e6bd9a4939e21b320b15af95ade830",
- "nh": "244f3bef8d0a6469f6b7b0ce92696bba6e3da4b2554fb0dd1dd5dd22bd8dd905",
- "chars": 34488,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.07cps)",
-  "transcribed_at": "2026-12-26T13:17:53.639405+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "akWA7Yl-gj8",
-   "url": "https://www.youtube.com/watch?v=akWA7Yl-gj8"
+  "v": 1,
+  "lid": "yt:akWA7Yl-gj8",
+  "vid": "akWA7Yl-gj8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 980,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 976 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3802,
+  "sha256": "450f4d3b7c80beffeb31fc6ef97d89f264e6bd9a4939e21b320b15af95ade830",
+  "nh": "244f3bef8d0a6469f6b7b0ce92696bba6e3da4b2554fb0dd1dd5dd22bd8dd905",
+  "chars": 34488,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.07cps)",
+    "transcribed_at": "2026-12-26T13:17:53.639405+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "akWA7Yl-gj8",
+      "url": "https://www.youtube.com/watch?v=akWA7Yl-gj8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9974,
+    "spoken_align_pct": 99.74,
+    "audio_span_pct": 99.99,
+    "words": 6581,
+    "aligned": 6555,
+    "interpolated": 17,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 05:13"
   }
- ],
- "variants": [],
- "also_in": []
 }
