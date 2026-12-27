@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:1CgNgkRcE80",
- "vid": "1CgNgkRcE80",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 54,
- "n_src": "manifest",
- "title": "الدرس 51: بعض أحكام الغسل ـ فصل الرخص | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5684,
- "sha256": "8f72c799d5cecbfbe502ae6bbd8ca18ae07ad7892af54d778d683fa2c46aa1af",
- "nh": "97f190be49ce2e260a66e94cf215201e5b6270d6200ab51617be74eeb0732af2",
- "chars": 48260,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.49cps)",
-  "transcribed_at": "2026-12-27T05:18:12.418797+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "1CgNgkRcE80",
-   "url": "https://www.youtube.com/watch?v=1CgNgkRcE80"
+  "v": 1,
+  "lid": "yt:1CgNgkRcE80",
+  "vid": "1CgNgkRcE80",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 54,
+  "n_src": "manifest",
+  "title": "الدرس 51: بعض أحكام الغسل ـ فصل الرخص | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5684,
+  "sha256": "8f72c799d5cecbfbe502ae6bbd8ca18ae07ad7892af54d778d683fa2c46aa1af",
+  "nh": "97f190be49ce2e260a66e94cf215201e5b6270d6200ab51617be74eeb0732af2",
+  "chars": 48260,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.49cps)",
+    "transcribed_at": "2026-12-27T05:18:12.418797+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "1CgNgkRcE80",
+      "url": "https://www.youtube.com/watch?v=1CgNgkRcE80"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9914,
+    "spoken_align_pct": 99.14,
+    "audio_span_pct": 99.87,
+    "words": 9119,
+    "aligned": 9029,
+    "interpolated": 78,
+    "unaligned_clusters_count": 3,
+    "local_agc_applied": false,
+    "at": "2026-12-27 07:13"
   }
- ],
- "variants": [],
- "also_in": []
 }
