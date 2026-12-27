@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LcpsV_-7CmA",
- "vid": "LcpsV_-7CmA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 944,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 940 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 2591,
- "sha256": "2507b4bdce2966cf1f8df4dfdf3a10383dbaf2291c4f114fa642779342b27d07",
- "nh": "e05df84beafef7f24bfff37bff7da74ebae714f952d7e6f5ae6f8d033e1d0b45",
- "chars": 22975,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "3-chunks(8.87cps)",
-  "transcribed_at": "2026-12-26T12:36:15.621729+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LcpsV_-7CmA",
-   "url": "https://www.youtube.com/watch?v=LcpsV_-7CmA"
+  "v": 1,
+  "lid": "yt:LcpsV_-7CmA",
+  "vid": "LcpsV_-7CmA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 944,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 940 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 2591,
+  "sha256": "2507b4bdce2966cf1f8df4dfdf3a10383dbaf2291c4f114fa642779342b27d07",
+  "nh": "e05df84beafef7f24bfff37bff7da74ebae714f952d7e6f5ae6f8d033e1d0b45",
+  "chars": 22975,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "3-chunks(8.87cps)",
+    "transcribed_at": "2026-12-26T12:36:15.621729+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LcpsV_-7CmA",
+      "url": "https://www.youtube.com/watch?v=LcpsV_-7CmA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.99,
+    "words": 4501,
+    "aligned": 4488,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 04:40"
   }
- ],
- "variants": [],
- "also_in": []
 }
