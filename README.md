@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 7,469 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 5,210 درساً
-- **إجمالي الحجم النصي:** 176,458,752 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 7,478 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 5,225 درساً
+- **إجمالي الحجم النصي:** 176,683,198 حرفاً
 
 ---
 
@@ -21,7 +21,7 @@
 | 1 | محمد سعيد رمضان البوطي | `said-bouti` | 34 | 1,165 | 1,135 | [`said-bouti/`](./said-bouti/) |
 | 2 | محمد متولي الشعراوي | `sharawi` | 48 | 648 | 471 | [`sharawi/`](./sharawi/) |
 | 3 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
-| 4 | مولود السريري | `mouloud-sariri` | 17 | 524 | 392 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 4 | مولود السريري | `mouloud-sariri` | 17 | 533 | 407 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 5 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 16 | 522 | 170 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
 | 6 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
 | 7 | الحبيب علي الجفري | `habib-ali-aljifri` | 23 | 471 | 209 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |

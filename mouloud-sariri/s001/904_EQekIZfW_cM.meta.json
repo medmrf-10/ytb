@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:EQekIZfW_cM",
- "vid": "EQekIZfW_cM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 904,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 900 باب في النكاح (أحكام الخلع ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3534,
- "sha256": "2e349fc62d0dba26dfb6c476a52bb86ee57d7a4985e2934a22dcf52845b182ab",
- "nh": "c75c7e95d1434ec506f6f7c96cd1b6de8a4d95e46d762d47e1cb43c7bca7b769",
- "chars": 30802,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(8.72cps)",
-  "transcribed_at": "2026-12-26T12:18:23.589505+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "EQekIZfW_cM",
-   "url": "https://www.youtube.com/watch?v=EQekIZfW_cM"
+  "v": 1,
+  "lid": "yt:EQekIZfW_cM",
+  "vid": "EQekIZfW_cM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 904,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 900 باب في النكاح (أحكام الخلع ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3534,
+  "sha256": "2e349fc62d0dba26dfb6c476a52bb86ee57d7a4985e2934a22dcf52845b182ab",
+  "nh": "c75c7e95d1434ec506f6f7c96cd1b6de8a4d95e46d762d47e1cb43c7bca7b769",
+  "chars": 30802,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(8.72cps)",
+    "transcribed_at": "2026-12-26T12:18:23.589505+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "EQekIZfW_cM",
+      "url": "https://www.youtube.com/watch?v=EQekIZfW_cM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9976,
+    "spoken_align_pct": 99.76,
+    "audio_span_pct": 99.99,
+    "words": 5852,
+    "aligned": 5833,
+    "interpolated": 14,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 03:50"
   }
- ],
- "variants": [],
- "also_in": []
 }
