@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:rNPXlt6ruFg",
- "vid": "rNPXlt6ruFg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1030,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1026 باب في النكاح ( فصل في الرجعة ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3684,
- "sha256": "75ff07355e846502ee6fb8d82dcd23b26ffd13c17520a76b7369acf40f1503d8",
- "nh": "1a3bc4d7c3ea083f7ce1fa2e835a54d68793a0787f4d928c61e2b112d1889786",
- "chars": 30518,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(8.28cps)",
-  "transcribed_at": "2026-12-27T03:38:05.315307+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "rNPXlt6ruFg",
-   "url": "https://www.youtube.com/watch?v=rNPXlt6ruFg"
+  "v": 1,
+  "lid": "yt:rNPXlt6ruFg",
+  "vid": "rNPXlt6ruFg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1030,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1026 باب في النكاح ( فصل في الرجعة ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3684,
+  "sha256": "75ff07355e846502ee6fb8d82dcd23b26ffd13c17520a76b7369acf40f1503d8",
+  "nh": "1a3bc4d7c3ea083f7ce1fa2e835a54d68793a0787f4d928c61e2b112d1889786",
+  "chars": 30518,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(8.28cps)",
+    "transcribed_at": "2026-12-27T03:38:05.315307+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "rNPXlt6ruFg",
+      "url": "https://www.youtube.com/watch?v=rNPXlt6ruFg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9997,
+    "spoken_align_pct": 99.97,
+    "audio_span_pct": 99.99,
+    "words": 5740,
+    "aligned": 5728,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 06:30"
   }
- ],
- "variants": [],
- "also_in": []
 }

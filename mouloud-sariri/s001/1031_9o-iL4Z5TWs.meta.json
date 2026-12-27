@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:9o-iL4Z5TWs",
- "vid": "9o-iL4Z5TWs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1031,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1027 باب في النكاح ( فصل في الرجعة ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3486,
- "sha256": "7a2a5a3f8d7e4bf51bd304a5fdfedcec1c797dfa685935929d47cbfd5255024b",
- "nh": "812e6291747f97747770812146071f6b375d71b0b58a2d4ab33072d6756bd793",
- "chars": 28883,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(8.29cps)",
-  "transcribed_at": "2026-12-27T03:32:36.277062+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "9o-iL4Z5TWs",
-   "url": "https://www.youtube.com/watch?v=9o-iL4Z5TWs"
+  "v": 1,
+  "lid": "yt:9o-iL4Z5TWs",
+  "vid": "9o-iL4Z5TWs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1031,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1027 باب في النكاح ( فصل في الرجعة ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3486,
+  "sha256": "7a2a5a3f8d7e4bf51bd304a5fdfedcec1c797dfa685935929d47cbfd5255024b",
+  "nh": "812e6291747f97747770812146071f6b375d71b0b58a2d4ab33072d6756bd793",
+  "chars": 28883,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(8.29cps)",
+    "transcribed_at": "2026-12-27T03:32:36.277062+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "9o-iL4Z5TWs",
+      "url": "https://www.youtube.com/watch?v=9o-iL4Z5TWs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.99,
+    "words": 5449,
+    "aligned": 5418,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 06:30"
   }
- ],
- "variants": [],
- "also_in": []
 }
