@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:QBF93zGWSzk",
- "vid": "QBF93zGWSzk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 59,
- "n_src": "manifest",
- "title": "الدرس 56: حقيقة التيمم ومن يجوز له رفع الحدث به | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5778,
- "sha256": "a186c8ff83e8a0079941331c1d62e9e0abd3a47f451b92c678b16ef251d92cba",
- "nh": "aad8b3ad1f98c0b2b8d2dff2bfd50052b1d4919bd39b45f6f6260f3ce66a4055",
- "chars": 48762,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.44cps)",
-  "transcribed_at": "2026-12-27T05:38:28.591947+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "QBF93zGWSzk",
-   "url": "https://www.youtube.com/watch?v=QBF93zGWSzk"
+  "v": 1,
+  "lid": "yt:QBF93zGWSzk",
+  "vid": "QBF93zGWSzk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 59,
+  "n_src": "manifest",
+  "title": "الدرس 56: حقيقة التيمم ومن يجوز له رفع الحدث به | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5778,
+  "sha256": "a186c8ff83e8a0079941331c1d62e9e0abd3a47f451b92c678b16ef251d92cba",
+  "nh": "aad8b3ad1f98c0b2b8d2dff2bfd50052b1d4919bd39b45f6f6260f3ce66a4055",
+  "chars": 48762,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.44cps)",
+    "transcribed_at": "2026-12-27T05:38:28.591947+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "QBF93zGWSzk",
+      "url": "https://www.youtube.com/watch?v=QBF93zGWSzk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9908,
+    "spoken_align_pct": 99.08,
+    "audio_span_pct": 99.89,
+    "words": 9135,
+    "aligned": 9035,
+    "interpolated": 84,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 07:29"
   }
- ],
- "variants": [],
- "also_in": []
 }
