@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:xHbhJ7ivKVg",
- "vid": "xHbhJ7ivKVg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 999,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 995 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3781,
- "sha256": "927fddcaab2d6c1e336235bc8ff2b5a104c3ebd87eb6fc7d8994d70a57f89407",
- "nh": "c775afa0db78f659b0cc4569d83928fff175729f914cab7338aaf2c3d3f1cfa1",
- "chars": 35034,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.27cps)",
-  "transcribed_at": "2026-12-27T02:24:29.477022+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "xHbhJ7ivKVg",
-   "url": "https://www.youtube.com/watch?v=xHbhJ7ivKVg"
+  "v": 1,
+  "lid": "yt:xHbhJ7ivKVg",
+  "vid": "xHbhJ7ivKVg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 999,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 995 باب في النكاح ( فصل في أركان الطلاق ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3781,
+  "sha256": "927fddcaab2d6c1e336235bc8ff2b5a104c3ebd87eb6fc7d8994d70a57f89407",
+  "nh": "c775afa0db78f659b0cc4569d83928fff175729f914cab7338aaf2c3d3f1cfa1",
+  "chars": 35034,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.27cps)",
+    "transcribed_at": "2026-12-27T02:24:29.477022+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "xHbhJ7ivKVg",
+      "url": "https://www.youtube.com/watch?v=xHbhJ7ivKVg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.998,
+    "spoken_align_pct": 99.8,
+    "audio_span_pct": 99.97,
+    "words": 6627,
+    "aligned": 6573,
+    "interpolated": 13,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 07:05"
   }
- ],
- "variants": [],
- "also_in": []
 }
