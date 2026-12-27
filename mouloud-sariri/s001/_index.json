@@ -1,8 +1,8 @@
 {
-  "aligned": 240,
-  "aligned_ratio": 0.7947,
+  "aligned": 249,
+  "aligned_ratio": 0.8164,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.2768,
+  "coverage": 0.2796,
   "declared_total": 1091,
   "key": "s001",
   "lessons": [
@@ -1021,6 +1021,17 @@
     {
       "align_coverage": null,
       "aligned": false,
+      "chars": 44219,
+      "dur": 4687,
+      "file": "763_bnGLkJs56co.txt",
+      "n": 763,
+      "stem": "763_bnGLkJs56co",
+      "title": "الدرس 759: تتمة باب في النكاح | شرح مختصر خليل",
+      "vid": "bnGLkJs56co"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
       "chars": 26888,
       "dur": 3161,
       "file": "764_JbMXO8q4S1s.txt",
@@ -1050,6 +1061,28 @@
       "stem": "766_XGIewm3WDgE",
       "title": "الدرس 762: تتمة باب في النكاح | شرح مختصر خليل",
       "vid": "XGIewm3WDgE"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 37306,
+      "dur": 4127,
+      "file": "767_NHB_dhOLJWY.txt",
+      "n": 767,
+      "stem": "767_NHB_dhOLJWY",
+      "title": "الدرس 763: تتمة باب في النكاح | شرح مختصر خليل",
+      "vid": "NHB_dhOLJWY"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 29933,
+      "dur": 3284,
+      "file": "769_Xv_rDtiDsm8.txt",
+      "n": 769,
+      "stem": "769_Xv_rDtiDsm8",
+      "title": "الدرس 765: تتمة باب في النكاح | شرح مختصر خليل",
+      "vid": "Xv_rDtiDsm8"
     },
     {
       "align_coverage": 100.0,
@@ -3175,8 +3208,8 @@
       "vid": "0_CZhiVButE"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 27024,
       "dur": 3427,
       "file": "986_5UOCbbA_z68.txt",
@@ -3186,8 +3219,8 @@
       "vid": "5UOCbbA_z68"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 24082,
       "dur": 3028,
       "file": "987_6boid_vZjgg.txt",
@@ -3197,8 +3230,8 @@
       "vid": "6boid_vZjgg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 27369,
       "dur": 3292,
       "file": "988_4gueIG4LOWg.txt",
@@ -3208,8 +3241,8 @@
       "vid": "4gueIG4LOWg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 31495,
       "dur": 3519,
       "file": "989_T7s_EobFUSA.txt",
@@ -3219,8 +3252,8 @@
       "vid": "T7s_EobFUSA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 28122,
       "dur": 3264,
       "file": "990_p-Hkcdxm_qw.txt",
@@ -3241,8 +3274,8 @@
       "vid": "TjwB0DZxrY8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 30887,
       "dur": 3575,
       "file": "992_vTLrzQfBCac.txt",
@@ -3252,8 +3285,8 @@
       "vid": "vTLrzQfBCac"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25996,
       "dur": 3236,
       "file": "993_EYsDqiF1b5Y.txt",
@@ -3263,8 +3296,8 @@
       "vid": "EYsDqiF1b5Y"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 36844,
       "dur": 4400,
       "file": "994_myjgyZmDegg.txt",
@@ -3274,8 +3307,8 @@
       "vid": "myjgyZmDegg"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 30964,
       "dur": 3598,
       "file": "995_Y4oCJNx8urk.txt",
@@ -3333,6 +3366,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-  "transcribed": 302,
+  "transcribed": 305,
   "v": 2
 }
