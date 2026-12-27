@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LflzMpRpSp8",
- "vid": "LflzMpRpSp8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1015,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1011 باب في النكاح ( أحكام النيابة في الطلاق ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3304,
- "sha256": "111d970141f3b5128e2d44b048d718a69ba44c53760867ff4bfa6396fa8e3749",
- "nh": "10dbe518d5e086cf6d670446d0d689ae20b91fe8fae46496135e665e92260c5c",
- "chars": 26041,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(7.88cps)",
-  "transcribed_at": "2026-12-27T03:07:52.882226+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LflzMpRpSp8",
-   "url": "https://www.youtube.com/watch?v=LflzMpRpSp8"
+  "v": 1,
+  "lid": "yt:LflzMpRpSp8",
+  "vid": "LflzMpRpSp8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1015,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1011 باب في النكاح ( أحكام النيابة في الطلاق ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3304,
+  "sha256": "111d970141f3b5128e2d44b048d718a69ba44c53760867ff4bfa6396fa8e3749",
+  "nh": "10dbe518d5e086cf6d670446d0d689ae20b91fe8fae46496135e665e92260c5c",
+  "chars": 26041,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(7.88cps)",
+    "transcribed_at": "2026-12-27T03:07:52.882226+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LflzMpRpSp8",
+      "url": "https://www.youtube.com/watch?v=LflzMpRpSp8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.999,
+    "spoken_align_pct": 99.9,
+    "audio_span_pct": 99.98,
+    "words": 5005,
+    "aligned": 4996,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 06:03"
   }
- ],
- "variants": [],
- "also_in": []
 }
