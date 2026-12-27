@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:xlkbkK63w00",
- "vid": "xlkbkK63w00",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 67,
- "n_src": "manifest",
- "title": "الدرس 64: تتمة أحكام التيمم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5380,
- "sha256": "944bd406250b5fcc569304e286f2957eace6b57acb960fcdbd4876a1f7481d24",
- "nh": "71cf65c427cfbb0c2c71bd6d03b8fed00b5b9923d29f1a1198f4c927ed5bb6c9",
- "chars": 40800,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(7.58cps)",
-  "transcribed_at": "2026-12-27T06:00:05.276779+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "xlkbkK63w00",
-   "url": "https://www.youtube.com/watch?v=xlkbkK63w00"
+  "v": 1,
+  "lid": "yt:xlkbkK63w00",
+  "vid": "xlkbkK63w00",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 67,
+  "n_src": "manifest",
+  "title": "الدرس 64: تتمة أحكام التيمم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5380,
+  "sha256": "944bd406250b5fcc569304e286f2957eace6b57acb960fcdbd4876a1f7481d24",
+  "nh": "71cf65c427cfbb0c2c71bd6d03b8fed00b5b9923d29f1a1198f4c927ed5bb6c9",
+  "chars": 40800,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(7.58cps)",
+    "transcribed_at": "2026-12-27T06:00:05.276779+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "xlkbkK63w00",
+      "url": "https://www.youtube.com/watch?v=xlkbkK63w00"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9913,
+    "spoken_align_pct": 99.13,
+    "audio_span_pct": 99.96,
+    "words": 7726,
+    "aligned": 7636,
+    "interpolated": 67,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 07:58"
   }
- ],
- "variants": [],
- "also_in": []
 }

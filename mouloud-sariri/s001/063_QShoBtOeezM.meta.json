@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:QShoBtOeezM",
- "vid": "QShoBtOeezM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 63,
- "n_src": "manifest",
- "title": "الدرس 60: واجبات التيمم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5560,
- "sha256": "ee0d4f252a5440ef769b8b72353acf86fa76ec27ee7d4d9f9f88d9a4267731b7",
- "nh": "c7f26c68bae7bd331ea5104b5aeb7b94ec60d2a7a0a41d94175b58bb2010340c",
- "chars": 44364,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(7.98cps)",
-  "transcribed_at": "2026-12-27T05:46:13.278628+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "QShoBtOeezM",
-   "url": "https://www.youtube.com/watch?v=QShoBtOeezM"
+  "v": 1,
+  "lid": "yt:QShoBtOeezM",
+  "vid": "QShoBtOeezM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 63,
+  "n_src": "manifest",
+  "title": "الدرس 60: واجبات التيمم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5560,
+  "sha256": "ee0d4f252a5440ef769b8b72353acf86fa76ec27ee7d4d9f9f88d9a4267731b7",
+  "nh": "c7f26c68bae7bd331ea5104b5aeb7b94ec60d2a7a0a41d94175b58bb2010340c",
+  "chars": 44364,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(7.98cps)",
+    "transcribed_at": "2026-12-27T05:46:13.278628+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "QShoBtOeezM",
+      "url": "https://www.youtube.com/watch?v=QShoBtOeezM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9897,
+    "spoken_align_pct": 98.97,
+    "audio_span_pct": 99.93,
+    "words": 8398,
+    "aligned": 8277,
+    "interpolated": 86,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 07:46"
   }
- ],
- "variants": [],
- "also_in": []
 }
