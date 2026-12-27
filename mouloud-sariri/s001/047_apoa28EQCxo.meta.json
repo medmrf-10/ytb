@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:apoa28EQCxo",
- "vid": "apoa28EQCxo",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 47,
- "n_src": "manifest",
- "title": "الدرس 44: مسائل اختلف في نقضها للوضوء وما يمنع منه الحدث وما يستثنى من ذلك | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6189,
- "sha256": "95f3b6a031534e81037b4ac377c89dfa608381ae4796aae8f23a22fc77b2a85f",
- "nh": "bda023529bf9b9416c65706fc1ff630afe5cb7a993f06ed550b341170534e3c4",
- "chars": 55324,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.94cps)",
-  "transcribed_at": "2026-12-27T03:49:39.292346+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "apoa28EQCxo",
-   "url": "https://www.youtube.com/watch?v=apoa28EQCxo"
+  "v": 1,
+  "lid": "yt:apoa28EQCxo",
+  "vid": "apoa28EQCxo",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 47,
+  "n_src": "manifest",
+  "title": "الدرس 44: مسائل اختلف في نقضها للوضوء وما يمنع منه الحدث وما يستثنى من ذلك | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6189,
+  "sha256": "95f3b6a031534e81037b4ac377c89dfa608381ae4796aae8f23a22fc77b2a85f",
+  "nh": "bda023529bf9b9416c65706fc1ff630afe5cb7a993f06ed550b341170534e3c4",
+  "chars": 55324,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.94cps)",
+    "transcribed_at": "2026-12-27T03:49:39.292346+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "apoa28EQCxo",
+      "url": "https://www.youtube.com/watch?v=apoa28EQCxo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9941,
+    "spoken_align_pct": 99.41,
+    "audio_span_pct": 99.91,
+    "words": 10399,
+    "aligned": 10312,
+    "interpolated": 61,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 05:39"
   }
- ],
- "variants": [],
- "also_in": []
 }

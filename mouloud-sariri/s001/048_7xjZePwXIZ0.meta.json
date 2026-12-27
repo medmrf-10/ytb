@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:7xjZePwXIZ0",
- "vid": "7xjZePwXIZ0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 48,
- "n_src": "manifest",
- "title": "الدرس 45: ما يمنع منه الحدث وما يستثنى من ذلك | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5304,
- "sha256": "f409439fd6f055dbd29560088df61dff83ad17ac74eadd2c596dd1f31e080988",
- "nh": "dff31e6de31ebda0482851f8a4d3714f7dc2c2eb36099a2f4adbe1d18f74a409",
- "chars": 48987,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(9.24cps)",
-  "transcribed_at": "2026-12-27T03:49:56.059121+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "7xjZePwXIZ0",
-   "url": "https://www.youtube.com/watch?v=7xjZePwXIZ0"
+  "v": 1,
+  "lid": "yt:7xjZePwXIZ0",
+  "vid": "7xjZePwXIZ0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 48,
+  "n_src": "manifest",
+  "title": "الدرس 45: ما يمنع منه الحدث وما يستثنى من ذلك | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5304,
+  "sha256": "f409439fd6f055dbd29560088df61dff83ad17ac74eadd2c596dd1f31e080988",
+  "nh": "dff31e6de31ebda0482851f8a4d3714f7dc2c2eb36099a2f4adbe1d18f74a409",
+  "chars": 48987,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(9.24cps)",
+    "transcribed_at": "2026-12-27T03:49:56.059121+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "7xjZePwXIZ0",
+      "url": "https://www.youtube.com/watch?v=7xjZePwXIZ0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9954,
+    "spoken_align_pct": 99.54,
+    "audio_span_pct": 99.87,
+    "words": 9052,
+    "aligned": 8995,
+    "interpolated": 42,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 05:40"
   }
- ],
- "variants": [],
- "also_in": []
 }

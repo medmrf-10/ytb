@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:P1NbYg4YeAE",
- "vid": "P1NbYg4YeAE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 51,
- "n_src": "manifest",
- "title": "الدرس 48: واجبات الغسل | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6169,
- "sha256": "e10d207aeb11f49653f9bbde73c291bfafdb59c84cda219fa26dface790e0e07",
- "nh": "1e8bd2a5b29c1cbf49a0ba50c4b580b390c0c023396332d6d6de843585ea39a6",
- "chars": 51083,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.28cps)",
-  "transcribed_at": "2026-12-27T03:54:19.330101+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "P1NbYg4YeAE",
-   "url": "https://www.youtube.com/watch?v=P1NbYg4YeAE"
+  "v": 1,
+  "lid": "yt:P1NbYg4YeAE",
+  "vid": "P1NbYg4YeAE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 51,
+  "n_src": "manifest",
+  "title": "الدرس 48: واجبات الغسل | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6169,
+  "sha256": "e10d207aeb11f49653f9bbde73c291bfafdb59c84cda219fa26dface790e0e07",
+  "nh": "1e8bd2a5b29c1cbf49a0ba50c4b580b390c0c023396332d6d6de843585ea39a6",
+  "chars": 51083,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.28cps)",
+    "transcribed_at": "2026-12-27T03:54:19.330101+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "P1NbYg4YeAE",
+      "url": "https://www.youtube.com/watch?v=P1NbYg4YeAE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9912,
+    "spoken_align_pct": 99.12,
+    "audio_span_pct": 99.87,
+    "words": 9660,
+    "aligned": 9520,
+    "interpolated": 85,
+    "unaligned_clusters_count": 3,
+    "local_agc_applied": false,
+    "at": "2026-12-27 05:43"
   }
- ],
- "variants": [],
- "also_in": []
 }
