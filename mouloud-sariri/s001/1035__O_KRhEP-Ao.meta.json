@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:_O_KRhEP-Ao",
- "vid": "_O_KRhEP-Ao",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1035,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1031 باب في النكاح ( فصل في الإيلاء ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3669,
- "sha256": "41ee4a8c643e319576be8a45231b661597388435b0c6a9fdbdfff847571749ec",
- "nh": "f38bec5fdc7ecbf3f96aa683cf69c19a202a09f0978ab97b6f81d6e6ff03aa03",
- "chars": 32635,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(8.89cps)",
-  "transcribed_at": "2026-12-27T06:03:14.382272+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "_O_KRhEP-Ao",
-   "url": "https://www.youtube.com/watch?v=_O_KRhEP-Ao"
+  "v": 1,
+  "lid": "yt:_O_KRhEP-Ao",
+  "vid": "_O_KRhEP-Ao",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1035,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1031 باب في النكاح ( فصل في الإيلاء ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3669,
+  "sha256": "41ee4a8c643e319576be8a45231b661597388435b0c6a9fdbdfff847571749ec",
+  "nh": "f38bec5fdc7ecbf3f96aa683cf69c19a202a09f0978ab97b6f81d6e6ff03aa03",
+  "chars": 32635,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(8.89cps)",
+    "transcribed_at": "2026-12-27T06:03:14.382272+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "_O_KRhEP-Ao",
+      "url": "https://www.youtube.com/watch?v=_O_KRhEP-Ao"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.99,
+    "words": 6284,
+    "aligned": 6270,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 08:16"
   }
- ],
- "variants": [],
- "also_in": []
 }

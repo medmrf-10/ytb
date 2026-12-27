@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:BZFNCQ_FyUQ",
- "vid": "BZFNCQ_FyUQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 771,
- "n_src": "manifest",
- "title": "الدرس 767: تتمة باب في النكاح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3415,
- "sha256": "5dc2a981337d392c29ba882aee3d2d8325cf19c631260004e69334db24d1ec6d",
- "nh": "9896c82a0beae99031f9dc4b2d8cc0f16933e7c3a9cb63858e95c95c6f190bf7",
- "chars": 28975,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "4-chunks(8.48cps)",
-  "transcribed_at": "2026-12-27T04:28:58.405673+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "BZFNCQ_FyUQ",
-   "url": "https://www.youtube.com/watch?v=BZFNCQ_FyUQ"
+  "v": 1,
+  "lid": "yt:BZFNCQ_FyUQ",
+  "vid": "BZFNCQ_FyUQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 771,
+  "n_src": "manifest",
+  "title": "الدرس 767: تتمة باب في النكاح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3415,
+  "sha256": "5dc2a981337d392c29ba882aee3d2d8325cf19c631260004e69334db24d1ec6d",
+  "nh": "9896c82a0beae99031f9dc4b2d8cc0f16933e7c3a9cb63858e95c95c6f190bf7",
+  "chars": 28975,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "4-chunks(8.48cps)",
+    "transcribed_at": "2026-12-27T04:28:58.405673+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "BZFNCQ_FyUQ",
+      "url": "https://www.youtube.com/watch?v=BZFNCQ_FyUQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9978,
+    "spoken_align_pct": 99.78,
+    "audio_span_pct": 99.86,
+    "words": 5502,
+    "aligned": 5478,
+    "interpolated": 12,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 08:20"
   }
- ],
- "variants": [],
- "also_in": []
 }

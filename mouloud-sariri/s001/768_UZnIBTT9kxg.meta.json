@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:UZnIBTT9kxg",
- "vid": "UZnIBTT9kxg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 768,
- "n_src": "manifest",
- "title": "الدرس 764: تتمة باب في النكاح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4770,
- "sha256": "af1dfe82ead9563a7cde074615727d7933dac3aaa803232a4869179200b01a31",
- "nh": "4a4c94c5f746b4bc489ad8d0b1c2c2446e7573532da1b715583519f6e3756a4b",
- "chars": 44370,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(9.30cps)",
-  "transcribed_at": "2026-12-27T04:29:28.400492+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "UZnIBTT9kxg",
-   "url": "https://www.youtube.com/watch?v=UZnIBTT9kxg"
+  "v": 1,
+  "lid": "yt:UZnIBTT9kxg",
+  "vid": "UZnIBTT9kxg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 768,
+  "n_src": "manifest",
+  "title": "الدرس 764: تتمة باب في النكاح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4770,
+  "sha256": "af1dfe82ead9563a7cde074615727d7933dac3aaa803232a4869179200b01a31",
+  "nh": "4a4c94c5f746b4bc489ad8d0b1c2c2446e7573532da1b715583519f6e3756a4b",
+  "chars": 44370,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(9.30cps)",
+    "transcribed_at": "2026-12-27T04:29:28.400492+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "UZnIBTT9kxg",
+      "url": "https://www.youtube.com/watch?v=UZnIBTT9kxg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9876,
+    "spoken_align_pct": 98.76,
+    "audio_span_pct": 99.91,
+    "words": 8435,
+    "aligned": 8329,
+    "interpolated": 105,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 08:18"
   }
- ],
- "variants": [],
- "also_in": []
 }

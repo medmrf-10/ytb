@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:cechgiokUKs",
- "vid": "cechgiokUKs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 772,
- "n_src": "manifest",
- "title": "الدرس 768: تتمة باب في النكاح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3662,
- "sha256": "972c453d720c55c941050e3a0d6744238d918bcbcbd284afb4ac72726b456158",
- "nh": "2e4e7e53555a0899275f7665f742557fa313d76610916f41a1c35248e4d83208",
- "chars": 32280,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(8.81cps)",
-  "transcribed_at": "2026-12-27T04:30:55.050772+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "cechgiokUKs",
-   "url": "https://www.youtube.com/watch?v=cechgiokUKs"
+  "v": 1,
+  "lid": "yt:cechgiokUKs",
+  "vid": "cechgiokUKs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 772,
+  "n_src": "manifest",
+  "title": "الدرس 768: تتمة باب في النكاح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3662,
+  "sha256": "972c453d720c55c941050e3a0d6744238d918bcbcbd284afb4ac72726b456158",
+  "nh": "2e4e7e53555a0899275f7665f742557fa313d76610916f41a1c35248e4d83208",
+  "chars": 32280,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(8.81cps)",
+    "transcribed_at": "2026-12-27T04:30:55.050772+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "cechgiokUKs",
+      "url": "https://www.youtube.com/watch?v=cechgiokUKs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9929,
+    "spoken_align_pct": 99.29,
+    "audio_span_pct": 99.87,
+    "words": 6232,
+    "aligned": 6181,
+    "interpolated": 44,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 08:22"
   }
- ],
- "variants": [],
- "also_in": []
 }
