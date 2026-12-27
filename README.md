@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 396 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 7,395 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 5,176 درساً
-- **إجمالي الحجم النصي:** 174,354,768 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 7,462 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 5,195 درساً
+- **إجمالي الحجم النصي:** 176,318,983 حرفاً
 
 ---
 
@@ -22,10 +22,10 @@
 | 2 | محمد متولي الشعراوي | `sharawi` | 48 | 648 | 471 | [`sharawi/`](./sharawi/) |
 | 3 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
 | 4 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 16 | 522 | 170 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
-| 5 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
-| 6 | الحبيب علي الجفري | `habib-ali-aljifri` | 23 | 471 | 209 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
-| 7 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
-| 8 | مولود السريري | `mouloud-sariri` | 17 | 450 | 358 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 5 | مولود السريري | `mouloud-sariri` | 17 | 517 | 377 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 6 | أحمد السيد | `ahmed-alsayed` | 34 | 483 | 371 | [`ahmed-alsayed/`](./ahmed-alsayed/) |
+| 7 | الحبيب علي الجفري | `habib-ali-aljifri` | 23 | 471 | 209 | [`habib-ali-aljifri/`](./habib-ali-aljifri/) |
+| 8 | فاضل السامرائي | `fadhel-samarrai` | 42 | 460 | 426 | [`fadhel-samarrai/`](./fadhel-samarrai/) |
 | 9 | سعيد الكملي | `said-kamali` | 2 | 385 | 385 | [`said-kamali/`](./said-kamali/) |
 | 10 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 241 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 11 | محمد البردوني الحسيمي | `bardouni-husaymi` | 16 | 343 | 285 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
