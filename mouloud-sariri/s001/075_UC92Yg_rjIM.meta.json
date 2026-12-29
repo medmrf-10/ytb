@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:UC92Yg_rjIM",
- "vid": "UC92Yg_rjIM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 75,
- "n_src": "manifest",
- "title": "الدرس 72: علامات الطهر وموانع الحيض | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4730,
- "sha256": "314b235999356622a0a72f8a52431e4f1083ee970a6ae31914a3edc87700971c",
- "nh": "6c235e1d063d154486b7165c1bfd36982f03c27f329ba4cf51944d1a662fc79e",
- "chars": 39926,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(8.44cps)",
-  "transcribed_at": "2026-12-27T06:18:41.332160+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "UC92Yg_rjIM",
-   "url": "https://www.youtube.com/watch?v=UC92Yg_rjIM"
+  "v": 1,
+  "lid": "yt:UC92Yg_rjIM",
+  "vid": "UC92Yg_rjIM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 75,
+  "n_src": "manifest",
+  "title": "الدرس 72: علامات الطهر وموانع الحيض | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4730,
+  "sha256": "314b235999356622a0a72f8a52431e4f1083ee970a6ae31914a3edc87700971c",
+  "nh": "6c235e1d063d154486b7165c1bfd36982f03c27f329ba4cf51944d1a662fc79e",
+  "chars": 39926,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(8.44cps)",
+    "transcribed_at": "2026-12-27T06:18:41.332160+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "UC92Yg_rjIM",
+      "url": "https://www.youtube.com/watch?v=UC92Yg_rjIM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.995,
+    "spoken_align_pct": 99.5,
+    "audio_span_pct": 99.91,
+    "words": 7564,
+    "aligned": 7491,
+    "interpolated": 38,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:07"
   }
- ],
- "variants": [],
- "also_in": []
 }
