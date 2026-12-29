@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:jmRzEgG96zQ",
- "vid": "jmRzEgG96zQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 79,
- "n_src": "manifest",
- "title": "الدرس 76: وقت صلاة الصبح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4838,
- "sha256": "a1289dd87e302ba8c52cde4c30a819b00fca85137c22dd7671c50c36ccd6bc15",
- "nh": "0d24fe551a9610e4a55d5d71ba7c33b4bc0b7a1485e2c6c2629e3d8120b11acc",
- "chars": 36470,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(7.54cps)",
-  "transcribed_at": "2026-12-27T06:38:59.799831+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "jmRzEgG96zQ",
-   "url": "https://www.youtube.com/watch?v=jmRzEgG96zQ"
+  "v": 1,
+  "lid": "yt:jmRzEgG96zQ",
+  "vid": "jmRzEgG96zQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 79,
+  "n_src": "manifest",
+  "title": "الدرس 76: وقت صلاة الصبح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4838,
+  "sha256": "a1289dd87e302ba8c52cde4c30a819b00fca85137c22dd7671c50c36ccd6bc15",
+  "nh": "0d24fe551a9610e4a55d5d71ba7c33b4bc0b7a1485e2c6c2629e3d8120b11acc",
+  "chars": 36470,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(7.54cps)",
+    "transcribed_at": "2026-12-27T06:38:59.799831+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "jmRzEgG96zQ",
+      "url": "https://www.youtube.com/watch?v=jmRzEgG96zQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9934,
+    "spoken_align_pct": 99.34,
+    "audio_span_pct": 99.89,
+    "words": 6719,
+    "aligned": 6660,
+    "interpolated": 44,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:09"
   }
- ],
- "variants": [],
- "also_in": []
 }
