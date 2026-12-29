@@ -4276,12 +4276,12 @@
   },
   {
    "aligned": 205,
-   "chars": 7327522,
-   "lessons": 244,
+   "chars": 7621745,
+   "lessons": 252,
    "name": "محمد الحسن الددو",
    "path": "daddo/",
    "photo": "_meta/img/daddo.jpg",
-   "series": 17,
+   "series": 19,
    "series_list": [
     {
      "aligned": 22,
@@ -4436,6 +4436,34 @@
      "series_id": "dedew__madakhil_uloom_manhajiya",
      "title": "سلسلة مداخل العلوم الشرعية ومنهجية الطلب وتاريخ المذهب المالكي",
      "transcribed": 17
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "منهجية طلب العلم ومداخل العلوم",
+     "coverage": 0.8889,
+     "coverage_pct": "88.9%",
+     "declared_total": 9,
+     "dir": "mafaheem_manhajiyat_talib_al_ilm/",
+     "dur": 25997,
+     "key": "mafaheem_manhajiyat_talib_al_ilm",
+     "series_id": "daddo__mafaheem_manhajiyat_talib_al_ilm",
+     "title": "برنامج «مفاهيم» (الموسمان 6 و7) — منهجية طالب العلم ومداخل العلوم (الحلقات 1 - 9)",
+     "transcribed": 8
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "منهجية طلب العلم ومداخل العلوم",
+     "coverage": 0.0,
+     "coverage_pct": "0.0%",
+     "declared_total": 48,
+     "dir": "manhajiyat_talab_al_ulum/",
+     "dur": 0,
+     "key": "manhajiyat_talab_al_ulum",
+     "series_id": "daddo__manhajiyat_talab_al_ulum",
+     "title": "سلسلة دروس «منهجية طلب العلوم الشرعية ومداخل العلوم» الكاملة (الدروس 1 - 48)",
+     "transcribed": 0
     },
     {
      "aligned": 0,
@@ -5895,10 +5923,10 @@
  ],
  "totals": {
   "sheikhs": 29,
-  "series": 396,
-  "lessons": 7709,
+  "series": 398,
+  "lessons": 7717,
   "aligned": 5410,
-  "chars": 183688833
+  "chars": 183983056
  },
  "v": 2
 }
