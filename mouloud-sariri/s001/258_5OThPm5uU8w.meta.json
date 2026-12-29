@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:5OThPm5uU8w",
- "vid": "5OThPm5uU8w",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 258,
- "n_src": "manifest",
- "title": "الدرس 254: حكم نبش القبر | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5156,
- "sha256": "8ee81b307fbc3c67152ff76ecfa4725a9f76e9b6e4ed8a8d0ea1ac1b00a5313f",
- "nh": "f449f4049e6b6e0d1aec2cabce879433137fc7d45027c9c163257f4d0714b8ed",
- "chars": 41275,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "6-chunks(8.01cps)",
-  "transcribed_at": "2026-12-29T15:35:36.121862+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "5OThPm5uU8w",
-   "url": "https://www.youtube.com/watch?v=5OThPm5uU8w"
+  "v": 1,
+  "lid": "yt:5OThPm5uU8w",
+  "vid": "5OThPm5uU8w",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 258,
+  "n_src": "manifest",
+  "title": "الدرس 254: حكم نبش القبر | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5156,
+  "sha256": "8ee81b307fbc3c67152ff76ecfa4725a9f76e9b6e4ed8a8d0ea1ac1b00a5313f",
+  "nh": "f449f4049e6b6e0d1aec2cabce879433137fc7d45027c9c163257f4d0714b8ed",
+  "chars": 41275,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "6-chunks(8.01cps)",
+    "transcribed_at": "2026-12-29T15:35:36.121862+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "5OThPm5uU8w",
+      "url": "https://www.youtube.com/watch?v=5OThPm5uU8w"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9892,
+    "spoken_align_pct": 98.92,
+    "audio_span_pct": 99.92,
+    "words": 7977,
+    "aligned": 7883,
+    "interpolated": 86,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-29 18:46"
   }
- ],
- "variants": [],
- "also_in": []
 }
