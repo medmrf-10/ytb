@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:_nLyF4NzFbU",
- "vid": "_nLyF4NzFbU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 256,
- "n_src": "manifest",
- "title": "الدرس 252: تتمة أوصاف مَن لا يُغسَّل 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5728,
- "sha256": "f600daf378abdc9886ac2ab504176b4694f113055bea756f5d004bb030ad02fc",
- "nh": "057e51bb641a1771325247a587c15146d141dc29e09d851e2634a5532fbadd99",
- "chars": 48222,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "7-chunks(8.42cps)",
-  "transcribed_at": "2026-12-29T15:19:45.377965+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "_nLyF4NzFbU",
-   "url": "https://www.youtube.com/watch?v=_nLyF4NzFbU"
+  "v": 1,
+  "lid": "yt:_nLyF4NzFbU",
+  "vid": "_nLyF4NzFbU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 256,
+  "n_src": "manifest",
+  "title": "الدرس 252: تتمة أوصاف مَن لا يُغسَّل 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5728,
+  "sha256": "f600daf378abdc9886ac2ab504176b4694f113055bea756f5d004bb030ad02fc",
+  "nh": "057e51bb641a1771325247a587c15146d141dc29e09d851e2634a5532fbadd99",
+  "chars": 48222,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "7-chunks(8.42cps)",
+    "transcribed_at": "2026-12-29T15:19:45.377965+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "_nLyF4NzFbU",
+      "url": "https://www.youtube.com/watch?v=_nLyF4NzFbU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9891,
+    "spoken_align_pct": 98.91,
+    "audio_span_pct": 99.9,
+    "words": 9105,
+    "aligned": 8993,
+    "interpolated": 99,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:58"
   }
- ],
- "variants": [],
- "also_in": []
 }

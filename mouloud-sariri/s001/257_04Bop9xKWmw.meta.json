@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:04Bop9xKWmw",
- "vid": "04Bop9xKWmw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 257,
- "n_src": "manifest",
- "title": "الدرس 253: الأحق بالصلاة على الميت | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5687,
- "sha256": "a6ecf611e615697116ba78b6870a8fb247a1903fb00a962864c089978fdcca65",
- "nh": "9d9c034ab2b1b05650307c6d1deeb702b589a4e22160938148287c52eca9d097",
- "chars": 49091,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "7-chunks(8.63cps)",
-  "transcribed_at": "2026-12-29T15:21:14.530926+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "04Bop9xKWmw",
-   "url": "https://www.youtube.com/watch?v=04Bop9xKWmw"
+  "v": 1,
+  "lid": "yt:04Bop9xKWmw",
+  "vid": "04Bop9xKWmw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 257,
+  "n_src": "manifest",
+  "title": "الدرس 253: الأحق بالصلاة على الميت | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5687,
+  "sha256": "a6ecf611e615697116ba78b6870a8fb247a1903fb00a962864c089978fdcca65",
+  "nh": "9d9c034ab2b1b05650307c6d1deeb702b589a4e22160938148287c52eca9d097",
+  "chars": 49091,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "7-chunks(8.63cps)",
+    "transcribed_at": "2026-12-29T15:21:14.530926+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "04Bop9xKWmw",
+      "url": "https://www.youtube.com/watch?v=04Bop9xKWmw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9936,
+    "spoken_align_pct": 99.36,
+    "audio_span_pct": 99.9,
+    "words": 9393,
+    "aligned": 9324,
+    "interpolated": 60,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:59"
   }
- ],
- "variants": [],
- "also_in": []
 }

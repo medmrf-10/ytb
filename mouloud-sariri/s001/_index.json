@@ -1,8 +1,8 @@
 {
-  "aligned": 589,
-  "aligned_ratio": 0.9752,
+  "aligned": 595,
+  "aligned_ratio": 0.9835,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.5536,
+  "coverage": 0.5545,
   "declared_total": 1091,
   "key": "s001",
   "lessons": [
@@ -3780,8 +3780,8 @@
       "vid": "m7OxxI1buUw"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 54758,
       "dur": 5553,
       "file": "252_jzkI_uhsiN8.txt",
@@ -3791,8 +3791,8 @@
       "vid": "jzkI_uhsiN8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 36024,
       "dur": 4460,
       "file": "253_eQfM8E3gwtA.txt",
@@ -3802,8 +3802,8 @@
       "vid": "eQfM8E3gwtA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 32861,
       "dur": 4059,
       "file": "254_5nxWkqVEH14.txt",
@@ -3813,8 +3813,8 @@
       "vid": "5nxWkqVEH14"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 46449,
       "dur": 5206,
       "file": "255_vweSXxI7jF8.txt",
@@ -3824,8 +3824,8 @@
       "vid": "vweSXxI7jF8"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 48223,
       "dur": 5728,
       "file": "256__nLyF4NzFbU.txt",
@@ -3835,8 +3835,8 @@
       "vid": "_nLyF4NzFbU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 49092,
       "dur": 5687,
       "file": "257_04Bop9xKWmw.txt",
@@ -3943,6 +3943,17 @@
       "stem": "266_OxyYzObHOsM",
       "title": "الدرس 262: أحكام متعلقة بزكاة الأنعام | شرح مختصر خليل",
       "vid": "OxyYzObHOsM"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 37016,
+      "dur": 4919,
+      "file": "267_3R0UL_bpbD4.txt",
+      "n": 267,
+      "stem": "267_3R0UL_bpbD4",
+      "title": "الدرس 263: تتمة أحكام زكاة الأنعام 02 | شرح مختصر خليل",
+      "vid": "3R0UL_bpbD4"
     },
     {
       "align_coverage": 100.0,
@@ -6655,6 +6666,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-  "transcribed": 604,
+  "transcribed": 605,
   "v": 2
 }
