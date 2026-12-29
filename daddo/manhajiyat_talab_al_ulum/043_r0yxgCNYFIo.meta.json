@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:r0yxgCNYFIo",
- "vid": "r0yxgCNYFIo",
- "sheikh": "daddo",
- "row_id": "daddo--manhajiyat_talab_al_ulum",
- "n": 43,
- "n_src": "manifest",
- "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 43",
- "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
- "dur_s": 2646,
- "sha256": "e808d146635cce606e3ed4dba22b4c2235d58c61945e54e7fa766a1913085673",
- "nh": "4f08461ccc0328ebb219b42aae71cf1e13b76f62826b506a5e58e1001ec3c019",
- "chars": 25543,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "3-chunks(9.65cps)",
-  "transcribed_at": "2026-12-29T09:51:38.113826+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "r0yxgCNYFIo",
-   "url": "https://www.youtube.com/watch?v=r0yxgCNYFIo"
+  "v": 1,
+  "lid": "yt:r0yxgCNYFIo",
+  "vid": "r0yxgCNYFIo",
+  "sheikh": "daddo",
+  "row_id": "daddo--manhajiyat_talab_al_ulum",
+  "n": 43,
+  "n_src": "manifest",
+  "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 43",
+  "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
+  "dur_s": 2646,
+  "sha256": "e808d146635cce606e3ed4dba22b4c2235d58c61945e54e7fa766a1913085673",
+  "nh": "4f08461ccc0328ebb219b42aae71cf1e13b76f62826b506a5e58e1001ec3c019",
+  "chars": 25543,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "3-chunks(9.65cps)",
+    "transcribed_at": "2026-12-29T09:51:38.113826+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "r0yxgCNYFIo",
+      "url": "https://www.youtube.com/watch?v=r0yxgCNYFIo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9998,
+    "spoken_align_pct": 99.98,
+    "audio_span_pct": 99.5,
+    "words": 4665,
+    "aligned": 4649,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:02"
   }
- ],
- "variants": [],
- "also_in": []
 }
