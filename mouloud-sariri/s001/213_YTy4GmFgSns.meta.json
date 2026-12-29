@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:YTy4GmFgSns",
- "vid": "YTy4GmFgSns",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 213,
- "n_src": "manifest",
- "title": "الدرس 209: تتمة مندوبات الجمعة 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 7031,
- "sha256": "6212da8b68f43eb8d0a435aeafc551feb9354eda0459d7cf1cc92e253985bbf5",
- "nh": "97e819a908f5ed725ffdfcec0a456f74a0b53de1b59b2243332fcc4f62393d19",
- "chars": 61272,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "8-chunks(8.71cps)",
-  "transcribed_at": "2026-12-29T12:57:40.869876+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "YTy4GmFgSns",
-   "url": "https://www.youtube.com/watch?v=YTy4GmFgSns"
+  "v": 1,
+  "lid": "yt:YTy4GmFgSns",
+  "vid": "YTy4GmFgSns",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 213,
+  "n_src": "manifest",
+  "title": "الدرس 209: تتمة مندوبات الجمعة 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 7031,
+  "sha256": "6212da8b68f43eb8d0a435aeafc551feb9354eda0459d7cf1cc92e253985bbf5",
+  "nh": "97e819a908f5ed725ffdfcec0a456f74a0b53de1b59b2243332fcc4f62393d19",
+  "chars": 61272,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "8-chunks(8.71cps)",
+    "transcribed_at": "2026-12-29T12:57:40.869876+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "YTy4GmFgSns",
+      "url": "https://www.youtube.com/watch?v=YTy4GmFgSns"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9948,
+    "spoken_align_pct": 99.48,
+    "audio_span_pct": 99.92,
+    "words": 11600,
+    "aligned": 11523,
+    "interpolated": 60,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:02"
   }
- ],
- "variants": [],
- "also_in": []
 }

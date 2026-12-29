@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:zP7-3Upy_Fc",
- "vid": "zP7-3Upy_Fc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 211,
- "n_src": "manifest",
- "title": "الدرس 207: تتمة شروط وجوب الجمعة ومندوباتها | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3941,
- "sha256": "50ba41ab20b83591dda69f42357c42493b3ced41f3cc818cf9dbcfd73b31c56c",
- "nh": "9e6e28d00e83d1df4784171adc30a4ccceaf727dab8c7ec9625e72f59a006aa0",
- "chars": 34037,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain+medmrf10",
-  "mode": "5-chunks(8.64cps)",
-  "transcribed_at": "2026-12-29T12:42:08.756960+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "zP7-3Upy_Fc",
-   "url": "https://www.youtube.com/watch?v=zP7-3Upy_Fc"
+  "v": 1,
+  "lid": "yt:zP7-3Upy_Fc",
+  "vid": "zP7-3Upy_Fc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 211,
+  "n_src": "manifest",
+  "title": "الدرس 207: تتمة شروط وجوب الجمعة ومندوباتها | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3941,
+  "sha256": "50ba41ab20b83591dda69f42357c42493b3ced41f3cc818cf9dbcfd73b31c56c",
+  "nh": "9e6e28d00e83d1df4784171adc30a4ccceaf727dab8c7ec9625e72f59a006aa0",
+  "chars": 34037,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain+medmrf10",
+    "mode": "5-chunks(8.64cps)",
+    "transcribed_at": "2026-12-29T12:42:08.756960+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "zP7-3Upy_Fc",
+      "url": "https://www.youtube.com/watch?v=zP7-3Upy_Fc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9933,
+    "spoken_align_pct": 99.33,
+    "audio_span_pct": 99.85,
+    "words": 6286,
+    "aligned": 6236,
+    "interpolated": 42,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:00"
   }
- ],
- "variants": [],
- "also_in": []
 }

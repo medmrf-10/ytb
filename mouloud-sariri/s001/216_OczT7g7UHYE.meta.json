@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:OczT7g7UHYE",
- "vid": "OczT7g7UHYE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 216,
- "n_src": "manifest",
- "title": "الدرس 212: تتمة سنن الجمعة ومكروهاتها | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4930,
- "sha256": "b5d0cfac4d223c2592cddf7d11863ff3c24666ea67596340b2a6a4ef2ffa88f0",
- "nh": "dcd0412f8a66ffcd782f93e45788ea6befde2d5b9d4dfebb71bb6e5f439d4a2e",
- "chars": 38924,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.90cps)",
-  "transcribed_at": "2026-12-29T12:57:31.055738+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "OczT7g7UHYE",
-   "url": "https://www.youtube.com/watch?v=OczT7g7UHYE"
+  "v": 1,
+  "lid": "yt:OczT7g7UHYE",
+  "vid": "OczT7g7UHYE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 216,
+  "n_src": "manifest",
+  "title": "الدرس 212: تتمة سنن الجمعة ومكروهاتها | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4930,
+  "sha256": "b5d0cfac4d223c2592cddf7d11863ff3c24666ea67596340b2a6a4ef2ffa88f0",
+  "nh": "dcd0412f8a66ffcd782f93e45788ea6befde2d5b9d4dfebb71bb6e5f439d4a2e",
+  "chars": 38924,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.90cps)",
+    "transcribed_at": "2026-12-29T12:57:31.055738+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "OczT7g7UHYE",
+      "url": "https://www.youtube.com/watch?v=OczT7g7UHYE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9951,
+    "spoken_align_pct": 99.51,
+    "audio_span_pct": 99.89,
+    "words": 7371,
+    "aligned": 7335,
+    "interpolated": 36,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:06"
   }
- ],
- "variants": [],
- "also_in": []
 }

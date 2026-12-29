@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:2zOw4Z42CuQ",
- "vid": "2zOw4Z42CuQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 221,
- "n_src": "manifest",
- "title": "الدرس 217: أحكام صلاة الخوف | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4937,
- "sha256": "ae07148c0447ce3221b9e09993ded5d37f00ec01609e52cc16bdc7dbaf48852d",
- "nh": "54eed4475e3d6ebfa260265c99d51b12c0517e59297b619d1cc256b2c4948ec1",
- "chars": 37228,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.54cps)",
-  "transcribed_at": "2026-12-29T13:03:40.840760+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "2zOw4Z42CuQ",
-   "url": "https://www.youtube.com/watch?v=2zOw4Z42CuQ"
+  "v": 1,
+  "lid": "yt:2zOw4Z42CuQ",
+  "vid": "2zOw4Z42CuQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 221,
+  "n_src": "manifest",
+  "title": "الدرس 217: أحكام صلاة الخوف | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4937,
+  "sha256": "ae07148c0447ce3221b9e09993ded5d37f00ec01609e52cc16bdc7dbaf48852d",
+  "nh": "54eed4475e3d6ebfa260265c99d51b12c0517e59297b619d1cc256b2c4948ec1",
+  "chars": 37228,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.54cps)",
+    "transcribed_at": "2026-12-29T13:03:40.840760+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "2zOw4Z42CuQ",
+      "url": "https://www.youtube.com/watch?v=2zOw4Z42CuQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9974,
+    "spoken_align_pct": 99.74,
+    "audio_span_pct": 99.88,
+    "words": 6838,
+    "aligned": 6818,
+    "interpolated": 18,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:12"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:afbujVCy4o8",
- "vid": "afbujVCy4o8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 218,
- "n_src": "manifest",
- "title": "الدرس 214: تتمة مكروهات الجمعة 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5502,
- "sha256": "06987affdbc212e09beb6c6683b6b25c9c748fb0e0e826c403d7de5ebe3b93ce",
- "nh": "e3098ad2121ae097a702463631c722c7e35a30d5214ba2725555efc638c47bd6",
- "chars": 45484,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.27cps)",
-  "transcribed_at": "2026-12-29T13:01:02.209372+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "afbujVCy4o8",
-   "url": "https://www.youtube.com/watch?v=afbujVCy4o8"
+  "v": 1,
+  "lid": "yt:afbujVCy4o8",
+  "vid": "afbujVCy4o8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 218,
+  "n_src": "manifest",
+  "title": "الدرس 214: تتمة مكروهات الجمعة 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5502,
+  "sha256": "06987affdbc212e09beb6c6683b6b25c9c748fb0e0e826c403d7de5ebe3b93ce",
+  "nh": "e3098ad2121ae097a702463631c722c7e35a30d5214ba2725555efc638c47bd6",
+  "chars": 45484,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.27cps)",
+    "transcribed_at": "2026-12-29T13:01:02.209372+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "afbujVCy4o8",
+      "url": "https://www.youtube.com/watch?v=afbujVCy4o8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.997,
+    "spoken_align_pct": 99.7,
+    "audio_span_pct": 99.89,
+    "words": 8617,
+    "aligned": 8564,
+    "interpolated": 26,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:09"
   }
- ],
- "variants": [],
- "also_in": []
 }

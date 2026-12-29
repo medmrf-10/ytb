@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Sjoq_lVLbaA",
- "vid": "Sjoq_lVLbaA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 212,
- "n_src": "manifest",
- "title": "الدرس 208: تتمة مندوبات الجمعة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5970,
- "sha256": "0e27eb1a18291a0fd1e6ab92a405491fd18472e5c322c7784ff9191134ff1c12",
- "nh": "96b950e0f5245f2e5b04e0e98503b409428927231ca7d8877bba0dc0200d2c2f",
- "chars": 52827,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain+medmrf10",
-  "mode": "7-chunks(8.85cps)",
-  "transcribed_at": "2026-12-29T12:45:21.915787+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Sjoq_lVLbaA",
-   "url": "https://www.youtube.com/watch?v=Sjoq_lVLbaA"
+  "v": 1,
+  "lid": "yt:Sjoq_lVLbaA",
+  "vid": "Sjoq_lVLbaA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 212,
+  "n_src": "manifest",
+  "title": "الدرس 208: تتمة مندوبات الجمعة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5970,
+  "sha256": "0e27eb1a18291a0fd1e6ab92a405491fd18472e5c322c7784ff9191134ff1c12",
+  "nh": "96b950e0f5245f2e5b04e0e98503b409428927231ca7d8877bba0dc0200d2c2f",
+  "chars": 52827,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain+medmrf10",
+    "mode": "7-chunks(8.85cps)",
+    "transcribed_at": "2026-12-29T12:45:21.915787+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Sjoq_lVLbaA",
+      "url": "https://www.youtube.com/watch?v=Sjoq_lVLbaA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9934,
+    "spoken_align_pct": 99.34,
+    "audio_span_pct": 99.88,
+    "words": 9945,
+    "aligned": 9849,
+    "interpolated": 65,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:01"
   }
- ],
- "variants": [],
- "also_in": []
 }

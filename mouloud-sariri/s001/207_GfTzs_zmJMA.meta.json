@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:GfTzs_zmJMA",
- "vid": "GfTzs_zmJMA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 207,
- "n_src": "manifest",
- "title": "الدرس 203: تتمة شروط صحة الجمعة 04 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4757,
- "sha256": "c4b7b4c3efacba9edf6f40a9ac8f46e522357f7d23b4b664a1c4de23d5e3f37c",
- "nh": "7abe62a7fa783ad3217bf75d023cee8741544a509fa974122ed992766d5c9e27",
- "chars": 36820,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "6-chunks(7.74cps)",
-  "transcribed_at": "2026-12-29T12:32:52.634451+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "GfTzs_zmJMA",
-   "url": "https://www.youtube.com/watch?v=GfTzs_zmJMA"
+  "v": 1,
+  "lid": "yt:GfTzs_zmJMA",
+  "vid": "GfTzs_zmJMA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 207,
+  "n_src": "manifest",
+  "title": "الدرس 203: تتمة شروط صحة الجمعة 04 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4757,
+  "sha256": "c4b7b4c3efacba9edf6f40a9ac8f46e522357f7d23b4b664a1c4de23d5e3f37c",
+  "nh": "7abe62a7fa783ad3217bf75d023cee8741544a509fa974122ed992766d5c9e27",
+  "chars": 36820,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "6-chunks(7.74cps)",
+    "transcribed_at": "2026-12-29T12:32:52.634451+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "GfTzs_zmJMA",
+      "url": "https://www.youtube.com/watch?v=GfTzs_zmJMA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9932,
+    "spoken_align_pct": 99.32,
+    "audio_span_pct": 99.88,
+    "words": 6941,
+    "aligned": 6894,
+    "interpolated": 47,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:54"
   }
- ],
- "variants": [],
- "also_in": []
 }
