@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:GOSLnAipaR4",
- "vid": "GOSLnAipaR4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 155,
- "n_src": "manifest",
- "title": "الدرس 151: فروع في تلاوة القرآن - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5485,
- "sha256": "7845e78af0a1466171eb698ab20028f93bb4c415d769e5d06f0fb68838db64e6",
- "nh": "db8ff6ea9415fc8235581c088098e709cbd97a09db329bae11e29c7893daed64",
- "chars": 49632,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "7-chunks(9.05cps)",
-  "transcribed_at": "2026-12-29T06:15:35.844125+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "GOSLnAipaR4",
-   "url": "https://www.youtube.com/watch?v=GOSLnAipaR4"
+  "v": 1,
+  "lid": "yt:GOSLnAipaR4",
+  "vid": "GOSLnAipaR4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 155,
+  "n_src": "manifest",
+  "title": "الدرس 151: فروع في تلاوة القرآن - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5485,
+  "sha256": "7845e78af0a1466171eb698ab20028f93bb4c415d769e5d06f0fb68838db64e6",
+  "nh": "db8ff6ea9415fc8235581c088098e709cbd97a09db329bae11e29c7893daed64",
+  "chars": 49632,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "7-chunks(9.05cps)",
+    "transcribed_at": "2026-12-29T06:15:35.844125+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "GOSLnAipaR4",
+      "url": "https://www.youtube.com/watch?v=GOSLnAipaR4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9941,
+    "spoken_align_pct": 99.41,
+    "audio_span_pct": 99.95,
+    "words": 9226,
+    "aligned": 9137,
+    "interpolated": 54,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:42"
   }
- ],
- "variants": [],
- "also_in": []
 }

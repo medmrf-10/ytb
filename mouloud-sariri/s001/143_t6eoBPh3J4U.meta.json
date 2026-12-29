@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:t6eoBPh3J4U",
- "vid": "t6eoBPh3J4U",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 143,
- "n_src": "manifest",
- "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري/المحاضرة 139 (الأفعال المغتفرة في الصلاة )",
- "title_src": "yt_curated_s001",
- "dur_s": 4794,
- "sha256": "2b19657b6bc160bd11cd9db611fa930fb3fe20d65f77ca457db99a21ebaa0ac2",
- "nh": "fbf8077ebadf8cdc9c5aa1831d533102a0aae9b3a969c12af0f2af1cc7f17768",
- "chars": 42900,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "6-chunks(8.95cps)",
-  "transcribed_at": "2026-12-27T08:51:18.124522+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "t6eoBPh3J4U",
-   "url": "https://www.youtube.com/watch?v=t6eoBPh3J4U"
+  "v": 1,
+  "lid": "yt:t6eoBPh3J4U",
+  "vid": "t6eoBPh3J4U",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 143,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري/المحاضرة 139 (الأفعال المغتفرة في الصلاة )",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4794,
+  "sha256": "2b19657b6bc160bd11cd9db611fa930fb3fe20d65f77ca457db99a21ebaa0ac2",
+  "nh": "fbf8077ebadf8cdc9c5aa1831d533102a0aae9b3a969c12af0f2af1cc7f17768",
+  "chars": 42900,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "6-chunks(8.95cps)",
+    "transcribed_at": "2026-12-27T08:51:18.124522+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "t6eoBPh3J4U",
+      "url": "https://www.youtube.com/watch?v=t6eoBPh3J4U"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.976,
+    "spoken_align_pct": 97.6,
+    "audio_span_pct": 99.94,
+    "words": 8143,
+    "aligned": 7917,
+    "interpolated": 195,
+    "unaligned_clusters_count": 3,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:29"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:-ciNh8pYuH0",
- "vid": "-ciNh8pYuH0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 149,
- "n_src": "manifest",
- "title": "الدرس 145: مبطلات الصلاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4048,
- "sha256": "4c1267c5aac82781241375e182fad5ac5a96d82864095593857128b1afe7796b",
- "nh": "51dd6b0bbed89f2b5eebc840d81f9183e5ee587ce74f5d4fb4c019895e60fec0",
- "chars": 32282,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "5-chunks(7.97cps)",
-  "transcribed_at": "2026-12-29T03:46:05.461970+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "-ciNh8pYuH0",
-   "url": "https://www.youtube.com/watch?v=-ciNh8pYuH0"
+  "v": 1,
+  "lid": "yt:-ciNh8pYuH0",
+  "vid": "-ciNh8pYuH0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 149,
+  "n_src": "manifest",
+  "title": "الدرس 145: مبطلات الصلاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4048,
+  "sha256": "4c1267c5aac82781241375e182fad5ac5a96d82864095593857128b1afe7796b",
+  "nh": "51dd6b0bbed89f2b5eebc840d81f9183e5ee587ce74f5d4fb4c019895e60fec0",
+  "chars": 32282,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "5-chunks(7.97cps)",
+    "transcribed_at": "2026-12-29T03:46:05.461970+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "-ciNh8pYuH0",
+      "url": "https://www.youtube.com/watch?v=-ciNh8pYuH0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9937,
+    "spoken_align_pct": 99.37,
+    "audio_span_pct": 99.91,
+    "words": 6079,
+    "aligned": 6021,
+    "interpolated": 38,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:35"
   }
- ],
- "variants": [],
- "also_in": []
 }

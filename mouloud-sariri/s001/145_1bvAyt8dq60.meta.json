@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:1bvAyt8dq60",
- "vid": "1bvAyt8dq60",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 145,
- "n_src": "manifest",
- "title": "الدرس 141: مبطلات الصلاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3672,
- "sha256": "23580a555b6218df75b0c3615b83d60f25bb478c382d65f1b9abb5c5d0b422a7",
- "nh": "d35815ef18d5459422d72b5902431a7e523fa7f826a0b67e177b2c1f94d799a9",
- "chars": 29962,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "5-chunks(8.16cps)",
-  "transcribed_at": "2026-12-29T03:46:49.332317+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "1bvAyt8dq60",
-   "url": "https://www.youtube.com/watch?v=1bvAyt8dq60"
+  "v": 1,
+  "lid": "yt:1bvAyt8dq60",
+  "vid": "1bvAyt8dq60",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 145,
+  "n_src": "manifest",
+  "title": "الدرس 141: مبطلات الصلاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3672,
+  "sha256": "23580a555b6218df75b0c3615b83d60f25bb478c382d65f1b9abb5c5d0b422a7",
+  "nh": "d35815ef18d5459422d72b5902431a7e523fa7f826a0b67e177b2c1f94d799a9",
+  "chars": 29962,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "5-chunks(8.16cps)",
+    "transcribed_at": "2026-12-29T03:46:49.332317+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "1bvAyt8dq60",
+      "url": "https://www.youtube.com/watch?v=1bvAyt8dq60"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9946,
+    "spoken_align_pct": 99.46,
+    "audio_span_pct": 99.87,
+    "words": 5586,
+    "aligned": 5547,
+    "interpolated": 30,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:31"
   }
- ],
- "variants": [],
- "also_in": []
 }
