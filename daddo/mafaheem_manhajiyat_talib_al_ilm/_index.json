@@ -1,99 +1,115 @@
 {
- "v": 2,
- "sheikh": "daddo",
- "key": "mafaheem_manhajiyat_talib_al_ilm",
- "series_id": "daddo__mafaheem_manhajiyat_talib_al_ilm",
- "title": "برنامج «مفاهيم» (الموسمان 6 و7) — منهجية طالب العلم ومداخل العلوم (الحلقات 1 - 9)",
- "category": "منهجية طلب العلم ومداخل العلوم",
- "declared_total": 9,
- "transcribed": 9,
- "aligned": 0,
- "aligned_pct": "0.0%",
- "coverage": 1.0,
- "coverage_pct": "100.0%",
- "chars": 333139,
- "dur": 29591,
- "lessons": [
-  {
-   "n": 1,
-   "vid": "nauWOX9FOrE",
-   "title": "مفاهيم 6 - منهجية طلب العلم 1 - 23 رمضان",
-   "file": "001_nauWOX9FOrE.txt",
-   "chars": 34675,
-   "dur_s": 3124,
-   "aligned": false
-  },
-  {
-   "n": 2,
-   "vid": "SOsPjk12qr0",
-   "title": "مفاهيم 6 - منهجية طلب العلم 2 - 24 رمضان",
-   "file": "002_SOsPjk12qr0.txt",
-   "chars": 36237,
-   "dur_s": 3175,
-   "aligned": false
-  },
-  {
-   "n": 3,
-   "vid": "qwBLwMqZ5Wg",
-   "title": "منهجية طالب العلم 3 - الحلقة 1 - مفاهيم 7",
-   "file": "003_qwBLwMqZ5Wg.txt",
-   "chars": 36634,
-   "dur_s": 3199,
-   "aligned": false
-  },
-  {
-   "n": 4,
-   "vid": "E6-V8EZBR-A",
-   "title": "منهجية طالب العلم 4 - الحلقة 2 - مفاهيم 7",
-   "file": "004_E6-V8EZBR-A.txt",
-   "chars": 38319,
-   "dur_s": 3292,
-   "aligned": false
-  },
-  {
-   "n": 5,
-   "vid": "bnDwgdrSFZ0",
-   "title": "منهجية طالب العلم 5 - الحلقة 3 - مفاهيم 7",
-   "file": "005_bnDwgdrSFZ0.txt",
-   "chars": 38978,
-   "dur_s": 3475,
-   "aligned": false
-  },
-  {
-   "n": 6,
-   "vid": "-ZGob6Siwgg",
-   "title": "منهجية طالب العلم 6 - الحلقة 4 - مفاهيم 7",
-   "file": "006_-ZGob6Siwgg.txt",
-   "chars": 36005,
-   "dur_s": 3144,
-   "aligned": false
-  },
-  {
-   "n": 7,
-   "vid": "DgDPw7mMUBM",
-   "title": "منهجية طالب العلم 7 - الحلقة 5 - مفاهيم 7",
-   "file": "007_DgDPw7mMUBM.txt",
-   "chars": 38870,
-   "dur_s": 3403,
-   "aligned": false
-  },
-  {
-   "n": 8,
-   "vid": "M1OyYjj5Sgw",
-   "title": "منهجية طالب العلم 8 (المذاهب الأربعة1) - الحلقة 6 - مفاهيم 7",
-   "file": "008_M1OyYjj5Sgw.txt",
-   "chars": 34505,
-   "dur_s": 3185,
-   "aligned": false
-  },
-  {
-   "n": 9,
-   "vid": "tSVMgZIGJjQ",
-   "title": "منهجية طالب العلم 9 (المذاهب الأربعة2) - الحلقة 7 - مفاهيم 7",
-   "file": "009_tSVMgZIGJjQ.txt",
-   "chars": 38916,
-   "dur_s": 3594,
-   "aligned": false
-  }
- ]
+  "aligned": 9,
+  "aligned_ratio": 1.0,
+  "category": "منهجية طلب العلم ومداخل العلوم",
+  "coverage": 1.0,
+  "declared_total": 9,
+  "key": "mafaheem_manhajiyat_talib_al_ilm",
+  "lessons": [
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 34676,
+      "dur": 3124,
+      "file": "001_nauWOX9FOrE.txt",
+      "n": 1,
+      "stem": "001_nauWOX9FOrE",
+      "title": "مفاهيم 6 - منهجية طلب العلم 1 - 23 رمضان",
+      "vid": "nauWOX9FOrE"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 36238,
+      "dur": 3175,
+      "file": "002_SOsPjk12qr0.txt",
+      "n": 2,
+      "stem": "002_SOsPjk12qr0",
+      "title": "مفاهيم 6 - منهجية طلب العلم 2 - 24 رمضان",
+      "vid": "SOsPjk12qr0"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 36635,
+      "dur": 3199,
+      "file": "003_qwBLwMqZ5Wg.txt",
+      "n": 3,
+      "stem": "003_qwBLwMqZ5Wg",
+      "title": "منهجية طالب العلم 3 - الحلقة 1 - مفاهيم 7",
+      "vid": "qwBLwMqZ5Wg"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 38320,
+      "dur": 3292,
+      "file": "004_E6-V8EZBR-A.txt",
+      "n": 4,
+      "stem": "004_E6-V8EZBR-A",
+      "title": "منهجية طالب العلم 4 - الحلقة 2 - مفاهيم 7",
+      "vid": "E6-V8EZBR-A"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 38979,
+      "dur": 3475,
+      "file": "005_bnDwgdrSFZ0.txt",
+      "n": 5,
+      "stem": "005_bnDwgdrSFZ0",
+      "title": "منهجية طالب العلم 5 - الحلقة 3 - مفاهيم 7",
+      "vid": "bnDwgdrSFZ0"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 36006,
+      "dur": 3144,
+      "file": "006_-ZGob6Siwgg.txt",
+      "n": 6,
+      "stem": "006_-ZGob6Siwgg",
+      "title": "منهجية طالب العلم 6 - الحلقة 4 - مفاهيم 7",
+      "vid": "-ZGob6Siwgg"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 38871,
+      "dur": 3403,
+      "file": "007_DgDPw7mMUBM.txt",
+      "n": 7,
+      "stem": "007_DgDPw7mMUBM",
+      "title": "منهجية طالب العلم 7 - الحلقة 5 - مفاهيم 7",
+      "vid": "DgDPw7mMUBM"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 34506,
+      "dur": 3185,
+      "file": "008_M1OyYjj5Sgw.txt",
+      "n": 8,
+      "stem": "008_M1OyYjj5Sgw",
+      "title": "منهجية طالب العلم 8 (المذاهب الأربعة1) - الحلقة 6 - مفاهيم 7",
+      "vid": "M1OyYjj5Sgw"
+    },
+    {
+      "align_coverage": 100.0,
+      "aligned": true,
+      "chars": 38917,
+      "dur": 3594,
+      "file": "009_tSVMgZIGJjQ.txt",
+      "n": 9,
+      "stem": "009_tSVMgZIGJjQ",
+      "title": "منهجية طالب العلم 9 (المذاهب الأربعة2) - الحلقة 7 - مفاهيم 7",
+      "vid": "tSVMgZIGJjQ"
+    }
+  ],
+  "series_id": "daddo__mafaheem_manhajiyat_talib_al_ilm",
+  "sheikh": "daddo",
+  "sheikh_name": "محمد الحسن الددو",
+  "title": "برنامج «مفاهيم» (الموسمان 6 و7) — منهجية طالب العلم ومداخل العلوم (الحلقات 1 - 9)",
+  "transcribed": 9,
+  "v": 2
 }

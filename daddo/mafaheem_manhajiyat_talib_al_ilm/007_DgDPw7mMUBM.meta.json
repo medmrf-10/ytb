@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:DgDPw7mMUBM",
- "vid": "DgDPw7mMUBM",
- "sheikh": "daddo",
- "row_id": "daddo--mafaheem_manhajiyat_talib_al_ilm",
- "n": 7,
- "n_src": "manifest",
- "title": "منهجية طالب العلم 7 - الحلقة 5 - مفاهيم 7",
- "title_src": "yt_playlist_mafaheem_manhajiyat_talib_al_ilm",
- "dur_s": 3403,
- "sha256": "b60e346a0705d022c06ae9a99bde6dfc55227f2e702f6ce2b2a3debad63d120f",
- "nh": "85cdfae2c0b94225e81fe5e5c0ecb7d591851add25ecd669fd1e456f2bf515bd",
- "chars": 38870,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "4-chunks(11.42cps)",
-  "transcribed_at": "2026-12-29T08:27:40.935848+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "DgDPw7mMUBM",
-   "url": "https://www.youtube.com/watch?v=DgDPw7mMUBM"
+  "v": 1,
+  "lid": "yt:DgDPw7mMUBM",
+  "vid": "DgDPw7mMUBM",
+  "sheikh": "daddo",
+  "row_id": "daddo--mafaheem_manhajiyat_talib_al_ilm",
+  "n": 7,
+  "n_src": "manifest",
+  "title": "منهجية طالب العلم 7 - الحلقة 5 - مفاهيم 7",
+  "title_src": "yt_playlist_mafaheem_manhajiyat_talib_al_ilm",
+  "dur_s": 3403,
+  "sha256": "b60e346a0705d022c06ae9a99bde6dfc55227f2e702f6ce2b2a3debad63d120f",
+  "nh": "85cdfae2c0b94225e81fe5e5c0ecb7d591851add25ecd669fd1e456f2bf515bd",
+  "chars": 38870,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "4-chunks(11.42cps)",
+    "transcribed_at": "2026-12-29T08:27:40.935848+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "DgDPw7mMUBM",
+      "url": "https://www.youtube.com/watch?v=DgDPw7mMUBM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9955,
+    "spoken_align_pct": 99.55,
+    "audio_span_pct": 99.99,
+    "words": 6908,
+    "aligned": 6861,
+    "interpolated": 31,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 12:30"
   }
- ],
- "variants": [],
- "also_in": []
 }

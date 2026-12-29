@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:tSVMgZIGJjQ",
- "vid": "tSVMgZIGJjQ",
- "sheikh": "daddo",
- "row_id": "daddo--mafaheem_manhajiyat_talib_al_ilm",
- "n": 9,
- "n_src": "manifest",
- "title": "منهجية طالب العلم 9 (المذاهب الأربعة2) - الحلقة 7 - مفاهيم 7",
- "title_src": "yt_playlist_mafaheem_manhajiyat_talib_al_ilm",
- "dur_s": 3594,
- "sha256": "f2f2f572d2f56f5106a2f19fa5ebeada96b8c9faf187d1660e3db7a0c78007e5",
- "nh": "df08144744a4462280228d2b3858eb9a68ad55f3999f9ff199e221a6ae8b923e",
- "chars": 38916,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "4-chunks(10.83cps)",
-  "transcribed_at": "2026-12-29T08:34:45.106444+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "tSVMgZIGJjQ",
-   "url": "https://www.youtube.com/watch?v=tSVMgZIGJjQ"
+  "v": 1,
+  "lid": "yt:tSVMgZIGJjQ",
+  "vid": "tSVMgZIGJjQ",
+  "sheikh": "daddo",
+  "row_id": "daddo--mafaheem_manhajiyat_talib_al_ilm",
+  "n": 9,
+  "n_src": "manifest",
+  "title": "منهجية طالب العلم 9 (المذاهب الأربعة2) - الحلقة 7 - مفاهيم 7",
+  "title_src": "yt_playlist_mafaheem_manhajiyat_talib_al_ilm",
+  "dur_s": 3594,
+  "sha256": "f2f2f572d2f56f5106a2f19fa5ebeada96b8c9faf187d1660e3db7a0c78007e5",
+  "nh": "df08144744a4462280228d2b3858eb9a68ad55f3999f9ff199e221a6ae8b923e",
+  "chars": 38916,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "4-chunks(10.83cps)",
+    "transcribed_at": "2026-12-29T08:34:45.106444+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "tSVMgZIGJjQ",
+      "url": "https://www.youtube.com/watch?v=tSVMgZIGJjQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9987,
+    "spoken_align_pct": 99.87,
+    "audio_span_pct": 99.99,
+    "words": 6772,
+    "aligned": 6756,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 12:32"
   }
- ],
- "variants": [],
- "also_in": []
 }
