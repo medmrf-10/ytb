@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:6k2wZDPRC-Y",
- "vid": "6k2wZDPRC-Y",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 169,
- "n_src": "manifest",
- "title": "الدرس 165: فصل في صلاة الجماعة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4449,
- "sha256": "6211df035082e0c7c87dba804a9e9b5f2187cba08a09116777abd16a4aa70304",
- "nh": "0afb5aa9125d9759aeb0d953fc6d7cf009595781b7e687c809f854b2e3317b99",
- "chars": 38868,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "5-chunks(8.74cps)",
-  "transcribed_at": "2026-12-29T11:09:30.860916+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "6k2wZDPRC-Y",
-   "url": "https://www.youtube.com/watch?v=6k2wZDPRC-Y"
+  "v": 1,
+  "lid": "yt:6k2wZDPRC-Y",
+  "vid": "6k2wZDPRC-Y",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 169,
+  "n_src": "manifest",
+  "title": "الدرس 165: فصل في صلاة الجماعة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4449,
+  "sha256": "6211df035082e0c7c87dba804a9e9b5f2187cba08a09116777abd16a4aa70304",
+  "nh": "0afb5aa9125d9759aeb0d953fc6d7cf009595781b7e687c809f854b2e3317b99",
+  "chars": 38868,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "5-chunks(8.74cps)",
+    "transcribed_at": "2026-12-29T11:09:30.860916+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "6k2wZDPRC-Y",
+      "url": "https://www.youtube.com/watch?v=6k2wZDPRC-Y"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9917,
+    "spoken_align_pct": 99.17,
+    "audio_span_pct": 99.9,
+    "words": 7447,
+    "aligned": 7375,
+    "interpolated": 62,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:00"
   }
- ],
- "variants": [],
- "also_in": []
 }
