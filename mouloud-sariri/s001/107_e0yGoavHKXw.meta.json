@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:e0yGoavHKXw",
- "vid": "e0yGoavHKXw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 107,
- "n_src": "manifest",
- "title": "الدرس 104: حكم من أخطأ القبلة وحكم الصلاة في الكعبة والحجر | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5640,
- "sha256": "4335e29c2d0a0812ff57fa440c77d660f0d4b2af48a3c1da0523ef9b9dce5383",
- "nh": "d126a5fdfcb10c8e8af95fe8ac6c853eaba730244b1259d1a34a8c4991cac6a9",
- "chars": 47061,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "7-chunks(8.34cps)",
-  "transcribed_at": "2026-12-27T16:16:27.843703+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "e0yGoavHKXw",
-   "url": "https://www.youtube.com/watch?v=e0yGoavHKXw"
+  "v": 1,
+  "lid": "yt:e0yGoavHKXw",
+  "vid": "e0yGoavHKXw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 107,
+  "n_src": "manifest",
+  "title": "الدرس 104: حكم من أخطأ القبلة وحكم الصلاة في الكعبة والحجر | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5640,
+  "sha256": "4335e29c2d0a0812ff57fa440c77d660f0d4b2af48a3c1da0523ef9b9dce5383",
+  "nh": "d126a5fdfcb10c8e8af95fe8ac6c853eaba730244b1259d1a34a8c4991cac6a9",
+  "chars": 47061,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "7-chunks(8.34cps)",
+    "transcribed_at": "2026-12-27T16:16:27.843703+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "e0yGoavHKXw",
+      "url": "https://www.youtube.com/watch?v=e0yGoavHKXw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9948,
+    "spoken_align_pct": 99.48,
+    "audio_span_pct": 99.96,
+    "words": 8868,
+    "aligned": 8795,
+    "interpolated": 46,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:31"
   }
- ],
- "variants": [],
- "also_in": []
 }
