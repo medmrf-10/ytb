@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ucdDI5cIPrM",
- "vid": "ucdDI5cIPrM",
- "sheikh": "daddo",
- "row_id": "daddo--manhajiyat_talab_al_ulum",
- "n": 12,
- "n_src": "manifest",
- "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 12",
- "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
- "dur_s": 2673,
- "sha256": "faa7810978506cca244be3bf86dfb51fa85e797e3bb7fe11a76318aba256e82d",
- "nh": "df76be80b7ef9c278cabfaf1f825a319c55b6057e6699a744893bba45ab4dd24",
- "chars": 24122,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "3-chunks(9.02cps)",
-  "transcribed_at": "2026-12-29T08:54:50.806250+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ucdDI5cIPrM",
-   "url": "https://www.youtube.com/watch?v=ucdDI5cIPrM"
+  "v": 1,
+  "lid": "yt:ucdDI5cIPrM",
+  "vid": "ucdDI5cIPrM",
+  "sheikh": "daddo",
+  "row_id": "daddo--manhajiyat_talab_al_ulum",
+  "n": 12,
+  "n_src": "manifest",
+  "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 12",
+  "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
+  "dur_s": 2673,
+  "sha256": "faa7810978506cca244be3bf86dfb51fa85e797e3bb7fe11a76318aba256e82d",
+  "nh": "df76be80b7ef9c278cabfaf1f825a319c55b6057e6699a744893bba45ab4dd24",
+  "chars": 24122,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "3-chunks(9.02cps)",
+    "transcribed_at": "2026-12-29T08:54:50.806250+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ucdDI5cIPrM",
+      "url": "https://www.youtube.com/watch?v=ucdDI5cIPrM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.62,
+    "words": 4376,
+    "aligned": 4374,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 12:41"
   }
- ],
- "variants": [],
- "also_in": []
 }
