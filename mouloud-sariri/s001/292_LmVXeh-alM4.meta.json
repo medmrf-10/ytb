@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LmVXeh-alM4",
- "vid": "LmVXeh-alM4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 292,
- "n_src": "manifest",
- "title": "الدرس 288: أحكام زكاة الحلي | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4608,
- "sha256": "958c9298ad7594756c15b7522b7ee24ce43c314c324466743715a2548ed13b46",
- "nh": "cf9959950624641f0aa17208f2cabf88c925c247231c78569051fbf11091f972",
- "chars": 34417,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "6-chunks(7.47cps)",
-  "transcribed_at": "2026-12-29T22:03:24.848854+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LmVXeh-alM4",
-   "url": "https://www.youtube.com/watch?v=LmVXeh-alM4"
+  "v": 1,
+  "lid": "yt:LmVXeh-alM4",
+  "vid": "LmVXeh-alM4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 292,
+  "n_src": "manifest",
+  "title": "الدرس 288: أحكام زكاة الحلي | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4608,
+  "sha256": "958c9298ad7594756c15b7522b7ee24ce43c314c324466743715a2548ed13b46",
+  "nh": "cf9959950624641f0aa17208f2cabf88c925c247231c78569051fbf11091f972",
+  "chars": 34417,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(7.47cps)",
+    "transcribed_at": "2026-12-29T22:03:24.848854+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LmVXeh-alM4",
+      "url": "https://www.youtube.com/watch?v=LmVXeh-alM4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9958,
+    "spoken_align_pct": 99.58,
+    "audio_span_pct": 99.83,
+    "words": 6673,
+    "aligned": 6645,
+    "interpolated": 28,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 00:25"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:UrCnVzvIxuk",
- "vid": "UrCnVzvIxuk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 288,
- "n_src": "manifest",
- "title": "الدرس 284: تتمة أحكام زكاة العين 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5400,
- "sha256": "8188987f36a0f5e711bdd808479c626fafa5bc238510dc2e06ea0863a71c2575",
- "nh": "29fb18704825123834c1f0412a2f10730a7a47ba5e08c848f48c87e9a48d660f",
- "chars": 41894,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "6-chunks(7.76cps)",
-  "transcribed_at": "2026-12-29T21:28:50.433470+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "UrCnVzvIxuk",
-   "url": "https://www.youtube.com/watch?v=UrCnVzvIxuk"
+  "v": 1,
+  "lid": "yt:UrCnVzvIxuk",
+  "vid": "UrCnVzvIxuk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 288,
+  "n_src": "manifest",
+  "title": "الدرس 284: تتمة أحكام زكاة العين 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5400,
+  "sha256": "8188987f36a0f5e711bdd808479c626fafa5bc238510dc2e06ea0863a71c2575",
+  "nh": "29fb18704825123834c1f0412a2f10730a7a47ba5e08c848f48c87e9a48d660f",
+  "chars": 41894,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(7.76cps)",
+    "transcribed_at": "2026-12-29T21:28:50.433470+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "UrCnVzvIxuk",
+      "url": "https://www.youtube.com/watch?v=UrCnVzvIxuk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9977,
+    "spoken_align_pct": 99.77,
+    "audio_span_pct": 99.86,
+    "words": 7965,
+    "aligned": 7945,
+    "interpolated": 18,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 00:22"
   }
- ],
- "variants": [],
- "also_in": []
 }
