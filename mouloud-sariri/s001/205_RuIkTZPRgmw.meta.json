@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:RuIkTZPRgmw",
- "vid": "RuIkTZPRgmw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 205,
- "n_src": "manifest",
- "title": "الدرس 201: تتمة شروط صحة الجمعة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5300,
- "sha256": "2a02e8ce8e34a59d9ad900c40a29358a527ca91342758db2241c3384fc6d8dd4",
- "nh": "92ccef473b23898179851124a07f55a1b4a6552ea97be03d84205e7848229421",
- "chars": 41836,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain+medmrf10",
-  "mode": "6-chunks(7.89cps)",
-  "transcribed_at": "2026-12-29T12:42:04.404328+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "RuIkTZPRgmw",
-   "url": "https://www.youtube.com/watch?v=RuIkTZPRgmw"
+  "v": 1,
+  "lid": "yt:RuIkTZPRgmw",
+  "vid": "RuIkTZPRgmw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 205,
+  "n_src": "manifest",
+  "title": "الدرس 201: تتمة شروط صحة الجمعة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5300,
+  "sha256": "2a02e8ce8e34a59d9ad900c40a29358a527ca91342758db2241c3384fc6d8dd4",
+  "nh": "92ccef473b23898179851124a07f55a1b4a6552ea97be03d84205e7848229421",
+  "chars": 41836,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain+medmrf10",
+    "mode": "6-chunks(7.89cps)",
+    "transcribed_at": "2026-12-29T12:42:04.404328+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "RuIkTZPRgmw",
+      "url": "https://www.youtube.com/watch?v=RuIkTZPRgmw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9912,
+    "spoken_align_pct": 99.12,
+    "audio_span_pct": 99.95,
+    "words": 7654,
+    "aligned": 7570,
+    "interpolated": 67,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:52"
   }
- ],
- "variants": [],
- "also_in": []
 }

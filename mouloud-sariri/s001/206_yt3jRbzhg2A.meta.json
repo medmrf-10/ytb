@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:yt3jRbzhg2A",
- "vid": "yt3jRbzhg2A",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 206,
- "n_src": "manifest",
- "title": "الدرس 202: تتمة شروط صحة الجمعة 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3559,
- "sha256": "2548232e0866c69b24ee3c5d490bfcd8e7d1fe03e9d201679ecd36705cbd0e61",
- "nh": "118edcadd5a6d73d1644c2d4cc1cb53f843edcab0ac96dd1841c42318b1ed63b",
- "chars": 29660,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "4-chunks(8.33cps)",
-  "transcribed_at": "2026-12-29T12:31:43.180883+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "yt3jRbzhg2A",
-   "url": "https://www.youtube.com/watch?v=yt3jRbzhg2A"
+  "v": 1,
+  "lid": "yt:yt3jRbzhg2A",
+  "vid": "yt3jRbzhg2A",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 206,
+  "n_src": "manifest",
+  "title": "الدرس 202: تتمة شروط صحة الجمعة 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3559,
+  "sha256": "2548232e0866c69b24ee3c5d490bfcd8e7d1fe03e9d201679ecd36705cbd0e61",
+  "nh": "118edcadd5a6d73d1644c2d4cc1cb53f843edcab0ac96dd1841c42318b1ed63b",
+  "chars": 29660,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "4-chunks(8.33cps)",
+    "transcribed_at": "2026-12-29T12:31:43.180883+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "yt3jRbzhg2A",
+      "url": "https://www.youtube.com/watch?v=yt3jRbzhg2A"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9909,
+    "spoken_align_pct": 99.09,
+    "audio_span_pct": 99.84,
+    "words": 5621,
+    "aligned": 5564,
+    "interpolated": 51,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:53"
   }
- ],
- "variants": [],
- "also_in": []
 }

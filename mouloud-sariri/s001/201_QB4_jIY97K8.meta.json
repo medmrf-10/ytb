@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:QB4_jIY97K8",
- "vid": "QB4_jIY97K8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 201,
- "n_src": "manifest",
- "title": "الدرس 197: حكم الجمع بين الصلاتين المشتركتي الوقت | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5173,
- "sha256": "1b49f479526c00dc85ed92d1811b53d49ce032a7688e274ce2c8ff0ea1be3059",
- "nh": "58ecbae1767331f65130adb25d08b59b7914462efc19f7c4c56f3f410905298a",
- "chars": 41255,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco+brain",
-  "mode": "6-chunks(7.98cps)",
-  "transcribed_at": "2026-12-29T12:23:53.299663+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "QB4_jIY97K8",
-   "url": "https://www.youtube.com/watch?v=QB4_jIY97K8"
+  "v": 1,
+  "lid": "yt:QB4_jIY97K8",
+  "vid": "QB4_jIY97K8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 201,
+  "n_src": "manifest",
+  "title": "الدرس 197: حكم الجمع بين الصلاتين المشتركتي الوقت | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5173,
+  "sha256": "1b49f479526c00dc85ed92d1811b53d49ce032a7688e274ce2c8ff0ea1be3059",
+  "nh": "58ecbae1767331f65130adb25d08b59b7914462efc19f7c4c56f3f410905298a",
+  "chars": 41255,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco+brain",
+    "mode": "6-chunks(7.98cps)",
+    "transcribed_at": "2026-12-29T12:23:53.299663+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "QB4_jIY97K8",
+      "url": "https://www.youtube.com/watch?v=QB4_jIY97K8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9939,
+    "spoken_align_pct": 99.39,
+    "audio_span_pct": 99.89,
+    "words": 7766,
+    "aligned": 7710,
+    "interpolated": 47,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:47"
   }
- ],
- "variants": [],
- "also_in": []
 }
