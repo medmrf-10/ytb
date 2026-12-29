@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:1RawQmunfK8",
+  "vid": "1RawQmunfK8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 285,
+  "n_src": "manifest",
+  "title": "الدرس 281: أحكام خرص الثمار والعنب | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5200,
+  "sha256": "deb2f022d080e7c2c80cba592fba8a396535fbe13c24b90979c72921720f5804",
+  "nh": "9ee936509453681e23419e0b6f8cecf475043a5cb7ca73c26b77d771ce8848e1",
+  "chars": 39886,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(7.67cps)",
+    "transcribed_at": "2026-12-29T20:04:49.176648+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "1RawQmunfK8",
+      "url": "https://www.youtube.com/watch?v=1RawQmunfK8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9987,
+    "spoken_align_pct": 99.87,
+    "audio_span_pct": 99.85,
+    "words": 7646,
+    "aligned": 7631,
+    "interpolated": 10,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 21:58"
+  }
+}

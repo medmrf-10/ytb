@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:cyLu9Bha7zo",
+  "vid": "cyLu9Bha7zo",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 284,
+  "n_src": "manifest",
+  "title": "الدرس 280: أحكام زكاة الحرث 06 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4297,
+  "sha256": "0750ab4e0584aa453f63bb2ee971ffd8ac35c026c88253bc81dc8b5f49745caa",
+  "nh": "c97f92c2d95df3b559e46a73894bac02d400da7ae9b4499a864ec0b8515f8b43",
+  "chars": 35386,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "5-chunks(8.24cps)",
+    "transcribed_at": "2026-12-29T19:44:05.349671+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "cyLu9Bha7zo",
+      "url": "https://www.youtube.com/watch?v=cyLu9Bha7zo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9987,
+    "spoken_align_pct": 99.87,
+    "audio_span_pct": 99.83,
+    "words": 6752,
+    "aligned": 6730,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 21:57"
+  }
+}

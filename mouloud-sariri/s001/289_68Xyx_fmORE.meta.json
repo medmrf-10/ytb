@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:68Xyx_fmORE",
+  "vid": "68Xyx_fmORE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 289,
+  "n_src": "manifest",
+  "title": "الدرس 285: تتمة أحكام زكاة العين 04 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4482,
+  "sha256": "a2a354d91f22d799e8ebfa7c0c2a7a5e0e9d897647f84bb06967567e43ccc2bf",
+  "nh": "179fc8eeb0395981e14a0fbbaac24b11ab6046a2ccb05d8aa367db963c257c26",
+  "chars": 34729,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "5-chunks(7.75cps)",
+    "transcribed_at": "2026-12-29T20:34:49.028605+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "68Xyx_fmORE",
+      "url": "https://www.youtube.com/watch?v=68Xyx_fmORE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9998,
+    "spoken_align_pct": 99.98,
+    "audio_span_pct": 99.83,
+    "words": 6605,
+    "aligned": 6596,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 22:01"
+  }
+}

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:GiDCtHwZJu0",
- "vid": "GiDCtHwZJu0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 278,
- "n_src": "manifest",
- "title": "الدرس 274: تتمة أحكام زكاة الحرث 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4713,
- "sha256": "bf9dec755ecca8c718b5afa55497db7963f8a16d79d76ab91410a9486d0be428",
- "nh": "aea7cc11a4119b2fd12b7a9b659e7aa08be667e01b85ed70dcead0ab229dae18",
- "chars": 38488,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "6-chunks(8.17cps)",
-  "transcribed_at": "2026-12-29T18:20:53.935507+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "GiDCtHwZJu0",
-   "url": "https://www.youtube.com/watch?v=GiDCtHwZJu0"
+  "v": 1,
+  "lid": "yt:GiDCtHwZJu0",
+  "vid": "GiDCtHwZJu0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 278,
+  "n_src": "manifest",
+  "title": "الدرس 274: تتمة أحكام زكاة الحرث 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4713,
+  "sha256": "bf9dec755ecca8c718b5afa55497db7963f8a16d79d76ab91410a9486d0be428",
+  "nh": "aea7cc11a4119b2fd12b7a9b659e7aa08be667e01b85ed70dcead0ab229dae18",
+  "chars": 38488,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(8.17cps)",
+    "transcribed_at": "2026-12-29T18:20:53.935507+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "GiDCtHwZJu0",
+      "url": "https://www.youtube.com/watch?v=GiDCtHwZJu0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9988,
+    "spoken_align_pct": 99.88,
+    "audio_span_pct": 99.82,
+    "words": 7240,
+    "aligned": 7225,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 21:49"
   }
- ],
- "variants": [],
- "also_in": []
 }

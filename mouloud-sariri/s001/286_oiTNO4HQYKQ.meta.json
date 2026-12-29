@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:oiTNO4HQYKQ",
+  "vid": "oiTNO4HQYKQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 286,
+  "n_src": "manifest",
+  "title": "الدرس 282: أحكام زكاة العين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4513,
+  "sha256": "00d12fa6b26faedb0112faef5dfb01a86248fd71ea39ff030e5920b156d7bd50",
+  "nh": "6c937085d05007302af00b030a912e134e1b7079ab6828044d9eae47acc53a0a",
+  "chars": 35519,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(7.87cps)",
+    "transcribed_at": "2026-12-29T20:07:51.847498+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "oiTNO4HQYKQ",
+      "url": "https://www.youtube.com/watch?v=oiTNO4HQYKQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9985,
+    "spoken_align_pct": 99.85,
+    "audio_span_pct": 99.83,
+    "words": 6748,
+    "aligned": 6731,
+    "interpolated": 10,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 22:00"
+  }
+}
