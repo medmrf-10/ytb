@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:T1qsgGuBpKs",
- "vid": "T1qsgGuBpKs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 162,
- "n_src": "manifest",
- "title": "الدرس 158: فصل في أحكم الصلاة النافلة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5093,
- "sha256": "9c2815483e147a4eac27690ae0fc7acbb1c742b73de3e14a17fe0509982868f7",
- "nh": "c75558f2e980aee61b36fcc06de1cd560cc1d0f579005f8c1999ee5504970626",
- "chars": 43929,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "6-chunks(8.63cps)",
-  "transcribed_at": "2026-12-29T06:12:52.897571+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "T1qsgGuBpKs",
-   "url": "https://www.youtube.com/watch?v=T1qsgGuBpKs"
+  "v": 1,
+  "lid": "yt:T1qsgGuBpKs",
+  "vid": "T1qsgGuBpKs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 162,
+  "n_src": "manifest",
+  "title": "الدرس 158: فصل في أحكم الصلاة النافلة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5093,
+  "sha256": "9c2815483e147a4eac27690ae0fc7acbb1c742b73de3e14a17fe0509982868f7",
+  "nh": "c75558f2e980aee61b36fcc06de1cd560cc1d0f579005f8c1999ee5504970626",
+  "chars": 43929,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "6-chunks(8.63cps)",
+    "transcribed_at": "2026-12-29T06:12:52.897571+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "T1qsgGuBpKs",
+      "url": "https://www.youtube.com/watch?v=T1qsgGuBpKs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9891,
+    "spoken_align_pct": 98.91,
+    "audio_span_pct": 99.94,
+    "words": 8304,
+    "aligned": 8156,
+    "interpolated": 90,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:51"
   }
- ],
- "variants": [],
- "also_in": []
 }

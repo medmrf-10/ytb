@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:3hWDL-URQgI",
- "vid": "3hWDL-URQgI",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 158,
- "n_src": "manifest",
- "title": "الدرس 154: فصل في أحكام الصلاة النافلة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4035,
- "sha256": "70f089522302bbb28f287a94e634042152264856a54a3d3d265976a5552890e6",
- "nh": "ace42924b4a176d02b2be535f6ea8b0fcbac9a7eedc5fcf642145055a488f760",
- "chars": 33178,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "5-chunks(8.22cps)",
-  "transcribed_at": "2026-12-29T04:00:46.986244+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "3hWDL-URQgI",
-   "url": "https://www.youtube.com/watch?v=3hWDL-URQgI"
+  "v": 1,
+  "lid": "yt:3hWDL-URQgI",
+  "vid": "3hWDL-URQgI",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 158,
+  "n_src": "manifest",
+  "title": "الدرس 154: فصل في أحكام الصلاة النافلة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4035,
+  "sha256": "70f089522302bbb28f287a94e634042152264856a54a3d3d265976a5552890e6",
+  "nh": "ace42924b4a176d02b2be535f6ea8b0fcbac9a7eedc5fcf642145055a488f760",
+  "chars": 33178,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "5-chunks(8.22cps)",
+    "transcribed_at": "2026-12-29T04:00:46.986244+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "3hWDL-URQgI",
+      "url": "https://www.youtube.com/watch?v=3hWDL-URQgI"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9933,
+    "spoken_align_pct": 99.33,
+    "audio_span_pct": 99.94,
+    "words": 6313,
+    "aligned": 6255,
+    "interpolated": 42,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:46"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:8ZDSSrxQTVI",
- "vid": "8ZDSSrxQTVI",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 165,
- "n_src": "manifest",
- "title": "الدرس 161: فصل في أحكام صلاة النافلة  - رغيبة الفجر | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4862,
- "sha256": "f470f362cb797f91493387dd20cd6de98bfdc0b094d7821eec2137d55e23f089",
- "nh": "388773f7a53af20a1ea0cdda6568f03f64acccc01394c294a9cba113d92d21dc",
- "chars": 43079,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "6-chunks(8.86cps)",
-  "transcribed_at": "2026-12-29T11:09:36.430300+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "8ZDSSrxQTVI",
-   "url": "https://www.youtube.com/watch?v=8ZDSSrxQTVI"
+  "v": 1,
+  "lid": "yt:8ZDSSrxQTVI",
+  "vid": "8ZDSSrxQTVI",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 165,
+  "n_src": "manifest",
+  "title": "الدرس 161: فصل في أحكام صلاة النافلة  - رغيبة الفجر | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4862,
+  "sha256": "f470f362cb797f91493387dd20cd6de98bfdc0b094d7821eec2137d55e23f089",
+  "nh": "388773f7a53af20a1ea0cdda6568f03f64acccc01394c294a9cba113d92d21dc",
+  "chars": 43079,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "6-chunks(8.86cps)",
+    "transcribed_at": "2026-12-29T11:09:36.430300+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "8ZDSSrxQTVI",
+      "url": "https://www.youtube.com/watch?v=8ZDSSrxQTVI"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9942,
+    "spoken_align_pct": 99.42,
+    "audio_span_pct": 99.96,
+    "words": 8085,
+    "aligned": 8003,
+    "interpolated": 47,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:54"
   }
- ],
- "variants": [],
- "also_in": []
 }
