@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:YqKLM94aQA8",
- "vid": "YqKLM94aQA8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 98,
- "n_src": "manifest",
- "title": "الدرس 95: أحكام ستر العورة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5310,
- "sha256": "078147526904076d09c45758f36687df41b8531bbd57ab0a28401d32ac04fad4",
- "nh": "bfd14c2c0608bafe9636c60f1ea89574dea3ac4ebdda3f7013ae63a355f12104",
- "chars": 47039,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "6-chunks(8.86cps)",
-  "transcribed_at": "2026-12-27T14:34:54.707156+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "YqKLM94aQA8",
-   "url": "https://www.youtube.com/watch?v=YqKLM94aQA8"
+  "v": 1,
+  "lid": "yt:YqKLM94aQA8",
+  "vid": "YqKLM94aQA8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 98,
+  "n_src": "manifest",
+  "title": "الدرس 95: أحكام ستر العورة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5310,
+  "sha256": "078147526904076d09c45758f36687df41b8531bbd57ab0a28401d32ac04fad4",
+  "nh": "bfd14c2c0608bafe9636c60f1ea89574dea3ac4ebdda3f7013ae63a355f12104",
+  "chars": 47039,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "6-chunks(8.86cps)",
+    "transcribed_at": "2026-12-27T14:34:54.707156+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "YqKLM94aQA8",
+      "url": "https://www.youtube.com/watch?v=YqKLM94aQA8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9921,
+    "spoken_align_pct": 99.21,
+    "audio_span_pct": 99.85,
+    "words": 8800,
+    "aligned": 8706,
+    "interpolated": 69,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:37"
   }
- ],
- "variants": [],
- "also_in": []
 }

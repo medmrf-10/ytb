@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ITcyuZ3zT9U",
- "vid": "ITcyuZ3zT9U",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 97,
- "n_src": "manifest",
- "title": "الدرس 94: اجتماع البناء والقضاء للراعف في الصلاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5379,
- "sha256": "c98080a0527e3f9d175ce6d99da7c9af74183c0ecd89593a96ffa67094dcef8c",
- "nh": "1787ede204ff6dd448d68401c96b359802b944d5ba483efcdd5ca3a87689ec0f",
- "chars": 47010,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "6-chunks(8.74cps)",
-  "transcribed_at": "2026-12-27T10:31:16.320113+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ITcyuZ3zT9U",
-   "url": "https://www.youtube.com/watch?v=ITcyuZ3zT9U"
+  "v": 1,
+  "lid": "yt:ITcyuZ3zT9U",
+  "vid": "ITcyuZ3zT9U",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 97,
+  "n_src": "manifest",
+  "title": "الدرس 94: اجتماع البناء والقضاء للراعف في الصلاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5379,
+  "sha256": "c98080a0527e3f9d175ce6d99da7c9af74183c0ecd89593a96ffa67094dcef8c",
+  "nh": "1787ede204ff6dd448d68401c96b359802b944d5ba483efcdd5ca3a87689ec0f",
+  "chars": 47010,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "6-chunks(8.74cps)",
+    "transcribed_at": "2026-12-27T10:31:16.320113+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ITcyuZ3zT9U",
+      "url": "https://www.youtube.com/watch?v=ITcyuZ3zT9U"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9917,
+    "spoken_align_pct": 99.17,
+    "audio_span_pct": 99.93,
+    "words": 8674,
+    "aligned": 8567,
+    "interpolated": 72,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:35"
   }
- ],
- "variants": [],
- "also_in": []
 }
