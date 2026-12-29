@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:rRaBUae7NW0",
- "vid": "rRaBUae7NW0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 819,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 815  باب في النكاح ( أحكام الصداق ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3691,
- "sha256": "b5fc0d03d8c5996b292a718ffde2e025beac0e3b46792d614061090090ee8290",
- "nh": "5ba087661ac1a92579d01b917bd32d82bbc8782ff725d6322e1d8c5f06084324",
- "chars": 33261,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "5-chunks(9.01cps)",
-  "transcribed_at": "2026-12-27T05:05:35.553513+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "rRaBUae7NW0",
-   "url": "https://www.youtube.com/watch?v=rRaBUae7NW0"
+  "v": 1,
+  "lid": "yt:rRaBUae7NW0",
+  "vid": "rRaBUae7NW0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 819,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 815  باب في النكاح ( أحكام الصداق ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3691,
+  "sha256": "b5fc0d03d8c5996b292a718ffde2e025beac0e3b46792d614061090090ee8290",
+  "nh": "5ba087661ac1a92579d01b917bd32d82bbc8782ff725d6322e1d8c5f06084324",
+  "chars": 33261,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "5-chunks(9.01cps)",
+    "transcribed_at": "2026-12-27T05:05:35.553513+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "rRaBUae7NW0",
+      "url": "https://www.youtube.com/watch?v=rRaBUae7NW0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9951,
+    "spoken_align_pct": 99.51,
+    "audio_span_pct": 99.98,
+    "words": 6367,
+    "aligned": 6331,
+    "interpolated": 31,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:30"
   }
- ],
- "variants": [],
- "also_in": []
 }

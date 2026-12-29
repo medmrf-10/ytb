@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:gxv9ZHFOn_I",
- "vid": "gxv9ZHFOn_I",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 190,
- "n_src": "manifest",
- "title": "الدرس 186: تتمة أحكام الاستخلاف في الصلاة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5429,
- "sha256": "61b22d93edb751ab53843787de37e56e8d2c50a24b23338616be5d906a206fe0",
- "nh": "85a74188c984fbf450d8725cb48b105c609905b24a1f8564b25f11342659e6c3",
- "chars": 45928,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "7-chunks(8.46cps)",
-  "transcribed_at": "2026-12-29T12:00:56.434549+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "gxv9ZHFOn_I",
-   "url": "https://www.youtube.com/watch?v=gxv9ZHFOn_I"
+  "v": 1,
+  "lid": "yt:gxv9ZHFOn_I",
+  "vid": "gxv9ZHFOn_I",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 190,
+  "n_src": "manifest",
+  "title": "الدرس 186: تتمة أحكام الاستخلاف في الصلاة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5429,
+  "sha256": "61b22d93edb751ab53843787de37e56e8d2c50a24b23338616be5d906a206fe0",
+  "nh": "85a74188c984fbf450d8725cb48b105c609905b24a1f8564b25f11342659e6c3",
+  "chars": 45928,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "7-chunks(8.46cps)",
+    "transcribed_at": "2026-12-29T12:00:56.434549+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "gxv9ZHFOn_I",
+      "url": "https://www.youtube.com/watch?v=gxv9ZHFOn_I"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.996,
+    "spoken_align_pct": 99.6,
+    "audio_span_pct": 99.85,
+    "words": 8614,
+    "aligned": 8573,
+    "interpolated": 34,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:25"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Shyyc7lQF0A",
- "vid": "Shyyc7lQF0A",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 427,
- "n_src": "manifest",
- "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري | المحاضرة 422| كتاب الحج | مواقيت الحج",
- "title_src": "yt_curated_s001",
- "dur_s": 3745,
- "sha256": "346335b6c0119942e6404fa3d89dbbd214dfc0fb91cac811c5146f899cfc6127",
- "nh": "422e8de04ffe26da79720d2e07d567730972d107cb13a0195a53efedee013dfb",
- "chars": 29862,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "5-chunks(7.97cps)",
-  "transcribed_at": "2026-12-27T08:51:18.135275+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Shyyc7lQF0A",
-   "url": "https://www.youtube.com/watch?v=Shyyc7lQF0A"
+  "v": 1,
+  "lid": "yt:Shyyc7lQF0A",
+  "vid": "Shyyc7lQF0A",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 427,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري | المحاضرة 422| كتاب الحج | مواقيت الحج",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3745,
+  "sha256": "346335b6c0119942e6404fa3d89dbbd214dfc0fb91cac811c5146f899cfc6127",
+  "nh": "422e8de04ffe26da79720d2e07d567730972d107cb13a0195a53efedee013dfb",
+  "chars": 29862,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "5-chunks(7.97cps)",
+    "transcribed_at": "2026-12-27T08:51:18.135275+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Shyyc7lQF0A",
+      "url": "https://www.youtube.com/watch?v=Shyyc7lQF0A"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9982,
+    "spoken_align_pct": 99.82,
+    "audio_span_pct": 99.79,
+    "words": 5690,
+    "aligned": 5646,
+    "interpolated": 10,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:27"
   }
- ],
- "variants": [],
- "also_in": []
 }
