@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:XazA811Qhu8",
- "vid": "XazA811Qhu8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 76,
- "n_src": "manifest",
- "title": "الدرس 73: تتمة موانع الحيض وأحكام دم النفاس | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5863,
- "sha256": "089bc588a58cccd8bab479493d1884c0f992514fa5e04af975b016a25c92db02",
- "nh": "ed997a28d0b9d00a0e6ca7550be2ac94e3f3116c0896359124526d62b9c5ecf6",
- "chars": 46671,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(7.96cps)",
-  "transcribed_at": "2026-12-27T06:34:43.995429+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "XazA811Qhu8",
-   "url": "https://www.youtube.com/watch?v=XazA811Qhu8"
+  "v": 1,
+  "lid": "yt:XazA811Qhu8",
+  "vid": "XazA811Qhu8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 76,
+  "n_src": "manifest",
+  "title": "الدرس 73: تتمة موانع الحيض وأحكام دم النفاس | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5863,
+  "sha256": "089bc588a58cccd8bab479493d1884c0f992514fa5e04af975b016a25c92db02",
+  "nh": "ed997a28d0b9d00a0e6ca7550be2ac94e3f3116c0896359124526d62b9c5ecf6",
+  "chars": 46671,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(7.96cps)",
+    "transcribed_at": "2026-12-27T06:34:43.995429+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "XazA811Qhu8",
+      "url": "https://www.youtube.com/watch?v=XazA811Qhu8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9891,
+    "spoken_align_pct": 98.91,
+    "audio_span_pct": 99.91,
+    "words": 8808,
+    "aligned": 8680,
+    "interpolated": 96,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-27 20:13"
   }
- ],
- "variants": [],
- "also_in": []
 }

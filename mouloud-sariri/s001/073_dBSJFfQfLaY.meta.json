@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:dBSJFfQfLaY",
- "vid": "dBSJFfQfLaY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 73,
- "n_src": "manifest",
- "title": "الدرس 70: أكثر الحيض وأقله | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5246,
- "sha256": "a784deb17ef9655157c585b5e8f340d506d7f1a04346063eb1d8f257be619f02",
- "nh": "5fc0886ddb45ca2c017b727d1c393467e4ea27e3f8a1739e38cd50127398b6c0",
- "chars": 43412,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "6-chunks(8.28cps)",
-  "transcribed_at": "2026-12-27T06:21:27.448866+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "dBSJFfQfLaY",
-   "url": "https://www.youtube.com/watch?v=dBSJFfQfLaY"
+  "v": 1,
+  "lid": "yt:dBSJFfQfLaY",
+  "vid": "dBSJFfQfLaY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 73,
+  "n_src": "manifest",
+  "title": "الدرس 70: أكثر الحيض وأقله | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5246,
+  "sha256": "a784deb17ef9655157c585b5e8f340d506d7f1a04346063eb1d8f257be619f02",
+  "nh": "5fc0886ddb45ca2c017b727d1c393467e4ea27e3f8a1739e38cd50127398b6c0",
+  "chars": 43412,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "6-chunks(8.28cps)",
+    "transcribed_at": "2026-12-27T06:21:27.448866+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "dBSJFfQfLaY",
+      "url": "https://www.youtube.com/watch?v=dBSJFfQfLaY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9934,
+    "spoken_align_pct": 99.34,
+    "audio_span_pct": 99.88,
+    "words": 8234,
+    "aligned": 8146,
+    "interpolated": 54,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 20:04"
   }
- ],
- "variants": [],
- "also_in": []
 }

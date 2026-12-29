@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Hn-8XGo3d8Q",
- "vid": "Hn-8XGo3d8Q",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 77,
- "n_src": "manifest",
- "title": "الدرس 74: الوقت الاختياري للصلوات المفروضة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6019,
- "sha256": "925a4873705862b36b08896756200d97c4b5c290999c14a8334a254bbdbe6bb6",
- "nh": "e9714522e0fd0a03452d090a9e9b26a5c22347e09a8540918a150544763801d6",
- "chars": 48105,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(7.99cps)",
-  "transcribed_at": "2026-12-27T06:37:55.011562+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Hn-8XGo3d8Q",
-   "url": "https://www.youtube.com/watch?v=Hn-8XGo3d8Q"
+  "v": 1,
+  "lid": "yt:Hn-8XGo3d8Q",
+  "vid": "Hn-8XGo3d8Q",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 77,
+  "n_src": "manifest",
+  "title": "الدرس 74: الوقت الاختياري للصلوات المفروضة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6019,
+  "sha256": "925a4873705862b36b08896756200d97c4b5c290999c14a8334a254bbdbe6bb6",
+  "nh": "e9714522e0fd0a03452d090a9e9b26a5c22347e09a8540918a150544763801d6",
+  "chars": 48105,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(7.99cps)",
+    "transcribed_at": "2026-12-27T06:37:55.011562+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Hn-8XGo3d8Q",
+      "url": "https://www.youtube.com/watch?v=Hn-8XGo3d8Q"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9947,
+    "spoken_align_pct": 99.47,
+    "audio_span_pct": 99.97,
+    "words": 9022,
+    "aligned": 8925,
+    "interpolated": 48,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-27 20:15"
   }
- ],
- "variants": [],
- "also_in": []
 }

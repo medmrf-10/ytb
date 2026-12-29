@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:PXApIpO1Z1E",
- "vid": "PXApIpO1Z1E",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 72,
- "n_src": "manifest",
- "title": "الدرس 69: حقيقة دم الحيض | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6000,
- "sha256": "0e8fdf808c3225ddaa0bbf92b529f1eaecbb6fed41c088674472e1cef75cee36",
- "nh": "8e1ffc27bb0c2bfc688608988987af41ec7555933b2b11d69cf09349f6240e0c",
- "chars": 52585,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-medmrf10",
-  "mode": "7-chunks(8.76cps)",
-  "transcribed_at": "2026-12-27T06:19:32.284065+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "PXApIpO1Z1E",
-   "url": "https://www.youtube.com/watch?v=PXApIpO1Z1E"
+  "v": 1,
+  "lid": "yt:PXApIpO1Z1E",
+  "vid": "PXApIpO1Z1E",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 72,
+  "n_src": "manifest",
+  "title": "الدرس 69: حقيقة دم الحيض | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6000,
+  "sha256": "0e8fdf808c3225ddaa0bbf92b529f1eaecbb6fed41c088674472e1cef75cee36",
+  "nh": "8e1ffc27bb0c2bfc688608988987af41ec7555933b2b11d69cf09349f6240e0c",
+  "chars": 52585,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-medmrf10",
+    "mode": "7-chunks(8.76cps)",
+    "transcribed_at": "2026-12-27T06:19:32.284065+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "PXApIpO1Z1E",
+      "url": "https://www.youtube.com/watch?v=PXApIpO1Z1E"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9839,
+    "spoken_align_pct": 98.39,
+    "audio_span_pct": 99.89,
+    "words": 10028,
+    "aligned": 9830,
+    "interpolated": 161,
+    "unaligned_clusters_count": 3,
+    "local_agc_applied": false,
+    "at": "2026-12-27 20:01"
   }
- ],
- "variants": [],
- "also_in": []
 }
