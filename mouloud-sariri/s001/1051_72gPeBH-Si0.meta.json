@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:72gPeBH-Si0",
- "vid": "72gPeBH-Si0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1051,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1047 باب في النكاح ( فصل في الظهار ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 2902,
- "sha256": "4932479cdfe9c6b3381d3f2c58b37ad527fe07d582bb50d21d3f70e736cab8e0",
- "nh": "582fe3503c7cadef50bf56550d70f2434084f7c8eb5c14f837813c6296d882f5",
- "chars": 26290,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "4-chunks(9.06cps)",
-  "transcribed_at": "2026-12-27T10:13:01.883211+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "72gPeBH-Si0",
-   "url": "https://www.youtube.com/watch?v=72gPeBH-Si0"
+  "v": 1,
+  "lid": "yt:72gPeBH-Si0",
+  "vid": "72gPeBH-Si0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1051,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1047 باب في النكاح ( فصل في الظهار ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 2902,
+  "sha256": "4932479cdfe9c6b3381d3f2c58b37ad527fe07d582bb50d21d3f70e736cab8e0",
+  "nh": "582fe3503c7cadef50bf56550d70f2434084f7c8eb5c14f837813c6296d882f5",
+  "chars": 26290,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "4-chunks(9.06cps)",
+    "transcribed_at": "2026-12-27T10:13:01.883211+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "72gPeBH-Si0",
+      "url": "https://www.youtube.com/watch?v=72gPeBH-Si0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9982,
+    "spoken_align_pct": 99.82,
+    "audio_span_pct": 99.98,
+    "words": 5054,
+    "aligned": 5045,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:59"
   }
- ],
- "variants": [],
- "also_in": []
 }

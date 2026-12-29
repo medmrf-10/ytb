@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:dQTo7aKcBaY",
- "vid": "dQTo7aKcBaY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1043,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1039 باب في النكاح ( فصل في الإيلاء ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3187,
- "sha256": "f353b439c4c8a52b8cc61d5ee0dbc5422c2f4bba1cd08c7641714b2f3597b6db",
- "nh": "4d464863e4e255006bb3a56f08f50828748affe56b705144e4ed720159225075",
- "chars": 27913,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "4-chunks(8.76cps)",
-  "transcribed_at": "2026-12-27T07:32:59.221801+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "dQTo7aKcBaY",
-   "url": "https://www.youtube.com/watch?v=dQTo7aKcBaY"
+  "v": 1,
+  "lid": "yt:dQTo7aKcBaY",
+  "vid": "dQTo7aKcBaY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1043,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1039 باب في النكاح ( فصل في الإيلاء ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3187,
+  "sha256": "f353b439c4c8a52b8cc61d5ee0dbc5422c2f4bba1cd08c7641714b2f3597b6db",
+  "nh": "4d464863e4e255006bb3a56f08f50828748affe56b705144e4ed720159225075",
+  "chars": 27913,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "4-chunks(8.76cps)",
+    "transcribed_at": "2026-12-27T07:32:59.221801+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "dQTo7aKcBaY",
+      "url": "https://www.youtube.com/watch?v=dQTo7aKcBaY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9993,
+    "spoken_align_pct": 99.93,
+    "audio_span_pct": 99.98,
+    "words": 5379,
+    "aligned": 5374,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:51"
   }
- ],
- "variants": [],
- "also_in": []
 }
