@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:CAHV6c9Qxg0",
- "vid": "CAHV6c9Qxg0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 223,
- "n_src": "manifest",
- "title": "الدرس 219: تتمة أحكام صلاة الخوف 03 - وأحكام صلاة العيد | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4974,
- "sha256": "49e78e632e67bc61287887a86f15b08ed465ccd7f0489efc49ae85ebb3e4bd3b",
- "nh": "59f29dcd648a3ea7411130024939b8f9b4ec0158dee40ce477647ddcbbf7cb83",
- "chars": 41648,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.37cps)",
-  "transcribed_at": "2026-12-29T13:03:49.258730+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "CAHV6c9Qxg0",
-   "url": "https://www.youtube.com/watch?v=CAHV6c9Qxg0"
+  "v": 1,
+  "lid": "yt:CAHV6c9Qxg0",
+  "vid": "CAHV6c9Qxg0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 223,
+  "n_src": "manifest",
+  "title": "الدرس 219: تتمة أحكام صلاة الخوف 03 - وأحكام صلاة العيد | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4974,
+  "sha256": "49e78e632e67bc61287887a86f15b08ed465ccd7f0489efc49ae85ebb3e4bd3b",
+  "nh": "59f29dcd648a3ea7411130024939b8f9b4ec0158dee40ce477647ddcbbf7cb83",
+  "chars": 41648,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.37cps)",
+    "transcribed_at": "2026-12-29T13:03:49.258730+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "CAHV6c9Qxg0",
+      "url": "https://www.youtube.com/watch?v=CAHV6c9Qxg0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9878,
+    "spoken_align_pct": 98.78,
+    "audio_span_pct": 99.87,
+    "words": 7730,
+    "aligned": 7634,
+    "interpolated": 94,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:15"
   }
- ],
- "variants": [],
- "also_in": []
 }

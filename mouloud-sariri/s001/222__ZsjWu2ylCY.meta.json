@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:_ZsjWu2ylCY",
- "vid": "_ZsjWu2ylCY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 222,
- "n_src": "manifest",
- "title": "الدرس 218: تتمة أحكام صلاة الخوف 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4666,
- "sha256": "c208949c734309434122b611af7c10231e3bfdc7a3c4d3e974f16b4bc25f3bc6",
- "nh": "c2e9f281d96bfa9d4a546014542bb0d8cc45cdde05696ccb6fb9af787408edd0",
- "chars": 39281,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.42cps)",
-  "transcribed_at": "2026-12-29T13:02:07.677331+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "_ZsjWu2ylCY",
-   "url": "https://www.youtube.com/watch?v=_ZsjWu2ylCY"
+  "v": 1,
+  "lid": "yt:_ZsjWu2ylCY",
+  "vid": "_ZsjWu2ylCY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 222,
+  "n_src": "manifest",
+  "title": "الدرس 218: تتمة أحكام صلاة الخوف 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4666,
+  "sha256": "c208949c734309434122b611af7c10231e3bfdc7a3c4d3e974f16b4bc25f3bc6",
+  "nh": "c2e9f281d96bfa9d4a546014542bb0d8cc45cdde05696ccb6fb9af787408edd0",
+  "chars": 39281,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.42cps)",
+    "transcribed_at": "2026-12-29T13:02:07.677331+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "_ZsjWu2ylCY",
+      "url": "https://www.youtube.com/watch?v=_ZsjWu2ylCY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9941,
+    "spoken_align_pct": 99.41,
+    "audio_span_pct": 99.87,
+    "words": 7344,
+    "aligned": 7288,
+    "interpolated": 43,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:14"
   }
- ],
- "variants": [],
- "also_in": []
 }

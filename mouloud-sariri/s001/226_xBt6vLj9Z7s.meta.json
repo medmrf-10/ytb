@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:xBt6vLj9Z7s",
- "vid": "xBt6vLj9Z7s",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 226,
- "n_src": "manifest",
- "title": "الدرس 222: تتمة مندوبات صلاة العيد ومكروهاتها | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5712,
- "sha256": "e26e34eb2a29af2845cb890d8266b5669986ab8ebd3bbc1112ba323d6555d6d7",
- "nh": "99718ce5dffed03a5ac654842c806c7efc1f3a7362afd9531fa60764be1ddfe8",
- "chars": 47675,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.35cps)",
-  "transcribed_at": "2026-12-29T13:17:25.029278+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "xBt6vLj9Z7s",
-   "url": "https://www.youtube.com/watch?v=xBt6vLj9Z7s"
+  "v": 1,
+  "lid": "yt:xBt6vLj9Z7s",
+  "vid": "xBt6vLj9Z7s",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 226,
+  "n_src": "manifest",
+  "title": "الدرس 222: تتمة مندوبات صلاة العيد ومكروهاتها | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5712,
+  "sha256": "e26e34eb2a29af2845cb890d8266b5669986ab8ebd3bbc1112ba323d6555d6d7",
+  "nh": "99718ce5dffed03a5ac654842c806c7efc1f3a7362afd9531fa60764be1ddfe8",
+  "chars": 47675,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.35cps)",
+    "transcribed_at": "2026-12-29T13:17:25.029278+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "xBt6vLj9Z7s",
+      "url": "https://www.youtube.com/watch?v=xBt6vLj9Z7s"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9916,
+    "spoken_align_pct": 99.16,
+    "audio_span_pct": 99.89,
+    "words": 8946,
+    "aligned": 8866,
+    "interpolated": 75,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:19"
   }
- ],
- "variants": [],
- "also_in": []
 }
