@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:oInuLaqwH7w",
- "vid": "oInuLaqwH7w",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 236,
- "n_src": "manifest",
- "title": "الدرس 232: مندوبات متعلقة بالمحتضر | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6336,
- "sha256": "a712a1c36f828f1cf83615f48b5c2beaf10ea23e98d52ce80d49142226de54ea",
- "nh": "829eaf535c57d090536e8247c043ba6e4e3f5c30bfc2e4e74eb05dc8d35584bf",
- "chars": 52761,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "8-chunks(8.33cps)",
-  "transcribed_at": "2026-12-29T14:01:04.166935+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "oInuLaqwH7w",
-   "url": "https://www.youtube.com/watch?v=oInuLaqwH7w"
+  "v": 1,
+  "lid": "yt:oInuLaqwH7w",
+  "vid": "oInuLaqwH7w",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 236,
+  "n_src": "manifest",
+  "title": "الدرس 232: مندوبات متعلقة بالمحتضر | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6336,
+  "sha256": "a712a1c36f828f1cf83615f48b5c2beaf10ea23e98d52ce80d49142226de54ea",
+  "nh": "829eaf535c57d090536e8247c043ba6e4e3f5c30bfc2e4e74eb05dc8d35584bf",
+  "chars": 52761,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "8-chunks(8.33cps)",
+    "transcribed_at": "2026-12-29T14:01:04.166935+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "oInuLaqwH7w",
+      "url": "https://www.youtube.com/watch?v=oInuLaqwH7w"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9864,
+    "spoken_align_pct": 98.64,
+    "audio_span_pct": 99.92,
+    "words": 10053,
+    "aligned": 9900,
+    "interpolated": 136,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:33"
   }
- ],
- "variants": [],
- "also_in": []
 }

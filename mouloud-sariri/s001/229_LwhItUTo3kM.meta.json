@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LwhItUTo3kM",
- "vid": "LwhItUTo3kM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 229,
- "n_src": "manifest",
- "title": "الدرس 225: فصل في صلاة الاستسقاء - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5814,
- "sha256": "549cbb0738a82f7ac9ebec59ce95caea28941862c0c94789cd5ff01265f4c921",
- "nh": "1828b1266087ff3baa3c2db409e7fd77308dc923ce40270a04a7ac797c757ea2",
- "chars": 51334,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.83cps)",
-  "transcribed_at": "2026-12-29T13:21:49.835939+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LwhItUTo3kM",
-   "url": "https://www.youtube.com/watch?v=LwhItUTo3kM"
+  "v": 1,
+  "lid": "yt:LwhItUTo3kM",
+  "vid": "LwhItUTo3kM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 229,
+  "n_src": "manifest",
+  "title": "الدرس 225: فصل في صلاة الاستسقاء - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5814,
+  "sha256": "549cbb0738a82f7ac9ebec59ce95caea28941862c0c94789cd5ff01265f4c921",
+  "nh": "1828b1266087ff3baa3c2db409e7fd77308dc923ce40270a04a7ac797c757ea2",
+  "chars": 51334,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.83cps)",
+    "transcribed_at": "2026-12-29T13:21:49.835939+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LwhItUTo3kM",
+      "url": "https://www.youtube.com/watch?v=LwhItUTo3kM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9924,
+    "spoken_align_pct": 99.24,
+    "audio_span_pct": 99.88,
+    "words": 9655,
+    "aligned": 9581,
+    "interpolated": 73,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:23"
   }
- ],
- "variants": [],
- "also_in": []
 }
