@@ -1,33 +1,46 @@
 {
- "v": 1,
- "lid": "yt:hfzRoZ1sijM",
- "vid": "hfzRoZ1sijM",
- "sheikh": "daddo",
- "row_id": "daddo--manhajiyat_talab_al_ulum",
- "n": 25,
- "n_src": "manifest",
- "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 25 (مدخل إلى علم الفقه 1 — مستعاد كاملاً من النسخة السليمة)",
- "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
- "dur_s": 2323,
- "sha256": "4337d4c10f4168dd27a180cda7a6382662b3adfa95b4c7278734b9bfa6097a38",
- "nh": "2de33ef1aaf879f310b8bb9c06e1220f4b7561707b69be4d0efaa5ef66d53c62",
- "chars": 18282,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "d26-rescued-3chunks(7.87cps)",
-  "transcribed_at": "2026-12-29T10:31:39.881571+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "hfzRoZ1sijM",
-   "url": "https://www.youtube.com/watch?v=hfzRoZ1sijM"
+  "v": 1,
+  "lid": "yt:hfzRoZ1sijM",
+  "vid": "hfzRoZ1sijM",
+  "sheikh": "daddo",
+  "row_id": "daddo--manhajiyat_talab_al_ulum",
+  "n": 25,
+  "n_src": "manifest",
+  "title": "سلسلة دروس : منهجية طلب العلوم الشرعية - 25 (مدخل إلى علم الفقه 1 — مستعاد كاملاً من النسخة السليمة)",
+  "title_src": "yt_playlist_manhajiyat_talab_al_ulum",
+  "dur_s": 2323,
+  "sha256": "4337d4c10f4168dd27a180cda7a6382662b3adfa95b4c7278734b9bfa6097a38",
+  "nh": "2de33ef1aaf879f310b8bb9c06e1220f4b7561707b69be4d0efaa5ef66d53c62",
+  "chars": 18282,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "d26-rescued-3chunks(7.87cps)",
+    "transcribed_at": "2026-12-29T10:31:39.881571+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "hfzRoZ1sijM",
+      "url": "https://www.youtube.com/watch?v=hfzRoZ1sijM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "yt_offset_s": 0.0,
+  "rescued_from_d26": true,
+  "replaced_muted_vid": "kb7PkS9IZZ0",
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9997,
+    "spoken_align_pct": 99.97,
+    "audio_span_pct": 99.98,
+    "words": 3307,
+    "aligned": 3298,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 12:49"
   }
- ],
- "variants": [],
- "also_in": [],
- "yt_offset_s": 0.0,
- "rescued_from_d26": true,
- "replaced_muted_vid": "kb7PkS9IZZ0"
 }

@@ -8,9 +8,9 @@
 
 - **المشايخ ذوو المحتوى الفعلي:** 29 شيخاً
 - **السلاسل المفرّغة:** 398 سلسلة
-- **الدروس المفرّغة نصياً (`.txt`):** 7,775 درساً
-- **الدروس المحاذاة صوتياً (`.align.json`):** 5,434 درساً
-- **إجمالي الحجم النصي:** 185,590,827 حرفاً
+- **الدروس المفرّغة نصياً (`.txt`):** 7,785 درساً
+- **الدروس المحاذاة صوتياً (`.align.json`):** 5,449 درساً
+- **إجمالي الحجم النصي:** 185,987,456 حرفاً
 
 ---
 
@@ -19,7 +19,7 @@
 | # | الشيخ | المعرّف (`Slug`) | السلاسل | الدروس المفرغة (`.txt`) | الدروس المحاذاة (`.align.json`) | المجلد |
 |---:|---|---|---:|---:|---:|---|
 | 1 | محمد سعيد رمضان البوطي | `said-bouti` | 34 | 1,165 | 1,135 | [`said-bouti/`](./said-bouti/) |
-| 2 | مولود السريري | `mouloud-sariri` | 17 | 774 | 592 | [`mouloud-sariri/`](./mouloud-sariri/) |
+| 2 | مولود السريري | `mouloud-sariri` | 17 | 784 | 592 | [`mouloud-sariri/`](./mouloud-sariri/) |
 | 3 | محمد متولي الشعراوي | `sharawi` | 48 | 648 | 471 | [`sharawi/`](./sharawi/) |
 | 4 | أدهم العاسمي | `adham-alasimi` | 29 | 546 | 162 | [`adham-alasimi/`](./adham-alasimi/) |
 | 5 | الحبيب عمر بن حفيظ | `habib-omar-ibn-hafiz` | 16 | 522 | 170 | [`habib-omar-ibn-hafiz/`](./habib-omar-ibn-hafiz/) |
@@ -29,7 +29,7 @@
 | 9 | سعيد الكملي | `said-kamali` | 2 | 385 | 385 | [`said-kamali/`](./said-kamali/) |
 | 10 | ذاكر الهاشمي | `dhaker-alhashimi` | 20 | 348 | 241 | [`dhaker-alhashimi/`](./dhaker-alhashimi/) |
 | 11 | محمد البردوني الحسيمي | `bardouni-husaymi` | 16 | 343 | 285 | [`bardouni-husaymi/`](./bardouni-husaymi/) |
-| 12 | محمد الحسن الددو | `daddo` | 19 | 300 | 229 | [`daddo/`](./daddo/) |
+| 12 | محمد الحسن الددو | `daddo` | 19 | 300 | 244 | [`daddo/`](./daddo/) |
 | 13 | علي جمعة | `ali-gomaa` | 14 | 276 | 51 | [`ali-gomaa/`](./ali-gomaa/) |
 | 14 | علي محمود العمري | `ali-mahmoud-alomari` | 18 | 241 | 216 | [`ali-mahmoud-alomari/`](./ali-mahmoud-alomari/) |
 | 15 | علي هاني العقرباوي | `ali-hani-aqrabawi` | 14 | 197 | 150 | [`ali-hani-aqrabawi/`](./ali-hani-aqrabawi/) |
