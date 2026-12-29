@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:t0NjGM4jnzY",
- "vid": "t0NjGM4jnzY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 90,
- "n_src": "manifest",
- "title": "الدرس 87: مندوبات الأذان + تطبيقات على النصوص | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6592,
- "sha256": "ce30263a16dd3a9d75cc4d845342ee61bd547562203a331d6d34d64a1455c4a8",
- "nh": "e9009bd3f25217ad5940f3e247eb40437d67e61fa39a8822555b36862f6a519a",
- "chars": 63609,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain+san",
-  "mode": "8-chunks(9.65cps)",
-  "transcribed_at": "2026-12-27T07:31:20.152704+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "t0NjGM4jnzY",
-   "url": "https://www.youtube.com/watch?v=t0NjGM4jnzY"
+  "v": 1,
+  "lid": "yt:t0NjGM4jnzY",
+  "vid": "t0NjGM4jnzY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 90,
+  "n_src": "manifest",
+  "title": "الدرس 87: مندوبات الأذان + تطبيقات على النصوص | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6592,
+  "sha256": "ce30263a16dd3a9d75cc4d845342ee61bd547562203a331d6d34d64a1455c4a8",
+  "nh": "e9009bd3f25217ad5940f3e247eb40437d67e61fa39a8822555b36862f6a519a",
+  "chars": 63609,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain+san",
+    "mode": "8-chunks(9.65cps)",
+    "transcribed_at": "2026-12-27T07:31:20.152704+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "t0NjGM4jnzY",
+      "url": "https://www.youtube.com/watch?v=t0NjGM4jnzY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.994,
+    "spoken_align_pct": 99.4,
+    "audio_span_pct": 99.86,
+    "words": 11980,
+    "aligned": 11889,
+    "interpolated": 72,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:26"
   }
- ],
- "variants": [],
- "also_in": []
 }

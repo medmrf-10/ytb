@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:wbDAZWC7Cgs",
- "vid": "wbDAZWC7Cgs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 85,
- "n_src": "manifest",
- "title": "الدرس 82: حكم صلاة النفل وقت الكراهة والمواطن التي تجوز الصلاة فيها إن أمنت من النجاسة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6777,
- "sha256": "cad2eda287feb0b0bece92eae72bd4a3cea07ef1fdb7fc22f5d032359120843a",
- "nh": "bcc3c092a544f6f1cb0ca458c28ff8b5d31ac156619bf47114cb9a7a4b5b0366",
- "chars": 60807,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain+san",
-  "mode": "8-chunks(8.97cps)",
-  "transcribed_at": "2026-12-27T07:24:33.260890+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "wbDAZWC7Cgs",
-   "url": "https://www.youtube.com/watch?v=wbDAZWC7Cgs"
+  "v": 1,
+  "lid": "yt:wbDAZWC7Cgs",
+  "vid": "wbDAZWC7Cgs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 85,
+  "n_src": "manifest",
+  "title": "الدرس 82: حكم صلاة النفل وقت الكراهة والمواطن التي تجوز الصلاة فيها إن أمنت من النجاسة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6777,
+  "sha256": "cad2eda287feb0b0bece92eae72bd4a3cea07ef1fdb7fc22f5d032359120843a",
+  "nh": "bcc3c092a544f6f1cb0ca458c28ff8b5d31ac156619bf47114cb9a7a4b5b0366",
+  "chars": 60807,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain+san",
+    "mode": "8-chunks(8.97cps)",
+    "transcribed_at": "2026-12-27T07:24:33.260890+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "wbDAZWC7Cgs",
+      "url": "https://www.youtube.com/watch?v=wbDAZWC7Cgs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.988,
+    "spoken_align_pct": 98.8,
+    "audio_span_pct": 99.87,
+    "words": 11372,
+    "aligned": 11199,
+    "interpolated": 136,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:18"
   }
- ],
- "variants": [],
- "also_in": []
 }
