@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ojd14Mh2_-E",
- "vid": "ojd14Mh2_-E",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 94,
- "n_src": "manifest",
- "title": "الدرس 91: أحكام الرعاف | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5329,
- "sha256": "6ae26c98e77c7dc2f70cd25c280010f7bb227cdc06f8e0d5ca9ddfc9004275f9",
- "nh": "c0f8b8ee17ee6083007dc8f05626f3df9733786d37984033a3ac6d345e10e1ee",
- "chars": 48274,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "6-chunks(9.06cps)",
-  "transcribed_at": "2026-12-27T07:42:45.457240+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ojd14Mh2_-E",
-   "url": "https://www.youtube.com/watch?v=ojd14Mh2_-E"
+  "v": 1,
+  "lid": "yt:ojd14Mh2_-E",
+  "vid": "ojd14Mh2_-E",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 94,
+  "n_src": "manifest",
+  "title": "الدرس 91: أحكام الرعاف | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5329,
+  "sha256": "6ae26c98e77c7dc2f70cd25c280010f7bb227cdc06f8e0d5ca9ddfc9004275f9",
+  "nh": "c0f8b8ee17ee6083007dc8f05626f3df9733786d37984033a3ac6d345e10e1ee",
+  "chars": 48274,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "6-chunks(9.06cps)",
+    "transcribed_at": "2026-12-27T07:42:45.457240+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ojd14Mh2_-E",
+      "url": "https://www.youtube.com/watch?v=ojd14Mh2_-E"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9965,
+    "spoken_align_pct": 99.65,
+    "audio_span_pct": 99.84,
+    "words": 9157,
+    "aligned": 9063,
+    "interpolated": 32,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:31"
   }
- ],
- "variants": [],
- "also_in": []
 }

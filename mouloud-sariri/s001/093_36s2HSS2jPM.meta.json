@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:36s2HSS2jPM",
- "vid": "36s2HSS2jPM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 93,
- "n_src": "manifest",
- "title": "الدرس 90: شروط الصلاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4459,
- "sha256": "8d4b694e4cd8850f42c15abe69575ca505f4462df6cb44051c79f1a10c5227de",
- "nh": "ee0428d7bfd34465801a35fe5a975bdcf00efd3ca7c2b7a75642bffc84410b36",
- "chars": 35731,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "5-chunks(8.01cps)",
-  "transcribed_at": "2026-12-27T07:33:00.922565+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "36s2HSS2jPM",
-   "url": "https://www.youtube.com/watch?v=36s2HSS2jPM"
+  "v": 1,
+  "lid": "yt:36s2HSS2jPM",
+  "vid": "36s2HSS2jPM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 93,
+  "n_src": "manifest",
+  "title": "الدرس 90: شروط الصلاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4459,
+  "sha256": "8d4b694e4cd8850f42c15abe69575ca505f4462df6cb44051c79f1a10c5227de",
+  "nh": "ee0428d7bfd34465801a35fe5a975bdcf00efd3ca7c2b7a75642bffc84410b36",
+  "chars": 35731,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "5-chunks(8.01cps)",
+    "transcribed_at": "2026-12-27T07:33:00.922565+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "36s2HSS2jPM",
+      "url": "https://www.youtube.com/watch?v=36s2HSS2jPM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.998,
+    "spoken_align_pct": 99.8,
+    "audio_span_pct": 99.82,
+    "words": 6631,
+    "aligned": 6602,
+    "interpolated": 13,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 13:30"
   }
- ],
- "variants": [],
- "also_in": []
 }
