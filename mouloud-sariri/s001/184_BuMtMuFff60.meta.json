@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:BuMtMuFff60",
- "vid": "BuMtMuFff60",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 184,
- "n_src": "manifest",
- "title": "الدرس 180: القول في بيان من يقدم في الإمامة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3599,
- "sha256": "5a47f11d350659555b7e451690269274ae73eb6059c053a9b4328d2f49f80a47",
- "nh": "1b27ac9aa444680957d6b3468a46893ea2d4e9a9d99f3655604898e1953881cc",
- "chars": 32392,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "4-chunks(9.00cps)",
-  "transcribed_at": "2026-12-29T11:46:36.413099+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "BuMtMuFff60",
-   "url": "https://www.youtube.com/watch?v=BuMtMuFff60"
+  "v": 1,
+  "lid": "yt:BuMtMuFff60",
+  "vid": "BuMtMuFff60",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 184,
+  "n_src": "manifest",
+  "title": "الدرس 180: القول في بيان من يقدم في الإمامة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3599,
+  "sha256": "5a47f11d350659555b7e451690269274ae73eb6059c053a9b4328d2f49f80a47",
+  "nh": "1b27ac9aa444680957d6b3468a46893ea2d4e9a9d99f3655604898e1953881cc",
+  "chars": 32392,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "4-chunks(9.00cps)",
+    "transcribed_at": "2026-12-29T11:46:36.413099+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "BuMtMuFff60",
+      "url": "https://www.youtube.com/watch?v=BuMtMuFff60"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9882,
+    "spoken_align_pct": 98.82,
+    "audio_span_pct": 99.83,
+    "words": 6109,
+    "aligned": 6032,
+    "interpolated": 72,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:17"
   }
- ],
- "variants": [],
- "also_in": []
 }

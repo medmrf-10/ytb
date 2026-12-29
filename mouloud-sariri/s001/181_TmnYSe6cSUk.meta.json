@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:TmnYSe6cSUk",
- "vid": "TmnYSe6cSUk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 181,
- "n_src": "manifest",
- "title": "الدرس 177: تتمة شروط الاقتداء 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3382,
- "sha256": "906e74243adb0e94bafc59c614c1d215968520a038ade2406580bfbc92a0716f",
- "nh": "04a5857a3f919b90238e03210ecbc1dffe92bb27e4e32e2f262ec32f1fec930d",
- "chars": 25726,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco",
-  "mode": "4-chunks(7.61cps)",
-  "transcribed_at": "2026-12-29T11:34:58.370526+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "TmnYSe6cSUk",
-   "url": "https://www.youtube.com/watch?v=TmnYSe6cSUk"
+  "v": 1,
+  "lid": "yt:TmnYSe6cSUk",
+  "vid": "TmnYSe6cSUk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 181,
+  "n_src": "manifest",
+  "title": "الدرس 177: تتمة شروط الاقتداء 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3382,
+  "sha256": "906e74243adb0e94bafc59c614c1d215968520a038ade2406580bfbc92a0716f",
+  "nh": "04a5857a3f919b90238e03210ecbc1dffe92bb27e4e32e2f262ec32f1fec930d",
+  "chars": 25726,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco",
+    "mode": "4-chunks(7.61cps)",
+    "transcribed_at": "2026-12-29T11:34:58.370526+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "TmnYSe6cSUk",
+      "url": "https://www.youtube.com/watch?v=TmnYSe6cSUk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9901,
+    "spoken_align_pct": 99.01,
+    "audio_span_pct": 99.82,
+    "words": 4858,
+    "aligned": 4808,
+    "interpolated": 48,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 16:14"
   }
- ],
- "variants": [],
- "also_in": []
 }
