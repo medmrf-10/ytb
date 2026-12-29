@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:nKp9sCOxOuo",
- "vid": "nKp9sCOxOuo",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 116,
- "n_src": "manifest",
- "title": "الدرس 113: سنن الصلاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4720,
- "sha256": "6cf27209c12afff20b3e2ee76d0234838f19b0946a39acd617aa67d74dd89c0f",
- "nh": "bea17bbbe61a1eab8fb9ed2c8ae976dc24099a4d9c1a3b22b0f75c65a50fe788",
- "chars": 43619,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "6-chunks(9.24cps)",
-  "transcribed_at": "2026-12-29T00:22:11.363262+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "nKp9sCOxOuo",
-   "url": "https://www.youtube.com/watch?v=nKp9sCOxOuo"
+  "v": 1,
+  "lid": "yt:nKp9sCOxOuo",
+  "vid": "nKp9sCOxOuo",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 116,
+  "n_src": "manifest",
+  "title": "الدرس 113: سنن الصلاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4720,
+  "sha256": "6cf27209c12afff20b3e2ee76d0234838f19b0946a39acd617aa67d74dd89c0f",
+  "nh": "bea17bbbe61a1eab8fb9ed2c8ae976dc24099a4d9c1a3b22b0f75c65a50fe788",
+  "chars": 43619,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "6-chunks(9.24cps)",
+    "transcribed_at": "2026-12-29T00:22:11.363262+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "nKp9sCOxOuo",
+      "url": "https://www.youtube.com/watch?v=nKp9sCOxOuo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9879,
+    "spoken_align_pct": 98.79,
+    "audio_span_pct": 99.94,
+    "words": 8204,
+    "aligned": 8084,
+    "interpolated": 99,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:56"
   }
- ],
- "variants": [],
- "also_in": []
 }

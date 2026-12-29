@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:N1kMIjLRSXQ",
- "vid": "N1kMIjLRSXQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 122,
- "n_src": "manifest",
- "title": "الدرس 119: مندوبات الصلاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5248,
- "sha256": "f062e5852d668bd5f5e6dd2baf6cc6a55cef1f8317f2b421bab2cf4c2c434a75",
- "nh": "b5218da5f780cc4520fffa1ad842606f76c0b089563247f7688304c8de99abbc",
- "chars": 44288,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain+mbco",
-  "mode": "6-chunks(8.44cps)",
-  "transcribed_at": "2026-12-29T00:47:16.714123+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "N1kMIjLRSXQ",
-   "url": "https://www.youtube.com/watch?v=N1kMIjLRSXQ"
+  "v": 1,
+  "lid": "yt:N1kMIjLRSXQ",
+  "vid": "N1kMIjLRSXQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 122,
+  "n_src": "manifest",
+  "title": "الدرس 119: مندوبات الصلاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5248,
+  "sha256": "f062e5852d668bd5f5e6dd2baf6cc6a55cef1f8317f2b421bab2cf4c2c434a75",
+  "nh": "b5218da5f780cc4520fffa1ad842606f76c0b089563247f7688304c8de99abbc",
+  "chars": 44288,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain+mbco",
+    "mode": "6-chunks(8.44cps)",
+    "transcribed_at": "2026-12-29T00:47:16.714123+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "N1kMIjLRSXQ",
+      "url": "https://www.youtube.com/watch?v=N1kMIjLRSXQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9949,
+    "spoken_align_pct": 99.49,
+    "audio_span_pct": 99.92,
+    "words": 8266,
+    "aligned": 8217,
+    "interpolated": 42,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:04"
   }
- ],
- "variants": [],
- "also_in": []
 }
