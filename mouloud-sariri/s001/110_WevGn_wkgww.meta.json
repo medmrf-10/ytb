@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:WevGn_wkgww",
- "vid": "WevGn_wkgww",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 110,
- "n_src": "manifest",
- "title": "الدرس 107: تتمة فرائض الصلاة 02: القيام لتكبيرة الإحرام، والنية | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5609,
- "sha256": "4c01462801283424143577de0378e910088744bd27cb0532542dfecf0c476a48",
- "nh": "7ebafad982ec5427d45071229fcd26d8c28cf11da409da4004a9950588497c99",
- "chars": 52366,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "7-chunks(9.34cps)",
-  "transcribed_at": "2026-12-28T23:05:54.438794+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "WevGn_wkgww",
-   "url": "https://www.youtube.com/watch?v=WevGn_wkgww"
+  "v": 1,
+  "lid": "yt:WevGn_wkgww",
+  "vid": "WevGn_wkgww",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 110,
+  "n_src": "manifest",
+  "title": "الدرس 107: تتمة فرائض الصلاة 02: القيام لتكبيرة الإحرام، والنية | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5609,
+  "sha256": "4c01462801283424143577de0378e910088744bd27cb0532542dfecf0c476a48",
+  "nh": "7ebafad982ec5427d45071229fcd26d8c28cf11da409da4004a9950588497c99",
+  "chars": 52366,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "7-chunks(9.34cps)",
+    "transcribed_at": "2026-12-28T23:05:54.438794+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "WevGn_wkgww",
+      "url": "https://www.youtube.com/watch?v=WevGn_wkgww"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9965,
+    "spoken_align_pct": 99.65,
+    "audio_span_pct": 99.96,
+    "words": 9809,
+    "aligned": 9697,
+    "interpolated": 34,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:48"
   }
- ],
- "variants": [],
- "also_in": []
 }

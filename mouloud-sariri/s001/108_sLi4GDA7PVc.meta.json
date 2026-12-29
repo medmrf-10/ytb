@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:sLi4GDA7PVc",
- "vid": "sLi4GDA7PVc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 108,
- "n_src": "manifest",
- "title": "الدرس 105: الأعذار المبيحة لصلاة الفرض على الدابة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6516,
- "sha256": "fe19e514156e01ef941b1e9918a26c33418c86b62f8fba577c6f96210e425d39",
- "nh": "34f1bfe6bd0350d470ca405e82a96d104a01557d08aa8c942012e3314a5ca2cf",
- "chars": 58104,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-brain",
-  "mode": "8-chunks(8.92cps)",
-  "transcribed_at": "2026-12-28T22:54:34.252243+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "sLi4GDA7PVc",
-   "url": "https://www.youtube.com/watch?v=sLi4GDA7PVc"
+  "v": 1,
+  "lid": "yt:sLi4GDA7PVc",
+  "vid": "sLi4GDA7PVc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 108,
+  "n_src": "manifest",
+  "title": "الدرس 105: الأعذار المبيحة لصلاة الفرض على الدابة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6516,
+  "sha256": "fe19e514156e01ef941b1e9918a26c33418c86b62f8fba577c6f96210e425d39",
+  "nh": "34f1bfe6bd0350d470ca405e82a96d104a01557d08aa8c942012e3314a5ca2cf",
+  "chars": 58104,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-brain",
+    "mode": "8-chunks(8.92cps)",
+    "transcribed_at": "2026-12-28T22:54:34.252243+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "sLi4GDA7PVc",
+      "url": "https://www.youtube.com/watch?v=sLi4GDA7PVc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9948,
+    "spoken_align_pct": 99.48,
+    "audio_span_pct": 99.97,
+    "words": 10887,
+    "aligned": 10797,
+    "interpolated": 56,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:42"
   }
- ],
- "variants": [],
- "also_in": []
 }

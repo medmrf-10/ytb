@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Zuuab-T_1C8",
- "vid": "Zuuab-T_1C8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1088,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1084 باب في النكاح ( فصل في اللعان ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 3514,
- "sha256": "bcd2eafac82edd08578955d71cdb8222caa050714a90d8a8d4a689a39d9278f5",
- "nh": "937477e2adb777f2a59455d3109cc2fe1c392b2c4a38c23cc2af8f28abc9ee1b",
- "chars": 29628,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "4-chunks(8.43cps)",
-  "transcribed_at": "2026-12-27T12:46:51.328678+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Zuuab-T_1C8",
-   "url": "https://www.youtube.com/watch?v=Zuuab-T_1C8"
+  "v": 1,
+  "lid": "yt:Zuuab-T_1C8",
+  "vid": "Zuuab-T_1C8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1088,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1084 باب في النكاح ( فصل في اللعان ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3514,
+  "sha256": "bcd2eafac82edd08578955d71cdb8222caa050714a90d8a8d4a689a39d9278f5",
+  "nh": "937477e2adb777f2a59455d3109cc2fe1c392b2c4a38c23cc2af8f28abc9ee1b",
+  "chars": 29628,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "4-chunks(8.43cps)",
+    "transcribed_at": "2026-12-27T12:46:51.328678+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Zuuab-T_1C8",
+      "url": "https://www.youtube.com/watch?v=Zuuab-T_1C8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9996,
+    "spoken_align_pct": 99.96,
+    "audio_span_pct": 99.99,
+    "words": 5678,
+    "aligned": 5666,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:40"
   }
- ],
- "variants": [],
- "also_in": []
 }

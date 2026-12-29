@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:bJ3eBnd0V6A",
- "vid": "bJ3eBnd0V6A",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 1082,
- "n_src": "manifest",
- "title": "شرح مختصر خليل | الدرس 1078 باب في النكاح ( فصل في اللعان ) | الشيخ مولود السريري",
- "title_src": "yt_curated_s001",
- "dur_s": 4157,
- "sha256": "28487cb54584a1d6a05e00893c9ef2c9c0aaafb69da150ce488e99e8eae67ecc",
- "nh": "5b20e7ea02e8542602eb7407908e91326416264746e7f832dac9e65a901c7cfc",
- "chars": 34959,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-san",
-  "mode": "5-chunks(8.41cps)",
-  "transcribed_at": "2026-12-27T12:47:06.824013+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "bJ3eBnd0V6A",
-   "url": "https://www.youtube.com/watch?v=bJ3eBnd0V6A"
+  "v": 1,
+  "lid": "yt:bJ3eBnd0V6A",
+  "vid": "bJ3eBnd0V6A",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 1082,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل | الدرس 1078 باب في النكاح ( فصل في اللعان ) | الشيخ مولود السريري",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4157,
+  "sha256": "28487cb54584a1d6a05e00893c9ef2c9c0aaafb69da150ce488e99e8eae67ecc",
+  "nh": "5b20e7ea02e8542602eb7407908e91326416264746e7f832dac9e65a901c7cfc",
+  "chars": 34959,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-san",
+    "mode": "5-chunks(8.41cps)",
+    "transcribed_at": "2026-12-27T12:47:06.824013+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "bJ3eBnd0V6A",
+      "url": "https://www.youtube.com/watch?v=bJ3eBnd0V6A"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9971,
+    "spoken_align_pct": 99.71,
+    "audio_span_pct": 100.0,
+    "words": 6641,
+    "aligned": 6591,
+    "interpolated": 19,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 14:34"
   }
- ],
- "variants": [],
- "also_in": []
 }
