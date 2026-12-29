@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:4odef6bAKFs",
- "vid": "4odef6bAKFs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 309,
- "n_src": "manifest",
- "title": "الدرس 305: تتمة أحكام زكاة العروض 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4527,
- "sha256": "7c1b10b5319a6296a1d24c81fc472a55b420521629998b97b1f4a145aa41f8fc",
- "nh": "b7ea20aa51f8884b3518e60a7cc2ca07b005142ffb44ba4b051c7bfbe8985abd",
- "chars": 37753,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "6-chunks(8.34cps)",
-  "transcribed_at": "2026-12-29T23:11:40.521600+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "4odef6bAKFs",
-   "url": "https://www.youtube.com/watch?v=4odef6bAKFs"
+  "v": 1,
+  "lid": "yt:4odef6bAKFs",
+  "vid": "4odef6bAKFs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 309,
+  "n_src": "manifest",
+  "title": "الدرس 305: تتمة أحكام زكاة العروض 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4527,
+  "sha256": "7c1b10b5319a6296a1d24c81fc472a55b420521629998b97b1f4a145aa41f8fc",
+  "nh": "b7ea20aa51f8884b3518e60a7cc2ca07b005142ffb44ba4b051c7bfbe8985abd",
+  "chars": 37753,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "6-chunks(8.34cps)",
+    "transcribed_at": "2026-12-29T23:11:40.521600+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "4odef6bAKFs",
+      "url": "https://www.youtube.com/watch?v=4odef6bAKFs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.81,
+    "words": 7215,
+    "aligned": 7202,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 00:55"
   }
- ],
- "variants": [],
- "also_in": []
 }
