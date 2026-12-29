@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:m7OxxI1buUw",
- "vid": "m7OxxI1buUw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 251,
- "n_src": "manifest",
- "title": "الدرس 247: تتمة المكروهات المتعلقة بتجهيز الميت 05 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4894,
- "sha256": "566d584b809ddf291178514dd92512d9af20d30bbb91f8a069cadb2b0b7555e1",
- "nh": "356b12f11a0ed25672e091e8e9aa90254392dafeec7186cfb2dbd8a5a2afb064",
- "chars": 45156,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10+brain",
-  "mode": "6-chunks(9.23cps)",
-  "transcribed_at": "2026-12-29T14:35:13.720742+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "m7OxxI1buUw",
-   "url": "https://www.youtube.com/watch?v=m7OxxI1buUw"
+  "v": 1,
+  "lid": "yt:m7OxxI1buUw",
+  "vid": "m7OxxI1buUw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 251,
+  "n_src": "manifest",
+  "title": "الدرس 247: تتمة المكروهات المتعلقة بتجهيز الميت 05 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4894,
+  "sha256": "566d584b809ddf291178514dd92512d9af20d30bbb91f8a069cadb2b0b7555e1",
+  "nh": "356b12f11a0ed25672e091e8e9aa90254392dafeec7186cfb2dbd8a5a2afb064",
+  "chars": 45156,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10+brain",
+    "mode": "6-chunks(9.23cps)",
+    "transcribed_at": "2026-12-29T14:35:13.720742+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "m7OxxI1buUw",
+      "url": "https://www.youtube.com/watch?v=m7OxxI1buUw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9904,
+    "spoken_align_pct": 99.04,
+    "audio_span_pct": 99.88,
+    "words": 8430,
+    "aligned": 8331,
+    "interpolated": 81,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:52"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:z6fXL-QUwaw",
- "vid": "z6fXL-QUwaw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 241,
- "n_src": "manifest",
- "title": "الدرس 237: مندوبات التشييع والدفن | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3854,
- "sha256": "c8497d4f6415e48e6b8d9d116832f8ce03f02f0239dfa1abd5ef675f017af871",
- "nh": "c2146ebfef623ef25382db5d8837357aecd472500e9035bbaae953a3f7e9e2d9",
- "chars": 30026,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.79cps)",
-  "transcribed_at": "2026-12-29T13:36:43.886076+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "z6fXL-QUwaw",
-   "url": "https://www.youtube.com/watch?v=z6fXL-QUwaw"
+  "v": 1,
+  "lid": "yt:z6fXL-QUwaw",
+  "vid": "z6fXL-QUwaw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 241,
+  "n_src": "manifest",
+  "title": "الدرس 237: مندوبات التشييع والدفن | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3854,
+  "sha256": "c8497d4f6415e48e6b8d9d116832f8ce03f02f0239dfa1abd5ef675f017af871",
+  "nh": "c2146ebfef623ef25382db5d8837357aecd472500e9035bbaae953a3f7e9e2d9",
+  "chars": 30026,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.79cps)",
+    "transcribed_at": "2026-12-29T13:36:43.886076+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "z6fXL-QUwaw",
+      "url": "https://www.youtube.com/watch?v=z6fXL-QUwaw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9878,
+    "spoken_align_pct": 98.78,
+    "audio_span_pct": 99.85,
+    "words": 5729,
+    "aligned": 5649,
+    "interpolated": 70,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:39"
   }
- ],
- "variants": [],
- "also_in": []
 }

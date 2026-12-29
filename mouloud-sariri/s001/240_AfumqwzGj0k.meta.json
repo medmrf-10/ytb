@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:AfumqwzGj0k",
- "vid": "AfumqwzGj0k",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 240,
- "n_src": "manifest",
- "title": "الدرس 236: تتمة مستحبات الكفن 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5362,
- "sha256": "046acc82844596f0263a5822bb23f815c1d7b88b9e2d93a8401cb43bec3abe98",
- "nh": "928d3446b756cf091e051d52ac8996c03f3d5b5f4faecde79d21a77ec94c0a62",
- "chars": 42400,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.91cps)",
-  "transcribed_at": "2026-12-29T13:52:43.325926+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "AfumqwzGj0k",
-   "url": "https://www.youtube.com/watch?v=AfumqwzGj0k"
+  "v": 1,
+  "lid": "yt:AfumqwzGj0k",
+  "vid": "AfumqwzGj0k",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 240,
+  "n_src": "manifest",
+  "title": "الدرس 236: تتمة مستحبات الكفن 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5362,
+  "sha256": "046acc82844596f0263a5822bb23f815c1d7b88b9e2d93a8401cb43bec3abe98",
+  "nh": "928d3446b756cf091e051d52ac8996c03f3d5b5f4faecde79d21a77ec94c0a62",
+  "chars": 42400,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.91cps)",
+    "transcribed_at": "2026-12-29T13:52:43.325926+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "AfumqwzGj0k",
+      "url": "https://www.youtube.com/watch?v=AfumqwzGj0k"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9922,
+    "spoken_align_pct": 99.22,
+    "audio_span_pct": 99.89,
+    "words": 7966,
+    "aligned": 7889,
+    "interpolated": 62,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:38"
   }
- ],
- "variants": [],
- "also_in": []
 }

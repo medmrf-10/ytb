@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:JZGUcBQihDI",
- "vid": "JZGUcBQihDI",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 238,
- "n_src": "manifest",
- "title": "الدرس 234: تتمة مندوبات غسل الميت 02، ومستحبات الكفن | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5191,
- "sha256": "6c2dffc4c4cef0627863367ad38bd554ff79b11c214e47d882c99d5066b98835",
- "nh": "007d311291d03e75dccb642e04a050a9d02f43732200ac5dc8e52f542fecd9a7",
- "chars": 41169,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.93cps)",
-  "transcribed_at": "2026-12-29T14:16:31.905459+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "JZGUcBQihDI",
-   "url": "https://www.youtube.com/watch?v=JZGUcBQihDI"
+  "v": 1,
+  "lid": "yt:JZGUcBQihDI",
+  "vid": "JZGUcBQihDI",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 238,
+  "n_src": "manifest",
+  "title": "الدرس 234: تتمة مندوبات غسل الميت 02، ومستحبات الكفن | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5191,
+  "sha256": "6c2dffc4c4cef0627863367ad38bd554ff79b11c214e47d882c99d5066b98835",
+  "nh": "007d311291d03e75dccb642e04a050a9d02f43732200ac5dc8e52f542fecd9a7",
+  "chars": 41169,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.93cps)",
+    "transcribed_at": "2026-12-29T14:16:31.905459+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "JZGUcBQihDI",
+      "url": "https://www.youtube.com/watch?v=JZGUcBQihDI"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9935,
+    "spoken_align_pct": 99.35,
+    "audio_span_pct": 99.89,
+    "words": 7812,
+    "aligned": 7757,
+    "interpolated": 51,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:35"
   }
- ],
- "variants": [],
- "also_in": []
 }

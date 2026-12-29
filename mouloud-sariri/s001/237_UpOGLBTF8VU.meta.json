@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:UpOGLBTF8VU",
- "vid": "UpOGLBTF8VU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 237,
- "n_src": "manifest",
- "title": "الدرس 233: مندوبات غسل الميت | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5290,
- "sha256": "9e22eb8ee6085eb90ab750f5e427591dbd1f2a0fdf58895a44ff259cd65ecf06",
- "nh": "c5e8987bb83dceabd5002fb2d23b0e620cbd88bb9d873faa4bce4015a5e6cfd7",
- "chars": 41152,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.78cps)",
-  "transcribed_at": "2026-12-29T14:05:49.258492+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "UpOGLBTF8VU",
-   "url": "https://www.youtube.com/watch?v=UpOGLBTF8VU"
+  "v": 1,
+  "lid": "yt:UpOGLBTF8VU",
+  "vid": "UpOGLBTF8VU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 237,
+  "n_src": "manifest",
+  "title": "الدرس 233: مندوبات غسل الميت | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5290,
+  "sha256": "9e22eb8ee6085eb90ab750f5e427591dbd1f2a0fdf58895a44ff259cd65ecf06",
+  "nh": "c5e8987bb83dceabd5002fb2d23b0e620cbd88bb9d873faa4bce4015a5e6cfd7",
+  "chars": 41152,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.78cps)",
+    "transcribed_at": "2026-12-29T14:05:49.258492+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "UpOGLBTF8VU",
+      "url": "https://www.youtube.com/watch?v=UpOGLBTF8VU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9844,
+    "spoken_align_pct": 98.44,
+    "audio_span_pct": 99.88,
+    "words": 7700,
+    "aligned": 7558,
+    "interpolated": 120,
+    "unaligned_clusters_count": 3,
+    "local_agc_applied": false,
+    "at": "2026-12-29 17:34"
   }
- ],
- "variants": [],
- "also_in": []
 }
