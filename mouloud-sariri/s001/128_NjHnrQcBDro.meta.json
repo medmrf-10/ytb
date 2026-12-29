@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:NjHnrQcBDro",
- "vid": "NjHnrQcBDro",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 128,
- "n_src": "manifest",
- "title": "الدرس 125: حكم القيام في الصلاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4472,
- "sha256": "98f7e30cdbbb1bde5fc424341371c50125eb0908c5e36583d03a9cd39217f304",
- "nh": "b56b846c010a6a4e07cb9e105188acc6ca78fdf1443e1910e028c10cf0e43325",
- "chars": 37567,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "5-chunks(8.40cps)",
-  "transcribed_at": "2026-12-29T01:06:09.889282+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "NjHnrQcBDro",
-   "url": "https://www.youtube.com/watch?v=NjHnrQcBDro"
+  "v": 1,
+  "lid": "yt:NjHnrQcBDro",
+  "vid": "NjHnrQcBDro",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 128,
+  "n_src": "manifest",
+  "title": "الدرس 125: حكم القيام في الصلاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4472,
+  "sha256": "98f7e30cdbbb1bde5fc424341371c50125eb0908c5e36583d03a9cd39217f304",
+  "nh": "b56b846c010a6a4e07cb9e105188acc6ca78fdf1443e1910e028c10cf0e43325",
+  "chars": 37567,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "5-chunks(8.40cps)",
+    "transcribed_at": "2026-12-29T01:06:09.889282+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "NjHnrQcBDro",
+      "url": "https://www.youtube.com/watch?v=NjHnrQcBDro"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9864,
+    "spoken_align_pct": 98.64,
+    "audio_span_pct": 99.94,
+    "words": 7098,
+    "aligned": 6969,
+    "interpolated": 96,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:11"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:j16nQyRU3MM",
- "vid": "j16nQyRU3MM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 126,
- "n_src": "manifest",
- "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري/المحاضرة 123( مكروهات الصلاة/ تتمة )",
- "title_src": "yt_curated_s001",
- "dur_s": 5288,
- "sha256": "73d48744bae0599abcba925e04185f4838b235dad1ea2e909f360d3d2eb40f92",
- "nh": "c16b89f8b51ffaa31f89e2b34ff5672e06cea38b424e92c7b23d189d2ac693d6",
- "chars": 49415,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "6-chunks(9.34cps)",
-  "transcribed_at": "2026-12-29T00:54:19.421438+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "j16nQyRU3MM",
-   "url": "https://www.youtube.com/watch?v=j16nQyRU3MM"
+  "v": 1,
+  "lid": "yt:j16nQyRU3MM",
+  "vid": "j16nQyRU3MM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 126,
+  "n_src": "manifest",
+  "title": "شرح مختصر خليل: العلامة الفقيه مولود السريري/المحاضرة 123( مكروهات الصلاة/ تتمة )",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5288,
+  "sha256": "73d48744bae0599abcba925e04185f4838b235dad1ea2e909f360d3d2eb40f92",
+  "nh": "c16b89f8b51ffaa31f89e2b34ff5672e06cea38b424e92c7b23d189d2ac693d6",
+  "chars": 49415,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "6-chunks(9.34cps)",
+    "transcribed_at": "2026-12-29T00:54:19.421438+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "j16nQyRU3MM",
+      "url": "https://www.youtube.com/watch?v=j16nQyRU3MM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9942,
+    "spoken_align_pct": 99.42,
+    "audio_span_pct": 99.96,
+    "words": 9357,
+    "aligned": 9278,
+    "interpolated": 54,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:09"
   }
- ],
- "variants": [],
- "also_in": []
 }

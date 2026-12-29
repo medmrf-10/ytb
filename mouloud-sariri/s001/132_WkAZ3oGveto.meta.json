@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:WkAZ3oGveto",
- "vid": "WkAZ3oGveto",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 132,
- "n_src": "manifest",
- "title": "الدرس 129: قضاء الفائتة من الصلاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4348,
- "sha256": "ebc18a0f235160d8b1c62ac39b3e894a655bcb76faedd6c46404a91b42f028bc",
- "nh": "944c3331c3b0ed0a3409391ef088346b10c41f094726f8c7d513c7ccc89b70c8",
- "chars": 36395,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-high-mbco",
-  "mode": "5-chunks(8.37cps)",
-  "transcribed_at": "2026-12-29T01:22:37.188330+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "WkAZ3oGveto",
-   "url": "https://www.youtube.com/watch?v=WkAZ3oGveto"
+  "v": 1,
+  "lid": "yt:WkAZ3oGveto",
+  "vid": "WkAZ3oGveto",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 132,
+  "n_src": "manifest",
+  "title": "الدرس 129: قضاء الفائتة من الصلاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4348,
+  "sha256": "ebc18a0f235160d8b1c62ac39b3e894a655bcb76faedd6c46404a91b42f028bc",
+  "nh": "944c3331c3b0ed0a3409391ef088346b10c41f094726f8c7d513c7ccc89b70c8",
+  "chars": 36395,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-high-mbco",
+    "mode": "5-chunks(8.37cps)",
+    "transcribed_at": "2026-12-29T01:22:37.188330+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "WkAZ3oGveto",
+      "url": "https://www.youtube.com/watch?v=WkAZ3oGveto"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9921,
+    "spoken_align_pct": 99.21,
+    "audio_span_pct": 99.94,
+    "words": 6974,
+    "aligned": 6873,
+    "interpolated": 55,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-29 15:15"
   }
- ],
- "variants": [],
- "also_in": []
 }
