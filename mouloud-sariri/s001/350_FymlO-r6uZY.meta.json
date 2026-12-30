@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:FymlO-r6uZY",
- "vid": "FymlO-r6uZY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 350,
- "n_src": "manifest",
- "title": "الدرس 346: كتاب الصيام - بما يثبت به رمضان | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4081,
- "sha256": "521dbacf0f3fa166a25cafd66f5722fb3dfb34835d6e823b273a7d9281365a6a",
- "nh": "690936c7c3a6e2d9678f23c1d91076598387f94d2674fad97c760209cfa45a0f",
- "chars": 34073,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.35cps)",
-  "transcribed_at": "2026-12-30T00:27:26.312384+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "FymlO-r6uZY",
-   "url": "https://www.youtube.com/watch?v=FymlO-r6uZY"
+  "v": 1,
+  "lid": "yt:FymlO-r6uZY",
+  "vid": "FymlO-r6uZY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 350,
+  "n_src": "manifest",
+  "title": "الدرس 346: كتاب الصيام - بما يثبت به رمضان | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4081,
+  "sha256": "521dbacf0f3fa166a25cafd66f5722fb3dfb34835d6e823b273a7d9281365a6a",
+  "nh": "690936c7c3a6e2d9678f23c1d91076598387f94d2674fad97c760209cfa45a0f",
+  "chars": 34073,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.35cps)",
+    "transcribed_at": "2026-12-30T00:27:26.312384+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "FymlO-r6uZY",
+      "url": "https://www.youtube.com/watch?v=FymlO-r6uZY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9983,
+    "spoken_align_pct": 99.83,
+    "audio_span_pct": 100.0,
+    "words": 6336,
+    "aligned": 6320,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:24"
   }
- ],
- "variants": [],
- "also_in": []
 }
