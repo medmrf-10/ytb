@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:CytlrNKJf1U",
- "vid": "CytlrNKJf1U",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 372,
- "n_src": "manifest",
- "title": "الدرس 368: كتاب الصيام -  القضاء في الفرض مطلقا - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5037,
- "sha256": "a6a2ee2d597eb20e6a71d02d761ddb9534c448b76eb81df006d891b4543d6474",
- "nh": "436023ba19966db705240f3869b7d14acef7141dea77d5696a8c50ce96f73077",
- "chars": 42472,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.43cps)",
-  "transcribed_at": "2026-12-30T01:08:20.075872+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "CytlrNKJf1U",
-   "url": "https://www.youtube.com/watch?v=CytlrNKJf1U"
+  "v": 1,
+  "lid": "yt:CytlrNKJf1U",
+  "vid": "CytlrNKJf1U",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 372,
+  "n_src": "manifest",
+  "title": "الدرس 368: كتاب الصيام -  القضاء في الفرض مطلقا - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5037,
+  "sha256": "a6a2ee2d597eb20e6a71d02d761ddb9534c448b76eb81df006d891b4543d6474",
+  "nh": "436023ba19966db705240f3869b7d14acef7141dea77d5696a8c50ce96f73077",
+  "chars": 42472,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.43cps)",
+    "transcribed_at": "2026-12-30T01:08:20.075872+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "CytlrNKJf1U",
+      "url": "https://www.youtube.com/watch?v=CytlrNKJf1U"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.84,
+    "words": 8152,
+    "aligned": 8142,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:17"
   }
- ],
- "variants": [],
- "also_in": []
 }
