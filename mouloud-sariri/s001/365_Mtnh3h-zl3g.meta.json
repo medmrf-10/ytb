@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Mtnh3h-zl3g",
- "vid": "Mtnh3h-zl3g",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 365,
- "n_src": "manifest",
- "title": "الدرس 361: كتاب الصيام - النية في الصوم - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4583,
- "sha256": "e01f89a88d298e4583ca2e87ddbfffe8d8f9653b2b04cdc2130e6957f7e37553",
- "nh": "5d242aa15f908b5067d38ce86f46163d4a24ed141ff34aa75682c2bc72ed7e67",
- "chars": 36072,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.87cps)",
-  "transcribed_at": "2026-12-30T00:54:28.787649+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Mtnh3h-zl3g",
-   "url": "https://www.youtube.com/watch?v=Mtnh3h-zl3g"
+  "v": 1,
+  "lid": "yt:Mtnh3h-zl3g",
+  "vid": "Mtnh3h-zl3g",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 365,
+  "n_src": "manifest",
+  "title": "الدرس 361: كتاب الصيام - النية في الصوم - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4583,
+  "sha256": "e01f89a88d298e4583ca2e87ddbfffe8d8f9653b2b04cdc2130e6957f7e37553",
+  "nh": "5d242aa15f908b5067d38ce86f46163d4a24ed141ff34aa75682c2bc72ed7e67",
+  "chars": 36072,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.87cps)",
+    "transcribed_at": "2026-12-30T00:54:28.787649+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Mtnh3h-zl3g",
+      "url": "https://www.youtube.com/watch?v=Mtnh3h-zl3g"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.82,
+    "words": 6746,
+    "aligned": 6733,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:00"
   }
- ],
- "variants": [],
- "also_in": []
 }

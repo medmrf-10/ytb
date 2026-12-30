@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:y-xD7PRPJU8",
- "vid": "y-xD7PRPJU8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 368,
- "n_src": "manifest",
- "title": "الدرس 364: كتاب الصيام -  مفسدات الصوم - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3629,
- "sha256": "a94b6c0669e355bdc04781cd32b3c37279cc46e95498300ffb3ac52706947b53",
- "nh": "e3a417db6595cd1610ed87f3865eb76a650acf040d9f0e29a15e1bde2a0f6930",
- "chars": 30861,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.50cps)",
-  "transcribed_at": "2026-12-30T00:57:24.761289+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "y-xD7PRPJU8",
-   "url": "https://www.youtube.com/watch?v=y-xD7PRPJU8"
+  "v": 1,
+  "lid": "yt:y-xD7PRPJU8",
+  "vid": "y-xD7PRPJU8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 368,
+  "n_src": "manifest",
+  "title": "الدرس 364: كتاب الصيام -  مفسدات الصوم - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3629,
+  "sha256": "a94b6c0669e355bdc04781cd32b3c37279cc46e95498300ffb3ac52706947b53",
+  "nh": "e3a417db6595cd1610ed87f3865eb76a650acf040d9f0e29a15e1bde2a0f6930",
+  "chars": 30861,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.50cps)",
+    "transcribed_at": "2026-12-30T00:57:24.761289+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "y-xD7PRPJU8",
+      "url": "https://www.youtube.com/watch?v=y-xD7PRPJU8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9975,
+    "spoken_align_pct": 99.75,
+    "audio_span_pct": 99.79,
+    "words": 5956,
+    "aligned": 5923,
+    "interpolated": 15,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:05"
   }
- ],
- "variants": [],
- "also_in": []
 }
