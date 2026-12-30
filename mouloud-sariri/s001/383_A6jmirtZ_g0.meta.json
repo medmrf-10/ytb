@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:A6jmirtZ_g0",
- "vid": "A6jmirtZ_g0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 383,
- "n_src": "manifest",
- "title": "الدرس 379: كتاب الصيام - من يباح له الفطر - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4220,
- "sha256": "2ffcfe9a3046a05c5ba98ebfc0033ce5651152a0cdb54805bba80efdd6e06d7d",
- "nh": "85719d5a4c24a6d3c84082312c0a79b5f2ae7f691b3938540a71377ab409339d",
- "chars": 34957,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.28cps)",
-  "transcribed_at": "2026-12-30T01:25:13.993595+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "A6jmirtZ_g0",
-   "url": "https://www.youtube.com/watch?v=A6jmirtZ_g0"
+  "v": 1,
+  "lid": "yt:A6jmirtZ_g0",
+  "vid": "A6jmirtZ_g0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 383,
+  "n_src": "manifest",
+  "title": "الدرس 379: كتاب الصيام - من يباح له الفطر - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4220,
+  "sha256": "2ffcfe9a3046a05c5ba98ebfc0033ce5651152a0cdb54805bba80efdd6e06d7d",
+  "nh": "85719d5a4c24a6d3c84082312c0a79b5f2ae7f691b3938540a71377ab409339d",
+  "chars": 34957,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.28cps)",
+    "transcribed_at": "2026-12-30T01:25:13.993595+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "A6jmirtZ_g0",
+      "url": "https://www.youtube.com/watch?v=A6jmirtZ_g0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9983,
+    "spoken_align_pct": 99.83,
+    "audio_span_pct": 99.81,
+    "words": 6609,
+    "aligned": 6596,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:45"
   }
- ],
- "variants": [],
- "also_in": []
 }

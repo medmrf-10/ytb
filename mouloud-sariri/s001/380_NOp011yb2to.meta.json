@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:NOp011yb2to",
- "vid": "NOp011yb2to",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 380,
- "n_src": "manifest",
- "title": "الدرس 376: كتاب الصيام - ما يجوز للصائم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3870,
- "sha256": "33f93de0b8709a6bfa30f322face2314f17ecd180e8e863af764277cb0ab1685",
- "nh": "43088271e2a4f9196b3e824569c7136c393cc53eaf2cbba7a6e23111e5779142",
- "chars": 32048,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.28cps)",
-  "transcribed_at": "2026-12-30T01:18:34.431955+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "NOp011yb2to",
-   "url": "https://www.youtube.com/watch?v=NOp011yb2to"
+  "v": 1,
+  "lid": "yt:NOp011yb2to",
+  "vid": "NOp011yb2to",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 380,
+  "n_src": "manifest",
+  "title": "الدرس 376: كتاب الصيام - ما يجوز للصائم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3870,
+  "sha256": "33f93de0b8709a6bfa30f322face2314f17ecd180e8e863af764277cb0ab1685",
+  "nh": "43088271e2a4f9196b3e824569c7136c393cc53eaf2cbba7a6e23111e5779142",
+  "chars": 32048,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.28cps)",
+    "transcribed_at": "2026-12-30T01:18:34.431955+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "NOp011yb2to",
+      "url": "https://www.youtube.com/watch?v=NOp011yb2to"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9969,
+    "spoken_align_pct": 99.69,
+    "audio_span_pct": 99.78,
+    "words": 6209,
+    "aligned": 6180,
+    "interpolated": 19,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:39"
   }
- ],
- "variants": [],
- "also_in": []
 }
