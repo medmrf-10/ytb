@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:fhUZDqsYlyw",
- "vid": "fhUZDqsYlyw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 387,
- "n_src": "manifest",
- "title": "الدرس 383: كتاب الصيام - نذر الصوم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5141,
- "sha256": "63c5d67276d0e5f5d6dccf01cdb2ed64621318fd4c1159a95eb5ab3f91164052",
- "nh": "c70233d7f124af1ab67f80c1fb5b63376081bbfe1f75d04b8e45b79eb195ab14",
- "chars": 44631,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.68cps)",
-  "transcribed_at": "2026-12-30T15:56:23.209235+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "fhUZDqsYlyw",
-   "url": "https://www.youtube.com/watch?v=fhUZDqsYlyw"
+  "v": 1,
+  "lid": "yt:fhUZDqsYlyw",
+  "vid": "fhUZDqsYlyw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 387,
+  "n_src": "manifest",
+  "title": "الدرس 383: كتاب الصيام - نذر الصوم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5141,
+  "sha256": "63c5d67276d0e5f5d6dccf01cdb2ed64621318fd4c1159a95eb5ab3f91164052",
+  "nh": "c70233d7f124af1ab67f80c1fb5b63376081bbfe1f75d04b8e45b79eb195ab14",
+  "chars": 44631,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.68cps)",
+    "transcribed_at": "2026-12-30T15:56:23.209235+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "fhUZDqsYlyw",
+      "url": "https://www.youtube.com/watch?v=fhUZDqsYlyw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.82,
+    "words": 8477,
+    "aligned": 8470,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 17:59"
   }
- ],
- "variants": [],
- "also_in": []
 }

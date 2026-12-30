@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:22j3azE7Zrs",
- "vid": "22j3azE7Zrs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 386,
- "n_src": "manifest",
- "title": "الدرس 382: كتاب الصيام - قضاء رمضان ـ تتمة -  نذر الصوم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6021,
- "sha256": "2f71a9ca0eddb4ed673f32c29e8054cba7bbdf2e1d14d9a514a3ebbc2b3a2f83",
- "nh": "e6db2936d412cf39f4fa7f02e6a4be2119c93dd6fb8da707981fad1fe3ca1736",
- "chars": 52739,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.76cps)",
-  "transcribed_at": "2026-12-30T15:56:59.938184+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "22j3azE7Zrs",
-   "url": "https://www.youtube.com/watch?v=22j3azE7Zrs"
+  "v": 1,
+  "lid": "yt:22j3azE7Zrs",
+  "vid": "22j3azE7Zrs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 386,
+  "n_src": "manifest",
+  "title": "الدرس 382: كتاب الصيام - قضاء رمضان ـ تتمة -  نذر الصوم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6021,
+  "sha256": "2f71a9ca0eddb4ed673f32c29e8054cba7bbdf2e1d14d9a514a3ebbc2b3a2f83",
+  "nh": "e6db2936d412cf39f4fa7f02e6a4be2119c93dd6fb8da707981fad1fe3ca1736",
+  "chars": 52739,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.76cps)",
+    "transcribed_at": "2026-12-30T15:56:59.938184+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "22j3azE7Zrs",
+      "url": "https://www.youtube.com/watch?v=22j3azE7Zrs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9979,
+    "spoken_align_pct": 99.79,
+    "audio_span_pct": 99.87,
+    "words": 10231,
+    "aligned": 10196,
+    "interpolated": 21,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 17:56"
   }
- ],
- "variants": [],
- "also_in": []
 }

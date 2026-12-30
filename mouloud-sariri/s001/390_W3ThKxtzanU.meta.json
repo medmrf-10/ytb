@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:W3ThKxtzanU",
- "vid": "W3ThKxtzanU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 390,
- "n_src": "manifest",
- "title": "الدرس 386: كتاب الصيام - باب الاعتكاف - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 6179,
- "sha256": "e0943516e08f029d2fa89cad171051dbf4780eff3dee0241e8a9103a4bfeb9ab",
- "nh": "9bd50fd5482530e599eed6d630faf0777fb8db21c0b80b33f77187b8742fec69",
- "chars": 50276,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.14cps)",
-  "transcribed_at": "2026-12-30T16:11:44.193797+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "W3ThKxtzanU",
-   "url": "https://www.youtube.com/watch?v=W3ThKxtzanU"
+  "v": 1,
+  "lid": "yt:W3ThKxtzanU",
+  "vid": "W3ThKxtzanU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 390,
+  "n_src": "manifest",
+  "title": "الدرس 386: كتاب الصيام - باب الاعتكاف - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6179,
+  "sha256": "e0943516e08f029d2fa89cad171051dbf4780eff3dee0241e8a9103a4bfeb9ab",
+  "nh": "9bd50fd5482530e599eed6d630faf0777fb8db21c0b80b33f77187b8742fec69",
+  "chars": 50276,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.14cps)",
+    "transcribed_at": "2026-12-30T16:11:44.193797+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "W3ThKxtzanU",
+      "url": "https://www.youtube.com/watch?v=W3ThKxtzanU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9971,
+    "spoken_align_pct": 99.71,
+    "audio_span_pct": 99.87,
+    "words": 9394,
+    "aligned": 9359,
+    "interpolated": 27,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 18:02"
   }
- ],
- "variants": [],
- "also_in": []
 }

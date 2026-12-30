@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:IcrJiMC9Yb8",
- "vid": "IcrJiMC9Yb8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 353,
- "n_src": "manifest",
- "title": "الدرس 349: كتاب الصيام - رؤية الهلال بالنهار٫صوم يوم الشك | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4404,
- "sha256": "bc89119858cc74f616cee737ad23ae74880f48f5974559cfc861768d323bbfc1",
- "nh": "cf8db2e4aab151342d66bec61a2dba56750a8b9fd7c437132a8def4302ab954c",
- "chars": 36696,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.33cps)",
-  "transcribed_at": "2026-12-30T15:35:12.831891+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "IcrJiMC9Yb8",
-   "url": "https://www.youtube.com/watch?v=IcrJiMC9Yb8"
+  "v": 1,
+  "lid": "yt:IcrJiMC9Yb8",
+  "vid": "IcrJiMC9Yb8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 353,
+  "n_src": "manifest",
+  "title": "الدرس 349: كتاب الصيام - رؤية الهلال بالنهار٫صوم يوم الشك | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4404,
+  "sha256": "bc89119858cc74f616cee737ad23ae74880f48f5974559cfc861768d323bbfc1",
+  "nh": "cf8db2e4aab151342d66bec61a2dba56750a8b9fd7c437132a8def4302ab954c",
+  "chars": 36696,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.33cps)",
+    "transcribed_at": "2026-12-30T15:35:12.831891+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "IcrJiMC9Yb8",
+      "url": "https://www.youtube.com/watch?v=IcrJiMC9Yb8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.81,
+    "words": 7075,
+    "aligned": 7059,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 17:41"
   }
- ],
- "variants": [],
- "also_in": []
 }

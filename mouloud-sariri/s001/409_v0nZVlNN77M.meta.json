@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:v0nZVlNN77M",
- "vid": "v0nZVlNN77M",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 409,
- "n_src": "manifest",
- "title": "الدرس 405: كتاب الحج - حكم الحج بالحرام من يقدم ؟ | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5164,
- "sha256": "c581f94a8e7cd960e128b05ba2abeb3f20c39d700fd90a0dc2bb5a1d9e6e2515",
- "nh": "3c6689c04369a6d4022ddac8594445ba9d5a57f15ea413e1c1951fac9094d721",
- "chars": 43576,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.44cps)",
-  "transcribed_at": "2026-12-30T16:30:11.665952+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "v0nZVlNN77M",
-   "url": "https://www.youtube.com/watch?v=v0nZVlNN77M"
+  "v": 1,
+  "lid": "yt:v0nZVlNN77M",
+  "vid": "v0nZVlNN77M",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 409,
+  "n_src": "manifest",
+  "title": "الدرس 405: كتاب الحج - حكم الحج بالحرام من يقدم ؟ | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5164,
+  "sha256": "c581f94a8e7cd960e128b05ba2abeb3f20c39d700fd90a0dc2bb5a1d9e6e2515",
+  "nh": "3c6689c04369a6d4022ddac8594445ba9d5a57f15ea413e1c1951fac9094d721",
+  "chars": 43576,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.44cps)",
+    "transcribed_at": "2026-12-30T16:30:11.665952+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "v0nZVlNN77M",
+      "url": "https://www.youtube.com/watch?v=v0nZVlNN77M"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9974,
+    "spoken_align_pct": 99.74,
+    "audio_span_pct": 99.84,
+    "words": 8231,
+    "aligned": 8195,
+    "interpolated": 21,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 18:13"
   }
- ],
- "variants": [],
- "also_in": []
 }
