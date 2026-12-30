@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ObtA5AMnkmQ",
- "vid": "ObtA5AMnkmQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 328,
- "n_src": "manifest",
- "title": "الدرس 324: من تصرف له الزكاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4432,
- "sha256": "2e781f9212c968a4ffa5e3f1395399be5572d1ac924c29ca3570cdd74f780c06",
- "nh": "e59efd96a87e571c2126a2f83ef4836e034ad2ee735c2a666410224c54f8ce18",
- "chars": 36490,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.23cps)",
-  "transcribed_at": "2026-12-29T23:43:44.906663+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ObtA5AMnkmQ",
-   "url": "https://www.youtube.com/watch?v=ObtA5AMnkmQ"
+  "v": 1,
+  "lid": "yt:ObtA5AMnkmQ",
+  "vid": "ObtA5AMnkmQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 328,
+  "n_src": "manifest",
+  "title": "الدرس 324: من تصرف له الزكاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4432,
+  "sha256": "2e781f9212c968a4ffa5e3f1395399be5572d1ac924c29ca3570cdd74f780c06",
+  "nh": "e59efd96a87e571c2126a2f83ef4836e034ad2ee735c2a666410224c54f8ce18",
+  "chars": 36490,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.23cps)",
+    "transcribed_at": "2026-12-29T23:43:44.906663+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ObtA5AMnkmQ",
+      "url": "https://www.youtube.com/watch?v=ObtA5AMnkmQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.82,
+    "words": 6976,
+    "aligned": 6968,
+    "interpolated": 6,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 01:27"
   }
- ],
- "variants": [],
- "also_in": []
 }
