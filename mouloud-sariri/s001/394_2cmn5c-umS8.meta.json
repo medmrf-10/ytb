@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:2cmn5c-umS8",
- "vid": "2cmn5c-umS8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 394,
- "n_src": "manifest",
- "title": "الدرس 390: كتاب الصيام - باب الاعتكاف - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4175,
- "sha256": "c5f8bb65a4d6011374d1fa24dae4ae22f6ac9190df9e5fa16dd86e908abfc5bb",
- "nh": "0c3d5ff062f4d3b9de08a8c6e95a5e675106126c71c8fc712e401fc5fbb944bd",
- "chars": 33961,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.13cps)",
-  "transcribed_at": "2026-12-30T01:43:12.003334+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "2cmn5c-umS8",
-   "url": "https://www.youtube.com/watch?v=2cmn5c-umS8"
+  "v": 1,
+  "lid": "yt:2cmn5c-umS8",
+  "vid": "2cmn5c-umS8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 394,
+  "n_src": "manifest",
+  "title": "الدرس 390: كتاب الصيام - باب الاعتكاف - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4175,
+  "sha256": "c5f8bb65a4d6011374d1fa24dae4ae22f6ac9190df9e5fa16dd86e908abfc5bb",
+  "nh": "0c3d5ff062f4d3b9de08a8c6e95a5e675106126c71c8fc712e401fc5fbb944bd",
+  "chars": 33961,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.13cps)",
+    "transcribed_at": "2026-12-30T01:43:12.003334+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "2cmn5c-umS8",
+      "url": "https://www.youtube.com/watch?v=2cmn5c-umS8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 1.0,
+    "spoken_align_pct": 100.0,
+    "audio_span_pct": 99.94,
+    "words": 6399,
+    "aligned": 6397,
+    "interpolated": 0,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 04:08"
   }
- ],
- "variants": [],
- "also_in": []
 }
