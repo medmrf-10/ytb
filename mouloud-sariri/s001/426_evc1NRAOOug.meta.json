@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:evc1NRAOOug",
- "vid": "evc1NRAOOug",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 426,
- "n_src": "manifest",
- "title": "الدرس 422: كتاب الحج - مواقيت الحج - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3745,
- "sha256": "53dab318da27ed70ef39d8523e5666ad951c82214c9147a1f3648205dde438cf",
- "nh": "fd7bb5676790df09327c7e698fabb4456ef21e2da0c8f25465b7dd32cc623be1",
- "chars": 29175,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.79cps)",
-  "transcribed_at": "2026-12-30T02:30:23.883070+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "evc1NRAOOug",
-   "url": "https://www.youtube.com/watch?v=evc1NRAOOug"
+  "v": 1,
+  "lid": "yt:evc1NRAOOug",
+  "vid": "evc1NRAOOug",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 426,
+  "n_src": "manifest",
+  "title": "الدرس 422: كتاب الحج - مواقيت الحج - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3745,
+  "sha256": "53dab318da27ed70ef39d8523e5666ad951c82214c9147a1f3648205dde438cf",
+  "nh": "fd7bb5676790df09327c7e698fabb4456ef21e2da0c8f25465b7dd32cc623be1",
+  "chars": 29175,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.79cps)",
+    "transcribed_at": "2026-12-30T02:30:23.883070+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "evc1NRAOOug",
+      "url": "https://www.youtube.com/watch?v=evc1NRAOOug"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.998,
+    "spoken_align_pct": 99.8,
+    "audio_span_pct": 99.79,
+    "words": 5574,
+    "aligned": 5547,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 05:14"
   }
- ],
- "variants": [],
- "also_in": []
 }

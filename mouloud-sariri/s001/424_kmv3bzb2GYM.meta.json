@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:kmv3bzb2GYM",
- "vid": "kmv3bzb2GYM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 424,
- "n_src": "manifest",
- "title": "الدرس 420: كتاب الحج - الوصية بالحج - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5305,
- "sha256": "82e5d4b98c01714f737e8bfbe2120ce1528b735b920da5a46416f5d16e37a428",
- "nh": "a5540902fd3aafbdc02255b13778deb31e6754d607d88f7a428412b98802bbe7",
- "chars": 43144,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.13cps)",
-  "transcribed_at": "2026-12-30T02:31:56.290929+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "kmv3bzb2GYM",
-   "url": "https://www.youtube.com/watch?v=kmv3bzb2GYM"
+  "v": 1,
+  "lid": "yt:kmv3bzb2GYM",
+  "vid": "kmv3bzb2GYM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 424,
+  "n_src": "manifest",
+  "title": "الدرس 420: كتاب الحج - الوصية بالحج - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5305,
+  "sha256": "82e5d4b98c01714f737e8bfbe2120ce1528b735b920da5a46416f5d16e37a428",
+  "nh": "a5540902fd3aafbdc02255b13778deb31e6754d607d88f7a428412b98802bbe7",
+  "chars": 43144,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.13cps)",
+    "transcribed_at": "2026-12-30T02:31:56.290929+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "kmv3bzb2GYM",
+      "url": "https://www.youtube.com/watch?v=kmv3bzb2GYM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.85,
+    "words": 8074,
+    "aligned": 8054,
+    "interpolated": 13,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 05:09"
   }
- ],
- "variants": [],
- "also_in": []
 }

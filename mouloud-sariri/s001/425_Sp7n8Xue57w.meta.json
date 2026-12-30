@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Sp7n8Xue57w",
- "vid": "Sp7n8Xue57w",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 425,
- "n_src": "manifest",
- "title": "الدرس 421: كتاب الحج - مواقيت الحج | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4372,
- "sha256": "3445fbb0f01aa5027603712e0a861ec89d42c8d78ffba4df7926db3f86985aed",
- "nh": "33111d7eb3fd691ef2ed67569af8feda1f16a73661f56a44a44b4036e32859fd",
- "chars": 36503,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.35cps)",
-  "transcribed_at": "2026-12-30T02:30:02.830627+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Sp7n8Xue57w",
-   "url": "https://www.youtube.com/watch?v=Sp7n8Xue57w"
+  "v": 1,
+  "lid": "yt:Sp7n8Xue57w",
+  "vid": "Sp7n8Xue57w",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 425,
+  "n_src": "manifest",
+  "title": "الدرس 421: كتاب الحج - مواقيت الحج | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4372,
+  "sha256": "3445fbb0f01aa5027603712e0a861ec89d42c8d78ffba4df7926db3f86985aed",
+  "nh": "33111d7eb3fd691ef2ed67569af8feda1f16a73661f56a44a44b4036e32859fd",
+  "chars": 36503,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.35cps)",
+    "transcribed_at": "2026-12-30T02:30:02.830627+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Sp7n8Xue57w",
+      "url": "https://www.youtube.com/watch?v=Sp7n8Xue57w"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9979,
+    "spoken_align_pct": 99.79,
+    "audio_span_pct": 99.8,
+    "words": 6986,
+    "aligned": 6967,
+    "interpolated": 15,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 05:11"
   }
- ],
- "variants": [],
- "also_in": []
 }
