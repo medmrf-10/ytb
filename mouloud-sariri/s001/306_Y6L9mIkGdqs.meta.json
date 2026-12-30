@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Y6L9mIkGdqs",
- "vid": "Y6L9mIkGdqs",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 306,
- "n_src": "manifest",
- "title": "الدرس 302: تتمة أحكام زكاة الدين 07 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3308,
- "sha256": "053198772cfbfd1be3e0d5f99e6afc65b3703b2d5f3fe202d5b50772a14b5bd1",
- "nh": "2710f99ae9d678e612484a2a3f6f069e0a0515c1ee6b1ec2e612e9ef91e8cca8",
- "chars": 25524,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.72cps)",
-  "transcribed_at": "2026-12-30T14:28:35.899879+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Y6L9mIkGdqs",
-   "url": "https://www.youtube.com/watch?v=Y6L9mIkGdqs"
+  "v": 1,
+  "lid": "yt:Y6L9mIkGdqs",
+  "vid": "Y6L9mIkGdqs",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 306,
+  "n_src": "manifest",
+  "title": "الدرس 302: تتمة أحكام زكاة الدين 07 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3308,
+  "sha256": "053198772cfbfd1be3e0d5f99e6afc65b3703b2d5f3fe202d5b50772a14b5bd1",
+  "nh": "2710f99ae9d678e612484a2a3f6f069e0a0515c1ee6b1ec2e612e9ef91e8cca8",
+  "chars": 25524,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.72cps)",
+    "transcribed_at": "2026-12-30T14:28:35.899879+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Y6L9mIkGdqs",
+      "url": "https://www.youtube.com/watch?v=Y6L9mIkGdqs"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9992,
+    "spoken_align_pct": 99.92,
+    "audio_span_pct": 99.94,
+    "words": 4851,
+    "aligned": 4847,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 16:40"
   }
- ],
- "variants": [],
- "also_in": []
 }

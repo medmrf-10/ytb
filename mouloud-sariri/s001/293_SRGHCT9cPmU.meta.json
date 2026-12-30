@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:SRGHCT9cPmU",
- "vid": "SRGHCT9cPmU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 293,
- "n_src": "manifest",
- "title": "الدرس 289: أنواع نماء العين | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4764,
- "sha256": "f9adcc7fd8b37b030f4daed9dfc817d24f3d7338faff8ed74f62860b1c394a1b",
- "nh": "f2cf22e6fe4946eec5e0f181fc25da51dac38128e0970eded98420f887ee8dbc",
- "chars": 37125,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.79cps)",
-  "transcribed_at": "2026-12-30T14:19:42.207283+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "SRGHCT9cPmU",
-   "url": "https://www.youtube.com/watch?v=SRGHCT9cPmU"
+  "v": 1,
+  "lid": "yt:SRGHCT9cPmU",
+  "vid": "SRGHCT9cPmU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 293,
+  "n_src": "manifest",
+  "title": "الدرس 289: أنواع نماء العين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4764,
+  "sha256": "f9adcc7fd8b37b030f4daed9dfc817d24f3d7338faff8ed74f62860b1c394a1b",
+  "nh": "f2cf22e6fe4946eec5e0f181fc25da51dac38128e0970eded98420f887ee8dbc",
+  "chars": 37125,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.79cps)",
+    "transcribed_at": "2026-12-30T14:19:42.207283+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "SRGHCT9cPmU",
+      "url": "https://www.youtube.com/watch?v=SRGHCT9cPmU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.83,
+    "words": 7135,
+    "aligned": 7061,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 16:29"
   }
- ],
- "variants": [],
- "also_in": []
 }
