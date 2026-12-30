@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:u3PIYc6ENNA",
- "vid": "u3PIYc6ENNA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 348,
- "n_src": "manifest",
- "title": "الدرس 344: كتاب الزكاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5947,
- "sha256": "8cae583c8e631db96508c98445cbc74dc31a1d70adc092a4479c17256fe6c2b6",
- "nh": "474c82437ba23dae794b6ed2242d800cfb57e0c1568bc9eb13f34c108e21a17f",
- "chars": 47204,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(7.94cps)",
-  "transcribed_at": "2026-12-30T00:26:49.375457+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "u3PIYc6ENNA",
-   "url": "https://www.youtube.com/watch?v=u3PIYc6ENNA"
+  "v": 1,
+  "lid": "yt:u3PIYc6ENNA",
+  "vid": "u3PIYc6ENNA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 348,
+  "n_src": "manifest",
+  "title": "الدرس 344: كتاب الزكاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5947,
+  "sha256": "8cae583c8e631db96508c98445cbc74dc31a1d70adc092a4479c17256fe6c2b6",
+  "nh": "474c82437ba23dae794b6ed2242d800cfb57e0c1568bc9eb13f34c108e21a17f",
+  "chars": 47204,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(7.94cps)",
+    "transcribed_at": "2026-12-30T00:26:49.375457+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "u3PIYc6ENNA",
+      "url": "https://www.youtube.com/watch?v=u3PIYc6ENNA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.999,
+    "spoken_align_pct": 99.9,
+    "audio_span_pct": 99.87,
+    "words": 8967,
+    "aligned": 8958,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:19"
   }
- ],
- "variants": [],
- "also_in": []
 }
