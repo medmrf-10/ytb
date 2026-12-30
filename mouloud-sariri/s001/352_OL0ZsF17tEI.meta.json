@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:OL0ZsF17tEI",
- "vid": "OL0ZsF17tEI",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 352,
- "n_src": "manifest",
- "title": "الدرس 348: كتاب الصيام | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4520,
- "sha256": "ea4d6e0a4d55b43cc1955b6b6f127dc98f18f0e344330336c41fc388ff6a394f",
- "nh": "4042c2f0abf99e358963ac52c1abdf4d4b1f1940cc0c633fb346d1d2afeeb158",
- "chars": 39168,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.67cps)",
-  "transcribed_at": "2026-12-30T00:32:08.525919+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "OL0ZsF17tEI",
-   "url": "https://www.youtube.com/watch?v=OL0ZsF17tEI"
+  "v": 1,
+  "lid": "yt:OL0ZsF17tEI",
+  "vid": "OL0ZsF17tEI",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 352,
+  "n_src": "manifest",
+  "title": "الدرس 348: كتاب الصيام | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4520,
+  "sha256": "ea4d6e0a4d55b43cc1955b6b6f127dc98f18f0e344330336c41fc388ff6a394f",
+  "nh": "4042c2f0abf99e358963ac52c1abdf4d4b1f1940cc0c633fb346d1d2afeeb158",
+  "chars": 39168,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.67cps)",
+    "transcribed_at": "2026-12-30T00:32:08.525919+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "OL0ZsF17tEI",
+      "url": "https://www.youtube.com/watch?v=OL0ZsF17tEI"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9995,
+    "spoken_align_pct": 99.95,
+    "audio_span_pct": 99.81,
+    "words": 7350,
+    "aligned": 7336,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:26"
   }
- ],
- "variants": [],
- "also_in": []
 }

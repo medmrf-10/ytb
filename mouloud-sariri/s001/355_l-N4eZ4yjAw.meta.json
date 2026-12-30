@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:l-N4eZ4yjAw",
- "vid": "l-N4eZ4yjAw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 355,
- "n_src": "manifest",
- "title": "الدرس 351: كتاب الصيام - زوال العذر المبيح الفطر بالنهار- تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3896,
- "sha256": "688c7728f4c512b481f51f20c29ccd9b9bd6c9e65b99d76798f4510cf447583f",
- "nh": "1de990887a3e71d70ffd2600d14545bb6a399267cd09aaf3576e64d1d7123923",
- "chars": 32504,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.34cps)",
-  "transcribed_at": "2026-12-30T00:33:18.607905+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "l-N4eZ4yjAw",
-   "url": "https://www.youtube.com/watch?v=l-N4eZ4yjAw"
+  "v": 1,
+  "lid": "yt:l-N4eZ4yjAw",
+  "vid": "l-N4eZ4yjAw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 355,
+  "n_src": "manifest",
+  "title": "الدرس 351: كتاب الصيام - زوال العذر المبيح الفطر بالنهار- تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3896,
+  "sha256": "688c7728f4c512b481f51f20c29ccd9b9bd6c9e65b99d76798f4510cf447583f",
+  "nh": "1de990887a3e71d70ffd2600d14545bb6a399267cd09aaf3576e64d1d7123923",
+  "chars": 32504,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.34cps)",
+    "transcribed_at": "2026-12-30T00:33:18.607905+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "l-N4eZ4yjAw",
+      "url": "https://www.youtube.com/watch?v=l-N4eZ4yjAw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9979,
+    "spoken_align_pct": 99.79,
+    "audio_span_pct": 99.72,
+    "words": 6220,
+    "aligned": 6206,
+    "interpolated": 13,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:31"
   }
- ],
- "variants": [],
- "also_in": []
 }

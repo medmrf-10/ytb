@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:tNwX-nEGuCg",
- "vid": "tNwX-nEGuCg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 354,
- "n_src": "manifest",
- "title": "الدرس 350: كتاب الصيام - زوال العذر المبيح للفطر بالنهار | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4263,
- "sha256": "02231cc9886957266f511c1be1645e01f93476608dc865cfc5cee3aa6e8d2f86",
- "nh": "78cf0436c5449188a9a10f7636df3c46c184c87d569df7bbb7c88402e16fab58",
- "chars": 34538,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.10cps)",
-  "transcribed_at": "2026-12-30T00:32:15.679045+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "tNwX-nEGuCg",
-   "url": "https://www.youtube.com/watch?v=tNwX-nEGuCg"
+  "v": 1,
+  "lid": "yt:tNwX-nEGuCg",
+  "vid": "tNwX-nEGuCg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 354,
+  "n_src": "manifest",
+  "title": "الدرس 350: كتاب الصيام - زوال العذر المبيح للفطر بالنهار | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4263,
+  "sha256": "02231cc9886957266f511c1be1645e01f93476608dc865cfc5cee3aa6e8d2f86",
+  "nh": "78cf0436c5449188a9a10f7636df3c46c184c87d569df7bbb7c88402e16fab58",
+  "chars": 34538,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.10cps)",
+    "transcribed_at": "2026-12-30T00:32:15.679045+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "tNwX-nEGuCg",
+      "url": "https://www.youtube.com/watch?v=tNwX-nEGuCg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.995,
+    "spoken_align_pct": 99.5,
+    "audio_span_pct": 99.81,
+    "words": 6608,
+    "aligned": 6570,
+    "interpolated": 33,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:29"
   }
- ],
- "variants": [],
- "also_in": []
 }
