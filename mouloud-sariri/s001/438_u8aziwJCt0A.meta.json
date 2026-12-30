@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:u8aziwJCt0A",
- "vid": "u8aziwJCt0A",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 438,
- "n_src": "manifest",
- "title": "الدرس 433: كتاب الحج - الإحرام  - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5282,
- "sha256": "f88c5642d47d9355097ab6908c2d59003c8715e8d90acfe2e4cbf1c4ae957113",
- "nh": "afd7f880e2217701af9db2196132359c65554eb8f1f97e5263990d614660ac26",
- "chars": 43339,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.21cps)",
-  "transcribed_at": "2026-12-30T02:55:45.603785+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "u8aziwJCt0A",
-   "url": "https://www.youtube.com/watch?v=u8aziwJCt0A"
+  "v": 1,
+  "lid": "yt:u8aziwJCt0A",
+  "vid": "u8aziwJCt0A",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 438,
+  "n_src": "manifest",
+  "title": "الدرس 433: كتاب الحج - الإحرام  - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5282,
+  "sha256": "f88c5642d47d9355097ab6908c2d59003c8715e8d90acfe2e4cbf1c4ae957113",
+  "nh": "afd7f880e2217701af9db2196132359c65554eb8f1f97e5263990d614660ac26",
+  "chars": 43339,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.21cps)",
+    "transcribed_at": "2026-12-30T02:55:45.603785+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "u8aziwJCt0A",
+      "url": "https://www.youtube.com/watch?v=u8aziwJCt0A"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9908,
+    "spoken_align_pct": 99.08,
+    "audio_span_pct": 99.84,
+    "words": 8384,
+    "aligned": 8303,
+    "interpolated": 77,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-30 15:03"
   }
- ],
- "variants": [],
- "also_in": []
 }

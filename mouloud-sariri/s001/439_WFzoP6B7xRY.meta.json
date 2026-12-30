@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:WFzoP6B7xRY",
- "vid": "WFzoP6B7xRY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 439,
- "n_src": "manifest",
- "title": "الدرس 434: كتاب الحج - الطواف | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4442,
- "sha256": "4871ba0d4a0ebc1373f7dca674f26cd192f9df8a88e5363053b28fa8c1eb21a8",
- "nh": "d786a61189f3edb7355167d4d19c12bc54a7824f2cfffc842fb82a3c48914111",
- "chars": 35083,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.90cps)",
-  "transcribed_at": "2026-12-30T02:57:35.214655+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "WFzoP6B7xRY",
-   "url": "https://www.youtube.com/watch?v=WFzoP6B7xRY"
+  "v": 1,
+  "lid": "yt:WFzoP6B7xRY",
+  "vid": "WFzoP6B7xRY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 439,
+  "n_src": "manifest",
+  "title": "الدرس 434: كتاب الحج - الطواف | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4442,
+  "sha256": "4871ba0d4a0ebc1373f7dca674f26cd192f9df8a88e5363053b28fa8c1eb21a8",
+  "nh": "d786a61189f3edb7355167d4d19c12bc54a7824f2cfffc842fb82a3c48914111",
+  "chars": 35083,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.90cps)",
+    "transcribed_at": "2026-12-30T02:57:35.214655+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "WFzoP6B7xRY",
+      "url": "https://www.youtube.com/watch?v=WFzoP6B7xRY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9918,
+    "spoken_align_pct": 99.18,
+    "audio_span_pct": 99.82,
+    "words": 6795,
+    "aligned": 6737,
+    "interpolated": 56,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-30 15:00"
   }
- ],
- "variants": [],
- "also_in": []
 }
