@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:h90Nq9Q_jkA",
- "vid": "h90Nq9Q_jkA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 465,
- "n_src": "manifest",
- "title": "الدرس 460: كتاب الحج - رمي الجمرات  - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4297,
- "sha256": "19278a9296b6e3ff3b5c7a129b1fd8dffe010afc6314d140ec54d8dd7eb15c58",
- "nh": "2f263d7ac2a05d7d276fb8cb90a4b4fb6ec30db424d40ed302a07d27e8078599",
- "chars": 35843,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.34cps)",
-  "transcribed_at": "2026-12-30T17:48:21.439006+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "h90Nq9Q_jkA",
-   "url": "https://www.youtube.com/watch?v=h90Nq9Q_jkA"
+  "v": 1,
+  "lid": "yt:h90Nq9Q_jkA",
+  "vid": "h90Nq9Q_jkA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 465,
+  "n_src": "manifest",
+  "title": "الدرس 460: كتاب الحج - رمي الجمرات  - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4297,
+  "sha256": "19278a9296b6e3ff3b5c7a129b1fd8dffe010afc6314d140ec54d8dd7eb15c58",
+  "nh": "2f263d7ac2a05d7d276fb8cb90a4b4fb6ec30db424d40ed302a07d27e8078599",
+  "chars": 35843,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.34cps)",
+    "transcribed_at": "2026-12-30T17:48:21.439006+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "h90Nq9Q_jkA",
+      "url": "https://www.youtube.com/watch?v=h90Nq9Q_jkA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9968,
+    "spoken_align_pct": 99.68,
+    "audio_span_pct": 99.81,
+    "words": 6939,
+    "aligned": 6914,
+    "interpolated": 22,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 20:29"
   }
- ],
- "variants": [],
- "also_in": []
 }
