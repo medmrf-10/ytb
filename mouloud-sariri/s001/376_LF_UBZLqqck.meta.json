@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LF_UBZLqqck",
- "vid": "LF_UBZLqqck",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 376,
- "n_src": "manifest",
- "title": "الدرس 372: كتاب الصيام -  شروط وجوب الكفارة و أنواعها | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4922,
- "sha256": "f1d5a05f112899079cd85ac7c6bf970f9206770bb9df5e3266a4816ea5206afc",
- "nh": "a9ef0dd05e5776aa7438c82104baf0046ef2a15f3975c9555b0bd3cfec90a4d5",
- "chars": 40044,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.14cps)",
-  "transcribed_at": "2026-12-30T01:14:17.729531+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LF_UBZLqqck",
-   "url": "https://www.youtube.com/watch?v=LF_UBZLqqck"
+  "v": 1,
+  "lid": "yt:LF_UBZLqqck",
+  "vid": "LF_UBZLqqck",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 376,
+  "n_src": "manifest",
+  "title": "الدرس 372: كتاب الصيام -  شروط وجوب الكفارة و أنواعها | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4922,
+  "sha256": "f1d5a05f112899079cd85ac7c6bf970f9206770bb9df5e3266a4816ea5206afc",
+  "nh": "a9ef0dd05e5776aa7438c82104baf0046ef2a15f3975c9555b0bd3cfec90a4d5",
+  "chars": 40044,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.14cps)",
+    "transcribed_at": "2026-12-30T01:14:17.729531+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LF_UBZLqqck",
+      "url": "https://www.youtube.com/watch?v=LF_UBZLqqck"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.999,
+    "spoken_align_pct": 99.9,
+    "audio_span_pct": 99.84,
+    "words": 7658,
+    "aligned": 7650,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 03:26"
   }
- ],
- "variants": [],
- "also_in": []
 }
