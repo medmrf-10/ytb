@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:F-3J_KXxLV4",
- "vid": "F-3J_KXxLV4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 317,
- "n_src": "manifest",
- "title": "الدرس 313: أحكام زكاة الدين | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4839,
- "sha256": "f4823873d602953022cf2ea568cbb1cfc1d49d088c4e5a0b2e943ff0294aba3b",
- "nh": "4477d0a515d2895fc30e7add1d42122a23451ebacef1b4a51bd99a5291181a23",
- "chars": 40049,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain",
-  "mode": "6-chunks(8.28cps)",
-  "transcribed_at": "2026-12-29T23:27:39.604897+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "F-3J_KXxLV4",
-   "url": "https://www.youtube.com/watch?v=F-3J_KXxLV4"
+  "v": 1,
+  "lid": "yt:F-3J_KXxLV4",
+  "vid": "F-3J_KXxLV4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 317,
+  "n_src": "manifest",
+  "title": "الدرس 313: أحكام زكاة الدين | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4839,
+  "sha256": "f4823873d602953022cf2ea568cbb1cfc1d49d088c4e5a0b2e943ff0294aba3b",
+  "nh": "4477d0a515d2895fc30e7add1d42122a23451ebacef1b4a51bd99a5291181a23",
+  "chars": 40049,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain",
+    "mode": "6-chunks(8.28cps)",
+    "transcribed_at": "2026-12-29T23:27:39.604897+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "F-3J_KXxLV4",
+      "url": "https://www.youtube.com/watch?v=F-3J_KXxLV4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9996,
+    "spoken_align_pct": 99.96,
+    "audio_span_pct": 99.89,
+    "words": 7684,
+    "aligned": 7674,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 01:15"
   }
- ],
- "variants": [],
- "also_in": []
 }

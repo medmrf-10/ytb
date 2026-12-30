@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:S94bfK4lmho",
- "vid": "S94bfK4lmho",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 323,
- "n_src": "manifest",
- "title": "الدرس 319: تتمة أحكام زكاة المعدن 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4864,
- "sha256": "18d388fdde0d74a9843b08bc46de5bb0644c44d7b71e28a90882cd9a4287e86b",
- "nh": "923c72dc94ed40786088eae776e7aecee6f1f0b0b7ee6526209094ca2d6f9695",
- "chars": 41020,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain+medmrf10",
-  "mode": "6-chunks(8.43cps)",
-  "transcribed_at": "2026-12-29T23:40:13.759717+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "S94bfK4lmho",
-   "url": "https://www.youtube.com/watch?v=S94bfK4lmho"
+  "v": 1,
+  "lid": "yt:S94bfK4lmho",
+  "vid": "S94bfK4lmho",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 323,
+  "n_src": "manifest",
+  "title": "الدرس 319: تتمة أحكام زكاة المعدن 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4864,
+  "sha256": "18d388fdde0d74a9843b08bc46de5bb0644c44d7b71e28a90882cd9a4287e86b",
+  "nh": "923c72dc94ed40786088eae776e7aecee6f1f0b0b7ee6526209094ca2d6f9695",
+  "chars": 41020,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain+medmrf10",
+    "mode": "6-chunks(8.43cps)",
+    "transcribed_at": "2026-12-29T23:40:13.759717+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "S94bfK4lmho",
+      "url": "https://www.youtube.com/watch?v=S94bfK4lmho"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.96,
+    "words": 7822,
+    "aligned": 7791,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 01:18"
   }
- ],
- "variants": [],
- "also_in": []
 }

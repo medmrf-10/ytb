@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:wv2erWyfWYk",
- "vid": "wv2erWyfWYk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 325,
- "n_src": "manifest",
- "title": "الدرس 321: تتمة أحكام زكاة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3934,
- "sha256": "b07b596ce4888a698c7b9f799423bd73afd91982e635b252049db04742b6ecce",
- "nh": "d18bd5d2cee0d3324171e1dc09af0fded652b061d8a3d783cb4f4eb56c2d256b",
- "chars": 34080,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-brain+medmrf10",
-  "mode": "5-chunks(8.66cps)",
-  "transcribed_at": "2026-12-29T23:38:24.221298+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "wv2erWyfWYk",
-   "url": "https://www.youtube.com/watch?v=wv2erWyfWYk"
+  "v": 1,
+  "lid": "yt:wv2erWyfWYk",
+  "vid": "wv2erWyfWYk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 325,
+  "n_src": "manifest",
+  "title": "الدرس 321: تتمة أحكام زكاة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3934,
+  "sha256": "b07b596ce4888a698c7b9f799423bd73afd91982e635b252049db04742b6ecce",
+  "nh": "d18bd5d2cee0d3324171e1dc09af0fded652b061d8a3d783cb4f4eb56c2d256b",
+  "chars": 34080,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-brain+medmrf10",
+    "mode": "5-chunks(8.66cps)",
+    "transcribed_at": "2026-12-29T23:38:24.221298+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "wv2erWyfWYk",
+      "url": "https://www.youtube.com/watch?v=wv2erWyfWYk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9975,
+    "spoken_align_pct": 99.75,
+    "audio_span_pct": 99.92,
+    "words": 6417,
+    "aligned": 6397,
+    "interpolated": 16,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 01:22"
   }
- ],
- "variants": [],
- "also_in": []
 }
