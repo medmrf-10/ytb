@@ -6,13 +6,13 @@
  "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
  "category": "الفقه المالكي وأصوله",
  "declared_total": 1091,
- "transcribed": 799,
- "aligned": 789,
- "aligned_pct": "98.7%",
- "coverage": 0.7324,
- "coverage_pct": "73.2%",
- "chars": 29856023,
- "dur": 3506840,
+ "transcribed": 809,
+ "aligned": 801,
+ "aligned_pct": "99.0%",
+ "coverage": 0.7415,
+ "coverage_pct": "74.2%",
+ "chars": 30249868,
+ "dur": 3552873,
  "lessons": [
   {
    "n": 1,
@@ -3747,7 +3747,7 @@
    "file": "415_yaqX3jxKP6c.txt",
    "chars": 36354,
    "dur_s": 4562,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 416,
@@ -3774,7 +3774,7 @@
    "file": "418_kgOxMUoC50I.txt",
    "chars": 50506,
    "dur_s": 5985,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 419,
@@ -3810,7 +3810,7 @@
    "file": "422_KP9VMpIE37s.txt",
    "chars": 29210,
    "dur_s": 3652,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 423,
@@ -3819,7 +3819,7 @@
    "file": "423_I1OQ6Xk1bvQ.txt",
    "chars": 37985,
    "dur_s": 4745,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 424,
@@ -3927,7 +3927,7 @@
    "file": "435_I5Pe413OzaU.txt",
    "chars": 34596,
    "dur_s": 4031,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 436,
@@ -3972,7 +3972,7 @@
    "file": "440_4KOl44-fCXo.txt",
    "chars": 40877,
    "dur_s": 4638,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 441,
@@ -3990,7 +3990,7 @@
    "file": "442_iXRIoMBPov8.txt",
    "chars": 42541,
    "dur_s": 5194,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 443,
@@ -4062,7 +4062,7 @@
    "file": "450_essDU3Ae7zM.txt",
    "chars": 40298,
    "dur_s": 4909,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 451,
@@ -4089,7 +4089,7 @@
    "file": "453_ml7EF0FhSwM.txt",
    "chars": 46775,
    "dur_s": 5628,
-   "aligned": false
+   "aligned": true
   },
   {
    "n": 454,
@@ -4098,6 +4098,15 @@
    "file": "454_bvHG0Mm4ZPw.txt",
    "chars": 40908,
    "dur_s": 4657,
+   "aligned": true
+  },
+  {
+   "n": 455,
+   "vid": "Rt3Wb1AVMr0",
+   "title": "الدرس 450: كتاب الحج - مندوبات الحج - تتمة | شرح مختصر خليل",
+   "file": "455_Rt3Wb1AVMr0.txt",
+   "chars": 30398,
+   "dur_s": 3819,
    "aligned": true
   },
   {
@@ -4164,12 +4173,93 @@
    "aligned": true
   },
   {
+   "n": 463,
+   "vid": "dtTeoVYcaiM",
+   "title": "الدرس 458: كتاب الحج - رمي الجمرات | شرح مختصر خليل",
+   "file": "463_dtTeoVYcaiM.txt",
+   "chars": 41146,
+   "dur_s": 4500,
+   "aligned": true
+  },
+  {
    "n": 464,
    "vid": "_CyxYd0up10",
    "title": "الدرس 459: كتاب الحج - رمي الجمرات - تتمة | شرح مختصر خليل",
    "file": "464__CyxYd0up10.txt",
    "chars": 41637,
    "dur_s": 4990,
+   "aligned": true
+  },
+  {
+   "n": 465,
+   "vid": "h90Nq9Q_jkA",
+   "title": "الدرس 460: كتاب الحج - رمي الجمرات  - تتمة | شرح مختصر خليل",
+   "file": "465_h90Nq9Q_jkA.txt",
+   "chars": 35843,
+   "dur_s": 4297,
+   "aligned": false
+  },
+  {
+   "n": 466,
+   "vid": "cst07UtAOvU",
+   "title": "الدرس 461: كتاب الحج - طواف الوداع | شرح مختصر خليل",
+   "file": "466_cst07UtAOvU.txt",
+   "chars": 50554,
+   "dur_s": 5643,
+   "aligned": false
+  },
+  {
+   "n": 467,
+   "vid": "CZlC_ePDyHo",
+   "title": "الدرس 462: كتاب الحج - طواف الوداع - تتمة | شرح مختصر خليل",
+   "file": "467_CZlC_ePDyHo.txt",
+   "chars": 39687,
+   "dur_s": 4578,
+   "aligned": false
+  },
+  {
+   "n": 468,
+   "vid": "RAK_s8oaf4Y",
+   "title": "الدرس 463: كتاب الحج - تعدد النية في الطواف والسعي | شرح مختصر خليل",
+   "file": "468_RAK_s8oaf4Y.txt",
+   "chars": 45154,
+   "dur_s": 4904,
+   "aligned": false
+  },
+  {
+   "n": 469,
+   "vid": "rv99tCvcEuE",
+   "title": "الدرس 464: كتاب الحج - محظورات الإحرام | شرح مختصر خليل",
+   "file": "469_rv99tCvcEuE.txt",
+   "chars": 36125,
+   "dur_s": 4188,
+   "aligned": false
+  },
+  {
+   "n": 470,
+   "vid": "XyNZg5SdWvA",
+   "title": "الدرس 465: كتاب الحج - محظورات الإحرام - تتمة | شرح مختصر خليل",
+   "file": "470_XyNZg5SdWvA.txt",
+   "chars": 31930,
+   "dur_s": 3918,
+   "aligned": false
+  },
+  {
+   "n": 471,
+   "vid": "hZ9LDloar3g",
+   "title": "الدرس 466: كتاب الحج - محظورات الإحرام - تتمة | شرح مختصر خليل",
+   "file": "471_hZ9LDloar3g.txt",
+   "chars": 39190,
+   "dur_s": 4731,
+   "aligned": false
+  },
+  {
+   "n": 472,
+   "vid": "RcLqBwVrpPA",
+   "title": "الدرس 467: كتاب الحج - محظورات الإحرام - تتمة | شرح مختصر خليل",
+   "file": "472_RcLqBwVrpPA.txt",
+   "chars": 43818,
+   "dur_s": 5455,
    "aligned": false
   },
   {

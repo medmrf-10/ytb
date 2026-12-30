@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:kgOxMUoC50I",
- "vid": "kgOxMUoC50I",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 418,
- "n_src": "manifest",
- "title": "الدرس 414: كتاب الحج - الاستئجار عل الحج - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5985,
- "sha256": "2cf89f5221a3cd6539e0995ea9f8bd28faab915643170a044751175ecd8b3811",
- "nh": "115f4ee40da74bdf93920cc691b267d4fd68e86ff1feb9dc4a14f70468449fc9",
- "chars": 50506,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.44cps)",
-  "transcribed_at": "2026-12-30T17:06:40.783995+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "kgOxMUoC50I",
-   "url": "https://www.youtube.com/watch?v=kgOxMUoC50I"
+  "v": 1,
+  "lid": "yt:kgOxMUoC50I",
+  "vid": "kgOxMUoC50I",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 418,
+  "n_src": "manifest",
+  "title": "الدرس 414: كتاب الحج - الاستئجار عل الحج - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5985,
+  "sha256": "2cf89f5221a3cd6539e0995ea9f8bd28faab915643170a044751175ecd8b3811",
+  "nh": "115f4ee40da74bdf93920cc691b267d4fd68e86ff1feb9dc4a14f70468449fc9",
+  "chars": 50506,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.44cps)",
+    "transcribed_at": "2026-12-30T17:06:40.783995+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "kgOxMUoC50I",
+      "url": "https://www.youtube.com/watch?v=kgOxMUoC50I"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9983,
+    "spoken_align_pct": 99.83,
+    "audio_span_pct": 99.87,
+    "words": 9705,
+    "aligned": 9680,
+    "interpolated": 16,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 20:01"
   }
- ],
- "variants": [],
- "also_in": []
 }

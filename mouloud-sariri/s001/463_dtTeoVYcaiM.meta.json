@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:dtTeoVYcaiM",
+  "vid": "dtTeoVYcaiM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 463,
+  "n_src": "manifest",
+  "title": "الدرس 458: كتاب الحج - رمي الجمرات | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4500,
+  "sha256": "29e03737660da0794a7f7c2732ea0b6bbbfb529114506e788528b86fc296c4c2",
+  "nh": "e40091758a627f10e3cc7120384c480be267d221295dc4e5d2be36d0f2d7ddbb",
+  "chars": 41146,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(9.14cps)",
+    "transcribed_at": "2026-12-30T18:08:09.066842+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "dtTeoVYcaiM",
+      "url": "https://www.youtube.com/watch?v=dtTeoVYcaiM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9952,
+    "spoken_align_pct": 99.52,
+    "audio_span_pct": 99.81,
+    "words": 7890,
+    "aligned": 7842,
+    "interpolated": 38,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 20:24"
+  }
+}

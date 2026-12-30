@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:Rt3Wb1AVMr0",
+  "vid": "Rt3Wb1AVMr0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 455,
+  "n_src": "manifest",
+  "title": "الدرس 450: كتاب الحج - مندوبات الحج - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3819,
+  "sha256": "b133b6b02c4342d746b92996e4403234f193987ec802b1906ea7b6981109b02c",
+  "nh": "7e08d1b6a4ddd38efd86703a9b9112753bbba191c59d4b5470e6c503a3ca3c89",
+  "chars": 30398,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.96cps)",
+    "transcribed_at": "2026-12-30T18:07:39.762792+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Rt3Wb1AVMr0",
+      "url": "https://www.youtube.com/watch?v=Rt3Wb1AVMr0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9954,
+    "spoken_align_pct": 99.54,
+    "audio_span_pct": 99.87,
+    "words": 5872,
+    "aligned": 5834,
+    "interpolated": 27,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 20:21"
+  }
+}

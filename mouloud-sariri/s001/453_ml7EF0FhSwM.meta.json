@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ml7EF0FhSwM",
- "vid": "ml7EF0FhSwM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 453,
- "n_src": "manifest",
- "title": "الدرس 448: كتاب الحج - سنن الحج | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5628,
- "sha256": "ab3a79607f012b13f0c6433a552107acfa88148bfc17655401693592e1ca4783",
- "nh": "b7f60a46a494cae5589ec403f8e73edbcf9d30ce79c11ca2dab83a6f788b51c0",
- "chars": 46775,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.31cps)",
-  "transcribed_at": "2026-12-30T17:47:04.577307+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ml7EF0FhSwM",
-   "url": "https://www.youtube.com/watch?v=ml7EF0FhSwM"
+  "v": 1,
+  "lid": "yt:ml7EF0FhSwM",
+  "vid": "ml7EF0FhSwM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 453,
+  "n_src": "manifest",
+  "title": "الدرس 448: كتاب الحج - سنن الحج | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5628,
+  "sha256": "ab3a79607f012b13f0c6433a552107acfa88148bfc17655401693592e1ca4783",
+  "nh": "b7f60a46a494cae5589ec403f8e73edbcf9d30ce79c11ca2dab83a6f788b51c0",
+  "chars": 46775,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.31cps)",
+    "transcribed_at": "2026-12-30T17:47:04.577307+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ml7EF0FhSwM",
+      "url": "https://www.youtube.com/watch?v=ml7EF0FhSwM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.994,
+    "spoken_align_pct": 99.4,
+    "audio_span_pct": 99.87,
+    "words": 8874,
+    "aligned": 8812,
+    "interpolated": 53,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-30 20:19"
   }
- ],
- "variants": [],
- "also_in": []
 }
