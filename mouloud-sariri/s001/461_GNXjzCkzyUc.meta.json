@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:GNXjzCkzyUc",
- "vid": "GNXjzCkzyUc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 461,
- "n_src": "manifest",
- "title": "الدرس 456: كتاب الحج - المبيت بمنى | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5341,
- "sha256": "92b9da8df030b98323c3cbba19fcf073a51abf4bd27c3ec77311b4f9219f110c",
- "nh": "16d1ab2a55849580ebef4c44c4c744aea40825d36535930d748bc8066a5fa1f7",
- "chars": 45667,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-mbco+medmrf10",
-  "mode": "6-chunks(8.55cps)",
-  "transcribed_at": "2026-12-30T14:00:41.067420+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "GNXjzCkzyUc",
-   "url": "https://www.youtube.com/watch?v=GNXjzCkzyUc"
+  "v": 1,
+  "lid": "yt:GNXjzCkzyUc",
+  "vid": "GNXjzCkzyUc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 461,
+  "n_src": "manifest",
+  "title": "الدرس 456: كتاب الحج - المبيت بمنى | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5341,
+  "sha256": "92b9da8df030b98323c3cbba19fcf073a51abf4bd27c3ec77311b4f9219f110c",
+  "nh": "16d1ab2a55849580ebef4c44c4c744aea40825d36535930d748bc8066a5fa1f7",
+  "chars": 45667,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-mbco+medmrf10",
+    "mode": "6-chunks(8.55cps)",
+    "transcribed_at": "2026-12-30T14:00:41.067420+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "GNXjzCkzyUc",
+      "url": "https://www.youtube.com/watch?v=GNXjzCkzyUc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9942,
+    "spoken_align_pct": 99.42,
+    "audio_span_pct": 99.86,
+    "words": 8698,
+    "aligned": 8634,
+    "interpolated": 50,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 17:03"
   }
- ],
- "variants": [],
- "also_in": []
 }
