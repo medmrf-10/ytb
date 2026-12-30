@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:YhFCPyzTyI4",
- "vid": "YhFCPyzTyI4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 359,
- "n_src": "manifest",
- "title": "الدرس 355: كتاب الصيام - مكروهات الصيام | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3758,
- "sha256": "80bfea878d163cb7144f6f43dcb044365904bb21698f8a6dd213e95d6ce878bb",
- "nh": "48d45b114625c1def2a9d4647fa99152cad5388a40fa342ae07a379b814820e3",
- "chars": 33868,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(9.01cps)",
-  "transcribed_at": "2026-12-30T00:40:43.218501+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "YhFCPyzTyI4",
-   "url": "https://www.youtube.com/watch?v=YhFCPyzTyI4"
+  "v": 1,
+  "lid": "yt:YhFCPyzTyI4",
+  "vid": "YhFCPyzTyI4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 359,
+  "n_src": "manifest",
+  "title": "الدرس 355: كتاب الصيام - مكروهات الصيام | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3758,
+  "sha256": "80bfea878d163cb7144f6f43dcb044365904bb21698f8a6dd213e95d6ce878bb",
+  "nh": "48d45b114625c1def2a9d4647fa99152cad5388a40fa342ae07a379b814820e3",
+  "chars": 33868,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(9.01cps)",
+    "transcribed_at": "2026-12-30T00:40:43.218501+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "YhFCPyzTyI4",
+      "url": "https://www.youtube.com/watch?v=YhFCPyzTyI4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9953,
+    "spoken_align_pct": 99.53,
+    "audio_span_pct": 99.86,
+    "words": 6439,
+    "aligned": 6409,
+    "interpolated": 30,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:40"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:nYYHOf7ltF4",
- "vid": "nYYHOf7ltF4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 357,
- "n_src": "manifest",
- "title": "الدرس 353: كتاب الصيام - مندوبات الصيام - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4748,
- "sha256": "c0ae8a5e695a911c4b32ad0116a1f3afcdb16afa38abe580a71830e92eecb869",
- "nh": "b7b1e85420e70de258ed0925cbfb4d1273552094f12ff0d576446d48ff1ef302",
- "chars": 43295,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(9.12cps)",
-  "transcribed_at": "2026-12-30T00:39:57.787715+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "nYYHOf7ltF4",
-   "url": "https://www.youtube.com/watch?v=nYYHOf7ltF4"
+  "v": 1,
+  "lid": "yt:nYYHOf7ltF4",
+  "vid": "nYYHOf7ltF4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 357,
+  "n_src": "manifest",
+  "title": "الدرس 353: كتاب الصيام - مندوبات الصيام - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4748,
+  "sha256": "c0ae8a5e695a911c4b32ad0116a1f3afcdb16afa38abe580a71830e92eecb869",
+  "nh": "b7b1e85420e70de258ed0925cbfb4d1273552094f12ff0d576446d48ff1ef302",
+  "chars": 43295,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(9.12cps)",
+    "transcribed_at": "2026-12-30T00:39:57.787715+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "nYYHOf7ltF4",
+      "url": "https://www.youtube.com/watch?v=nYYHOf7ltF4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9968,
+    "spoken_align_pct": 99.68,
+    "audio_span_pct": 99.89,
+    "words": 8242,
+    "aligned": 8212,
+    "interpolated": 26,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 02:42"
   }
- ],
- "variants": [],
- "also_in": []
 }
