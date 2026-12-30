@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:ttr9vevfsIw",
- "vid": "ttr9vevfsIw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 458,
- "n_src": "manifest",
- "title": "الدرس 453: كتاب الحج - مندوبات الحج - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4537,
- "sha256": "e8b5f1866437806cb833aaf97614d0a592f5971ce386ac2fea687909a092ced7",
- "nh": "cb4bef79f4ea1bc43b9327cbc1bacbf345ade3bf954d5c828ed65a470ba4d803",
- "chars": 37937,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.36cps)",
-  "transcribed_at": "2026-12-30T03:26:57.719373+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "ttr9vevfsIw",
-   "url": "https://www.youtube.com/watch?v=ttr9vevfsIw"
+  "v": 1,
+  "lid": "yt:ttr9vevfsIw",
+  "vid": "ttr9vevfsIw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 458,
+  "n_src": "manifest",
+  "title": "الدرس 453: كتاب الحج - مندوبات الحج - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4537,
+  "sha256": "e8b5f1866437806cb833aaf97614d0a592f5971ce386ac2fea687909a092ced7",
+  "nh": "cb4bef79f4ea1bc43b9327cbc1bacbf345ade3bf954d5c828ed65a470ba4d803",
+  "chars": 37937,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.36cps)",
+    "transcribed_at": "2026-12-30T03:26:57.719373+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "ttr9vevfsIw",
+      "url": "https://www.youtube.com/watch?v=ttr9vevfsIw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9964,
+    "spoken_align_pct": 99.64,
+    "audio_span_pct": 99.9,
+    "words": 7309,
+    "aligned": 7276,
+    "interpolated": 26,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-30 15:41"
   }
- ],
- "variants": [],
- "also_in": []
 }
