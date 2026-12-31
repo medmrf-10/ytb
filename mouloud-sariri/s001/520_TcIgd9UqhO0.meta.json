@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:TcIgd9UqhO0",
- "vid": "TcIgd9UqhO0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 520,
- "n_src": "manifest",
- "title": "الدرس 516: أحكام الإحصار في الحج | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4744,
- "sha256": "4aad1d3209d1724b870941d47f3caf5f599b0a9321524d4c482db6718180dfb2",
- "nh": "a800864b950003285d5dd872a715ec5b5c8c6c8974b752fbc24efd507e8380b6",
- "chars": 37183,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.84cps)",
-  "transcribed_at": "2026-12-30T20:59:23.661447+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "TcIgd9UqhO0",
-   "url": "https://www.youtube.com/watch?v=TcIgd9UqhO0"
+  "v": 1,
+  "lid": "yt:TcIgd9UqhO0",
+  "vid": "TcIgd9UqhO0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 520,
+  "n_src": "manifest",
+  "title": "الدرس 516: أحكام الإحصار في الحج | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4744,
+  "sha256": "4aad1d3209d1724b870941d47f3caf5f599b0a9321524d4c482db6718180dfb2",
+  "nh": "a800864b950003285d5dd872a715ec5b5c8c6c8974b752fbc24efd507e8380b6",
+  "chars": 37183,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.84cps)",
+    "transcribed_at": "2026-12-30T20:59:23.661447+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "TcIgd9UqhO0",
+      "url": "https://www.youtube.com/watch?v=TcIgd9UqhO0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.99,
+    "words": 7299,
+    "aligned": 7287,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:04"
   }
- ],
- "variants": [],
- "also_in": []
 }
