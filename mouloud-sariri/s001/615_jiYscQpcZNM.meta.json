@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:jiYscQpcZNM",
- "vid": "jiYscQpcZNM",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 615,
- "n_src": "manifest",
- "title": "الدرس 611: باب في  النذور - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3624,
- "sha256": "d6bf42945d0e7d6df0973f958318ec966637c2a0437a97830d97401b75d920d6",
- "nh": "9d0889e9411aa4e97837a748347d43397ded37ec47b4544b70b8b89b37eaf219",
- "chars": 32470,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.96cps)",
-  "transcribed_at": "2026-12-31T16:10:31.945070+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "jiYscQpcZNM",
-   "url": "https://www.youtube.com/watch?v=jiYscQpcZNM"
+  "v": 1,
+  "lid": "yt:jiYscQpcZNM",
+  "vid": "jiYscQpcZNM",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 615,
+  "n_src": "manifest",
+  "title": "الدرس 611: باب في  النذور - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3624,
+  "sha256": "d6bf42945d0e7d6df0973f958318ec966637c2a0437a97830d97401b75d920d6",
+  "nh": "9d0889e9411aa4e97837a748347d43397ded37ec47b4544b70b8b89b37eaf219",
+  "chars": 32470,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.96cps)",
+    "transcribed_at": "2026-12-31T16:10:31.945070+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "jiYscQpcZNM",
+      "url": "https://www.youtube.com/watch?v=jiYscQpcZNM"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9982,
+    "spoken_align_pct": 99.82,
+    "audio_span_pct": 99.87,
+    "words": 6203,
+    "aligned": 6192,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 17:35"
   }
- ],
- "variants": [],
- "also_in": []
 }
