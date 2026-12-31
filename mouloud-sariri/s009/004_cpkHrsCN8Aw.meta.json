@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:cpkHrsCN8Aw",
- "vid": "cpkHrsCN8Aw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 4,
- "n_src": "manifest",
- "title": "الدرس 4: مقدمة المتن - الموازنة بين الحمدلتين | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3481,
- "sha256": "3874eefa2c08850d41bd5401b0efc1ff571437eafdbc7408077c3b882a1ba31b",
- "nh": "e5264b3b58030a6d482f74a477413beb5c24af82e7df3caf94fd4cfe2129639b",
- "chars": 22362,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(6.42cps)",
-  "transcribed_at": "2026-12-31T21:17:02.061334+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "cpkHrsCN8Aw",
-   "url": "https://www.youtube.com/watch?v=cpkHrsCN8Aw"
+  "v": 1,
+  "lid": "yt:cpkHrsCN8Aw",
+  "vid": "cpkHrsCN8Aw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 4,
+  "n_src": "manifest",
+  "title": "الدرس 4: مقدمة المتن - الموازنة بين الحمدلتين | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3481,
+  "sha256": "3874eefa2c08850d41bd5401b0efc1ff571437eafdbc7408077c3b882a1ba31b",
+  "nh": "e5264b3b58030a6d482f74a477413beb5c24af82e7df3caf94fd4cfe2129639b",
+  "chars": 22362,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(6.42cps)",
+    "transcribed_at": "2026-12-31T21:17:02.061334+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "cpkHrsCN8Aw",
+      "url": "https://www.youtube.com/watch?v=cpkHrsCN8Aw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9993,
+    "spoken_align_pct": 99.93,
+    "audio_span_pct": 99.98,
+    "words": 4050,
+    "aligned": 4036,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 22:26"
   }
- ],
- "variants": [],
- "also_in": []
 }
