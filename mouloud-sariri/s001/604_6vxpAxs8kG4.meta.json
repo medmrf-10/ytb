@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:6vxpAxs8kG4",
- "vid": "6vxpAxs8kG4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 604,
- "n_src": "manifest",
- "title": "الدرس 600: باب في الأيمان - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3909,
- "sha256": "c20c466e43c27215415c61968a7f47455f720c1b0c5dea70d5f8ed5079b3c13e",
- "nh": "b4787806d1d5e1e1d752fa90b0a62dc7bff39d4ab9e83e4f9a296a20c0a29bb0",
- "chars": 31671,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.10cps)",
-  "transcribed_at": "2026-12-31T15:55:51.746758+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "6vxpAxs8kG4",
-   "url": "https://www.youtube.com/watch?v=6vxpAxs8kG4"
+  "v": 1,
+  "lid": "yt:6vxpAxs8kG4",
+  "vid": "6vxpAxs8kG4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 604,
+  "n_src": "manifest",
+  "title": "الدرس 600: باب في الأيمان - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3909,
+  "sha256": "c20c466e43c27215415c61968a7f47455f720c1b0c5dea70d5f8ed5079b3c13e",
+  "nh": "b4787806d1d5e1e1d752fa90b0a62dc7bff39d4ab9e83e4f9a296a20c0a29bb0",
+  "chars": 31671,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.10cps)",
+    "transcribed_at": "2026-12-31T15:55:51.746758+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "6vxpAxs8kG4",
+      "url": "https://www.youtube.com/watch?v=6vxpAxs8kG4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9977,
+    "spoken_align_pct": 99.77,
+    "audio_span_pct": 99.87,
+    "words": 6115,
+    "aligned": 6090,
+    "interpolated": 14,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 17:24"
   }
- ],
- "variants": [],
- "also_in": []
 }
