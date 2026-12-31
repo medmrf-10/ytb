@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Q6Wqp_B5VY8",
- "vid": "Q6Wqp_B5VY8",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 487,
- "n_src": "manifest",
- "title": "الدرس 482: كتاب الحج - أنواع الفدية - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3985,
- "sha256": "33ceb4540d62f23089e2cd71711a6db714d4a668759c5276fbab64c6ae874054",
- "nh": "e0c5f9c42c056ba99610e37486482a0f7be10a2cb87715fe417588f4c79a8641",
- "chars": 33140,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.32cps)",
-  "transcribed_at": "2026-12-30T20:22:29.166840+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Q6Wqp_B5VY8",
-   "url": "https://www.youtube.com/watch?v=Q6Wqp_B5VY8"
+  "v": 1,
+  "lid": "yt:Q6Wqp_B5VY8",
+  "vid": "Q6Wqp_B5VY8",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 487,
+  "n_src": "manifest",
+  "title": "الدرس 482: كتاب الحج - أنواع الفدية - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3985,
+  "sha256": "33ceb4540d62f23089e2cd71711a6db714d4a668759c5276fbab64c6ae874054",
+  "nh": "e0c5f9c42c056ba99610e37486482a0f7be10a2cb87715fe417588f4c79a8641",
+  "chars": 33140,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.32cps)",
+    "transcribed_at": "2026-12-30T20:22:29.166840+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Q6Wqp_B5VY8",
+      "url": "https://www.youtube.com/watch?v=Q6Wqp_B5VY8"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9912,
+    "spoken_align_pct": 99.12,
+    "audio_span_pct": 99.88,
+    "words": 6374,
+    "aligned": 6314,
+    "interpolated": 56,
+    "unaligned_clusters_count": 2,
+    "local_agc_applied": false,
+    "at": "2026-12-31 08:07"
   }
- ],
- "variants": [],
- "also_in": []
 }
