@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Phjr9JyDt_0",
- "vid": "Phjr9JyDt_0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 641,
- "n_src": "manifest",
- "title": "الدرس 637: باب الجهاد - و جاز للإمام جعل الديوان | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4127,
- "sha256": "d213755db5944beab0713ba23f79872f8fe97e367b40c2d8736bb357d54b41de",
- "nh": "b6f4d03356265bdb36f18afa483643695eb4c3c579ae11376003fec5008cb194",
- "chars": 38749,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(9.39cps)",
-  "transcribed_at": "2026-12-31T16:46:07.563488+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Phjr9JyDt_0",
-   "url": "https://www.youtube.com/watch?v=Phjr9JyDt_0"
+  "v": 1,
+  "lid": "yt:Phjr9JyDt_0",
+  "vid": "Phjr9JyDt_0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 641,
+  "n_src": "manifest",
+  "title": "الدرس 637: باب الجهاد - و جاز للإمام جعل الديوان | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4127,
+  "sha256": "d213755db5944beab0713ba23f79872f8fe97e367b40c2d8736bb357d54b41de",
+  "nh": "b6f4d03356265bdb36f18afa483643695eb4c3c579ae11376003fec5008cb194",
+  "chars": 38749,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(9.39cps)",
+    "transcribed_at": "2026-12-31T16:46:07.563488+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Phjr9JyDt_0",
+      "url": "https://www.youtube.com/watch?v=Phjr9JyDt_0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.88,
+    "words": 7328,
+    "aligned": 7320,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 18:23"
   }
- ],
- "variants": [],
- "also_in": []
 }

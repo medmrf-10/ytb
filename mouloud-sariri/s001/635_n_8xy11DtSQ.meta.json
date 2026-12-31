@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:n_8xy11DtSQ",
- "vid": "n_8xy11DtSQ",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 635,
- "n_src": "manifest",
- "title": "الدرس 631: باب الجهاد - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4561,
- "sha256": "19f5e7eb6473db4c4791096e69aa82d52c6e7b757eeb428ecfaf50e65f221c90",
- "nh": "c29d6ea740c32ed02a4141057cf609bfc760ecf6231d4f8aa00783f1156175a6",
- "chars": 44760,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(9.81cps)",
-  "transcribed_at": "2026-12-31T16:49:13.434053+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "n_8xy11DtSQ",
-   "url": "https://www.youtube.com/watch?v=n_8xy11DtSQ"
+  "v": 1,
+  "lid": "yt:n_8xy11DtSQ",
+  "vid": "n_8xy11DtSQ",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 635,
+  "n_src": "manifest",
+  "title": "الدرس 631: باب الجهاد - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4561,
+  "sha256": "19f5e7eb6473db4c4791096e69aa82d52c6e7b757eeb428ecfaf50e65f221c90",
+  "nh": "c29d6ea740c32ed02a4141057cf609bfc760ecf6231d4f8aa00783f1156175a6",
+  "chars": 44760,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(9.81cps)",
+    "transcribed_at": "2026-12-31T16:49:13.434053+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "n_8xy11DtSQ",
+      "url": "https://www.youtube.com/watch?v=n_8xy11DtSQ"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9987,
+    "spoken_align_pct": 99.87,
+    "audio_span_pct": 99.9,
+    "words": 7441,
+    "aligned": 7426,
+    "interpolated": 10,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 18:22"
   }
- ],
- "variants": [],
- "also_in": []
 }
