@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:i0YM_KeZ3es",
- "vid": "i0YM_KeZ3es",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 742,
- "n_src": "manifest",
- "title": "الدرس 738: باب في النكاح - من قوله \"و حلف للمهر بلا طلاق\" | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3676,
- "sha256": "b6c372c9653ac3d91624f80d1c163bf574551ca5188f03ed15fa2c828f490daf",
- "nh": "9bfcb1f47065def92ba3726c2b2eb284e24b609f90ec81c012a8418009b0c6d8",
- "chars": 29207,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.95cps)",
-  "transcribed_at": "2026-12-31T19:00:26.153867+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "i0YM_KeZ3es",
-   "url": "https://www.youtube.com/watch?v=i0YM_KeZ3es"
+  "v": 1,
+  "lid": "yt:i0YM_KeZ3es",
+  "vid": "i0YM_KeZ3es",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 742,
+  "n_src": "manifest",
+  "title": "الدرس 738: باب في النكاح - من قوله \"و حلف للمهر بلا طلاق\" | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3676,
+  "sha256": "b6c372c9653ac3d91624f80d1c163bf574551ca5188f03ed15fa2c828f490daf",
+  "nh": "9bfcb1f47065def92ba3726c2b2eb284e24b609f90ec81c012a8418009b0c6d8",
+  "chars": 29207,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.95cps)",
+    "transcribed_at": "2026-12-31T19:00:26.153867+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "i0YM_KeZ3es",
+      "url": "https://www.youtube.com/watch?v=i0YM_KeZ3es"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9926,
+    "spoken_align_pct": 99.26,
+    "audio_span_pct": 99.87,
+    "words": 5544,
+    "aligned": 5497,
+    "interpolated": 41,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 20:26"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:t6FQ40GE6es",
+  "vid": "t6FQ40GE6es",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 706,
+  "n_src": "manifest",
+  "title": "الدرس 702: باب في النكاح  - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 6657,
+  "sha256": "bc692e9a4bdb8256a9519b255aa387a4b6a5b8279f61afb82a3e05e6348e39f2",
+  "nh": "275196248348f401b36eca55abad2fad7ae5a3de1901fc31b261e5ef5eb3fcfb",
+  "chars": 31445,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks-audible-0-3895s(8.07cps)",
+    "transcribed_at": "2026-12-31T19:19:48.168082+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "t6FQ40GE6es",
+      "url": "https://www.youtube.com/watch?v=t6FQ40GE6es"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9988,
+    "spoken_align_pct": 99.88,
+    "audio_span_pct": 58.59,
+    "words": 6086,
+    "aligned": 6079,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 20:24"
+  }
+}
