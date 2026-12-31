@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:NpW5yMsWf94",
- "vid": "NpW5yMsWf94",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 528,
- "n_src": "manifest",
- "title": "الدرس 524: تتمة أنواع الذكاة 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3662,
- "sha256": "5d1272a373d4c96843f019c2b3aac7003f6b1d0e1a3bd0a8f2a38ba856d80359",
- "nh": "eae9961eff91d9a64355ab4cacbbdfd9f4e72c88480177afc84e4068283c67d1",
- "chars": 28996,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.92cps)",
-  "transcribed_at": "2026-12-30T21:20:42.701697+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "NpW5yMsWf94",
-   "url": "https://www.youtube.com/watch?v=NpW5yMsWf94"
+  "v": 1,
+  "lid": "yt:NpW5yMsWf94",
+  "vid": "NpW5yMsWf94",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 528,
+  "n_src": "manifest",
+  "title": "الدرس 524: تتمة أنواع الذكاة 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3662,
+  "sha256": "5d1272a373d4c96843f019c2b3aac7003f6b1d0e1a3bd0a8f2a38ba856d80359",
+  "nh": "eae9961eff91d9a64355ab4cacbbdfd9f4e72c88480177afc84e4068283c67d1",
+  "chars": 28996,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.92cps)",
+    "transcribed_at": "2026-12-30T21:20:42.701697+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "NpW5yMsWf94",
+      "url": "https://www.youtube.com/watch?v=NpW5yMsWf94"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9995,
+    "spoken_align_pct": 99.95,
+    "audio_span_pct": 100.0,
+    "words": 5493,
+    "aligned": 5478,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:19"
   }
- ],
- "variants": [],
- "also_in": []
 }

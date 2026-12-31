@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LdVOKKiCkcY",
- "vid": "LdVOKKiCkcY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 533,
- "n_src": "manifest",
- "title": "الدرس 529: تتمة أحكام الصيد 02 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3623,
- "sha256": "e5023756a217a030681acfc97f8ccad7a3d76b344795833a47f6126288cb0be2",
- "nh": "1a8a12fdb3495f8c7e3d6531f194c32e9045272508fd3734ea1285c01a6cef9c",
- "chars": 29139,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.04cps)",
-  "transcribed_at": "2026-12-30T21:50:43.973178+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LdVOKKiCkcY",
-   "url": "https://www.youtube.com/watch?v=LdVOKKiCkcY"
+  "v": 1,
+  "lid": "yt:LdVOKKiCkcY",
+  "vid": "LdVOKKiCkcY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 533,
+  "n_src": "manifest",
+  "title": "الدرس 529: تتمة أحكام الصيد 02 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3623,
+  "sha256": "e5023756a217a030681acfc97f8ccad7a3d76b344795833a47f6126288cb0be2",
+  "nh": "1a8a12fdb3495f8c7e3d6531f194c32e9045272508fd3734ea1285c01a6cef9c",
+  "chars": 29139,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.04cps)",
+    "transcribed_at": "2026-12-30T21:50:43.973178+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LdVOKKiCkcY",
+      "url": "https://www.youtube.com/watch?v=LdVOKKiCkcY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9995,
+    "spoken_align_pct": 99.95,
+    "audio_span_pct": 100.0,
+    "words": 5589,
+    "aligned": 5577,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:27"
   }
- ],
- "variants": [],
- "also_in": []
 }
