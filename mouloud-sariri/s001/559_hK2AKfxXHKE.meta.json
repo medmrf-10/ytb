@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:hK2AKfxXHKE",
- "vid": "hK2AKfxXHKE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 559,
- "n_src": "manifest",
- "title": "الدرس 555: باب الأضحية - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4563,
- "sha256": "8fcc19f46aeec38c698e948bd3a2e85b330f379b4ab924dd824338c80e802418",
- "nh": "86741c360c344b7e2987ad04539a06eb9595a80b93296a69b172d91b0b2d6f4b",
- "chars": 35839,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(7.85cps)",
-  "transcribed_at": "2026-12-30T22:14:30.959180+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "hK2AKfxXHKE",
-   "url": "https://www.youtube.com/watch?v=hK2AKfxXHKE"
+  "v": 1,
+  "lid": "yt:hK2AKfxXHKE",
+  "vid": "hK2AKfxXHKE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 559,
+  "n_src": "manifest",
+  "title": "الدرس 555: باب الأضحية - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4563,
+  "sha256": "8fcc19f46aeec38c698e948bd3a2e85b330f379b4ab924dd824338c80e802418",
+  "nh": "86741c360c344b7e2987ad04539a06eb9595a80b93296a69b172d91b0b2d6f4b",
+  "chars": 35839,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(7.85cps)",
+    "transcribed_at": "2026-12-30T22:14:30.959180+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "hK2AKfxXHKE",
+      "url": "https://www.youtube.com/watch?v=hK2AKfxXHKE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.97,
+    "words": 6915,
+    "aligned": 6907,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 10:11"
   }
- ],
- "variants": [],
- "also_in": []
 }

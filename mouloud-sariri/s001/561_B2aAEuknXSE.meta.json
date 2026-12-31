@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:B2aAEuknXSE",
- "vid": "B2aAEuknXSE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 561,
- "n_src": "manifest",
- "title": "الدرس 557: باب الأضحية - المندوبات - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3270,
- "sha256": "25d7a7ffee7b154cc2bd092ff9e20c0a1a7d57175aa858775a7713a68e11e066",
- "nh": "a8e769c764a8d49edd3a5e4caf18cd714a4a38084ee6c6fca36be20f17d96414",
- "chars": 25799,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.89cps)",
-  "transcribed_at": "2026-12-30T22:14:37.788452+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "B2aAEuknXSE",
-   "url": "https://www.youtube.com/watch?v=B2aAEuknXSE"
+  "v": 1,
+  "lid": "yt:B2aAEuknXSE",
+  "vid": "B2aAEuknXSE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 561,
+  "n_src": "manifest",
+  "title": "الدرس 557: باب الأضحية - المندوبات - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3270,
+  "sha256": "25d7a7ffee7b154cc2bd092ff9e20c0a1a7d57175aa858775a7713a68e11e066",
+  "nh": "a8e769c764a8d49edd3a5e4caf18cd714a4a38084ee6c6fca36be20f17d96414",
+  "chars": 25799,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.89cps)",
+    "transcribed_at": "2026-12-30T22:14:37.788452+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "B2aAEuknXSE",
+      "url": "https://www.youtube.com/watch?v=B2aAEuknXSE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.99,
+    "words": 4859,
+    "aligned": 4856,
+    "interpolated": 3,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 10:14"
   }
- ],
- "variants": [],
- "also_in": []
 }
