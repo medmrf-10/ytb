@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:pWvupUUdeMg",
- "vid": "pWvupUUdeMg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 644,
- "n_src": "manifest",
- "title": "الدرس 640: باب الجهاد - و قبول الامام هديتهم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 2266,
- "sha256": "5406edf2cb45253b6458b382c00d9ba27ff5ddf94c4a5f0f3f527960d2388fa6",
- "nh": "75cb1e83b1f69b8400b4b8a2451cdf0866c368acfa8b508f17d45580cb210f67",
- "chars": 18269,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "3-chunks(8.06cps)",
-  "transcribed_at": "2026-12-31T16:38:59.287096+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "pWvupUUdeMg",
-   "url": "https://www.youtube.com/watch?v=pWvupUUdeMg"
+  "v": 1,
+  "lid": "yt:pWvupUUdeMg",
+  "vid": "pWvupUUdeMg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 644,
+  "n_src": "manifest",
+  "title": "الدرس 640: باب الجهاد - و قبول الامام هديتهم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 2266,
+  "sha256": "5406edf2cb45253b6458b382c00d9ba27ff5ddf94c4a5f0f3f527960d2388fa6",
+  "nh": "75cb1e83b1f69b8400b4b8a2451cdf0866c368acfa8b508f17d45580cb210f67",
+  "chars": 18269,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "3-chunks(8.06cps)",
+    "transcribed_at": "2026-12-31T16:38:59.287096+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "pWvupUUdeMg",
+      "url": "https://www.youtube.com/watch?v=pWvupUUdeMg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.79,
+    "words": 3527,
+    "aligned": 3523,
+    "interpolated": 2,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 17:58"
   }
- ],
- "variants": [],
- "also_in": []
 }
