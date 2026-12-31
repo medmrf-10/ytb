@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:K57P0N4Vzlg",
- "vid": "K57P0N4Vzlg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 551,
- "n_src": "manifest",
- "title": "الدرس 547: كتاب الذكاة - باب المباح من الأطعمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4287,
- "sha256": "7cd828724a5289657a46e00336422eeefd711e7d1d1884a059b64464196409ba",
- "nh": "cd553dc42422193032eec4fb6699383a59be2c69dbaa41be28a8d7064b85d56d",
- "chars": 35692,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.33cps)",
-  "transcribed_at": "2026-12-30T22:09:39.851769+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "K57P0N4Vzlg",
-   "url": "https://www.youtube.com/watch?v=K57P0N4Vzlg"
+  "v": 1,
+  "lid": "yt:K57P0N4Vzlg",
+  "vid": "K57P0N4Vzlg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 551,
+  "n_src": "manifest",
+  "title": "الدرس 547: كتاب الذكاة - باب المباح من الأطعمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4287,
+  "sha256": "7cd828724a5289657a46e00336422eeefd711e7d1d1884a059b64464196409ba",
+  "nh": "cd553dc42422193032eec4fb6699383a59be2c69dbaa41be28a8d7064b85d56d",
+  "chars": 35692,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.33cps)",
+    "transcribed_at": "2026-12-30T22:09:39.851769+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "K57P0N4Vzlg",
+      "url": "https://www.youtube.com/watch?v=K57P0N4Vzlg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9974,
+    "spoken_align_pct": 99.74,
+    "audio_span_pct": 99.89,
+    "words": 6819,
+    "aligned": 6787,
+    "interpolated": 18,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:57"
   }
- ],
- "variants": [],
- "also_in": []
 }

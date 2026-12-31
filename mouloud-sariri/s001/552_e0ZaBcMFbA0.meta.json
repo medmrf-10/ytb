@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:e0ZaBcMFbA0",
- "vid": "e0ZaBcMFbA0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 552,
- "n_src": "manifest",
- "title": "الدرس 548: كتاب الذكاة - باب المباح وما يباح للضرورة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3790,
- "sha256": "dd6c4345b453bc978929fb4bbe6c128127a920fb905fe0e9c0c0ef7fe26f3918",
- "nh": "5545d35628d17cb82ea0acedf3d550a95ec5a8192ce1bc1e6c47d5775a235b89",
- "chars": 30506,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.05cps)",
-  "transcribed_at": "2026-12-30T22:10:29.143292+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "e0ZaBcMFbA0",
-   "url": "https://www.youtube.com/watch?v=e0ZaBcMFbA0"
+  "v": 1,
+  "lid": "yt:e0ZaBcMFbA0",
+  "vid": "e0ZaBcMFbA0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 552,
+  "n_src": "manifest",
+  "title": "الدرس 548: كتاب الذكاة - باب المباح وما يباح للضرورة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3790,
+  "sha256": "dd6c4345b453bc978929fb4bbe6c128127a920fb905fe0e9c0c0ef7fe26f3918",
+  "nh": "5545d35628d17cb82ea0acedf3d550a95ec5a8192ce1bc1e6c47d5775a235b89",
+  "chars": 30506,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.05cps)",
+    "transcribed_at": "2026-12-30T22:10:29.143292+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "e0ZaBcMFbA0",
+      "url": "https://www.youtube.com/watch?v=e0ZaBcMFbA0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9988,
+    "spoken_align_pct": 99.88,
+    "audio_span_pct": 99.87,
+    "words": 5869,
+    "aligned": 5855,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:58"
   }
- ],
- "variants": [],
- "also_in": []
 }

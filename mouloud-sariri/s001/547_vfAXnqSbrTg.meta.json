@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:vfAXnqSbrTg",
- "vid": "vfAXnqSbrTg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 547,
- "n_src": "manifest",
- "title": "الدرس 543: كتاب الذكاة - أحكام عامة في الذكاة - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3333,
- "sha256": "1e72a7424199455c343ee83f0976ee6cec92494936ed46889219b49b860aa9ae",
- "nh": "9bdf550e5dfb2c2e74742f2397d2b4874bb286fa4983b7fee98f5ef43892396b",
- "chars": 29862,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(8.96cps)",
-  "transcribed_at": "2026-12-30T22:07:39.365412+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "vfAXnqSbrTg",
-   "url": "https://www.youtube.com/watch?v=vfAXnqSbrTg"
+  "v": 1,
+  "lid": "yt:vfAXnqSbrTg",
+  "vid": "vfAXnqSbrTg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 547,
+  "n_src": "manifest",
+  "title": "الدرس 543: كتاب الذكاة - أحكام عامة في الذكاة - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3333,
+  "sha256": "1e72a7424199455c343ee83f0976ee6cec92494936ed46889219b49b860aa9ae",
+  "nh": "9bdf550e5dfb2c2e74742f2397d2b4874bb286fa4983b7fee98f5ef43892396b",
+  "chars": 29862,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(8.96cps)",
+    "transcribed_at": "2026-12-30T22:07:39.365412+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "vfAXnqSbrTg",
+      "url": "https://www.youtube.com/watch?v=vfAXnqSbrTg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.93,
+    "words": 5730,
+    "aligned": 5713,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:51"
   }
- ],
- "variants": [],
- "also_in": []
 }
