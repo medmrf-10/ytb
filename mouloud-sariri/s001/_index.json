@@ -1,8 +1,8 @@
 {
-  "aligned": 931,
-  "aligned_ratio": 0.9925,
+  "aligned": 937,
+  "aligned_ratio": 0.9979,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.8598,
+  "coverage": 0.8607,
   "declared_total": 1091,
   "key": "s001",
   "lessons": [
@@ -7553,8 +7553,8 @@
       "vid": "-aqnz2h3ACk"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 39602,
       "dur": 4531,
       "file": "596_-2Khkve4CiY.txt",
@@ -7564,8 +7564,8 @@
       "vid": "-2Khkve4CiY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 27372,
       "dur": 3762,
       "file": "597_kob_scP0ikg.txt",
@@ -7586,8 +7586,8 @@
       "vid": "-NH8GoQLz38"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 29062,
       "dur": 3426,
       "file": "601_4wZabPgeyHQ.txt",
@@ -7597,8 +7597,8 @@
       "vid": "4wZabPgeyHQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 24782,
       "dur": 3102,
       "file": "602_bHTkUqzDUjk.txt",
@@ -7608,8 +7608,8 @@
       "vid": "bHTkUqzDUjk"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 31892,
       "dur": 3955,
       "file": "603_C30Lkvo_uMU.txt",
@@ -7619,8 +7619,8 @@
       "vid": "C30Lkvo_uMU"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 25280,
       "dur": 3035,
       "file": "606_otjAasYbnRU.txt",
@@ -7628,6 +7628,17 @@
       "stem": "606_otjAasYbnRU",
       "title": "الدرس 602: باب في الأيمان - تتمة | شرح مختصر خليل",
       "vid": "otjAasYbnRU"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 30127,
+      "dur": 3386,
+      "file": "609_S9x8nWsKEjs.txt",
+      "n": 609,
+      "stem": "609_S9x8nWsKEjs",
+      "title": "الدرس 605: باب في الأيمان - تتمة | شرح مختصر خليل",
+      "vid": "S9x8nWsKEjs"
     },
     {
       "align_coverage": 100.0,
@@ -10329,6 +10340,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-  "transcribed": 938,
+  "transcribed": 939,
   "v": 2
 }
