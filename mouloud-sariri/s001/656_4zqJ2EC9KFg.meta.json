@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:4zqJ2EC9KFg",
- "vid": "4zqJ2EC9KFg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 656,
- "n_src": "manifest",
- "title": "الدرس 652: باب الجهاد - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4946,
- "sha256": "d0fb0be7eaef7b7a0efe777533ec5aaee9860c119d0aefa8f067ee0ca8305ee9",
- "nh": "63c3d79e97aa86401e2f8d8c3c257dc279040cc869b6f8021c92a9e7fec08ef3",
- "chars": 41416,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.37cps)",
-  "transcribed_at": "2026-12-31T17:14:03.900313+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "4zqJ2EC9KFg",
-   "url": "https://www.youtube.com/watch?v=4zqJ2EC9KFg"
+  "v": 1,
+  "lid": "yt:4zqJ2EC9KFg",
+  "vid": "4zqJ2EC9KFg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 656,
+  "n_src": "manifest",
+  "title": "الدرس 652: باب الجهاد - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4946,
+  "sha256": "d0fb0be7eaef7b7a0efe777533ec5aaee9860c119d0aefa8f067ee0ca8305ee9",
+  "nh": "63c3d79e97aa86401e2f8d8c3c257dc279040cc869b6f8021c92a9e7fec08ef3",
+  "chars": 41416,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.37cps)",
+    "transcribed_at": "2026-12-31T17:14:03.900313+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "4zqJ2EC9KFg",
+      "url": "https://www.youtube.com/watch?v=4zqJ2EC9KFg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.9,
+    "words": 7961,
+    "aligned": 7940,
+    "interpolated": 13,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 18:40"
   }
- ],
- "variants": [],
- "also_in": []
 }
