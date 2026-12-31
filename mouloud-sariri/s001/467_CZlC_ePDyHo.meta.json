@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:CZlC_ePDyHo",
- "vid": "CZlC_ePDyHo",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 467,
- "n_src": "manifest",
- "title": "الدرس 462: كتاب الحج - طواف الوداع - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4578,
- "sha256": "69959505f4bd2a56d8a19cad729424898fc27ba435247e58e49696140249e0b6",
- "nh": "683c0b52ecdca579c61458bb68ade379d1bc68758aa41d4c809e3b293e3423f8",
- "chars": 39687,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.67cps)",
-  "transcribed_at": "2026-12-30T19:04:02.388713+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "CZlC_ePDyHo",
-   "url": "https://www.youtube.com/watch?v=CZlC_ePDyHo"
+  "v": 1,
+  "lid": "yt:CZlC_ePDyHo",
+  "vid": "CZlC_ePDyHo",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 467,
+  "n_src": "manifest",
+  "title": "الدرس 462: كتاب الحج - طواف الوداع - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4578,
+  "sha256": "69959505f4bd2a56d8a19cad729424898fc27ba435247e58e49696140249e0b6",
+  "nh": "683c0b52ecdca579c61458bb68ade379d1bc68758aa41d4c809e3b293e3423f8",
+  "chars": 39687,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.67cps)",
+    "transcribed_at": "2026-12-30T19:04:02.388713+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "CZlC_ePDyHo",
+      "url": "https://www.youtube.com/watch?v=CZlC_ePDyHo"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9985,
+    "spoken_align_pct": 99.85,
+    "audio_span_pct": 99.79,
+    "words": 7476,
+    "aligned": 7460,
+    "interpolated": 11,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 07:33"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:FKktSOMsmCw",
- "vid": "FKktSOMsmCw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 477,
- "n_src": "manifest",
- "title": "الدرس 472: كتاب الحج - ما يكره في الإحرام | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4719,
- "sha256": "cdbdb388895189aae04ab6dd0322675fa20dbb0c56f473143bdc58507eaba0df",
- "nh": "9769cb0934a7fe47f3b157019deda7fa863356dfab9b452a1df7aaa2e0b4ccaa",
- "chars": 40673,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.62cps)",
-  "transcribed_at": "2026-12-30T20:14:25.982766+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "FKktSOMsmCw",
-   "url": "https://www.youtube.com/watch?v=FKktSOMsmCw"
+  "v": 1,
+  "lid": "yt:FKktSOMsmCw",
+  "vid": "FKktSOMsmCw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 477,
+  "n_src": "manifest",
+  "title": "الدرس 472: كتاب الحج - ما يكره في الإحرام | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4719,
+  "sha256": "cdbdb388895189aae04ab6dd0322675fa20dbb0c56f473143bdc58507eaba0df",
+  "nh": "9769cb0934a7fe47f3b157019deda7fa863356dfab9b452a1df7aaa2e0b4ccaa",
+  "chars": 40673,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.62cps)",
+    "transcribed_at": "2026-12-30T20:14:25.982766+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "FKktSOMsmCw",
+      "url": "https://www.youtube.com/watch?v=FKktSOMsmCw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9981,
+    "spoken_align_pct": 99.81,
+    "audio_span_pct": 99.91,
+    "words": 7764,
+    "aligned": 7749,
+    "interpolated": 15,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 07:49"
   }
- ],
- "variants": [],
- "also_in": []
 }

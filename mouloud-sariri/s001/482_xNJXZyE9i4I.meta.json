@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:xNJXZyE9i4I",
- "vid": "xNJXZyE9i4I",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 482,
- "n_src": "manifest",
- "title": "الدرس 477: كتاب الحج - ما يحرم في الإحرام - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4260,
- "sha256": "d6d2504e6379e2f717bfa1cbff50d10afe15142f3e87c823e8bdd3c686b35630",
- "nh": "06154b0bd44b2d9ffe35c9d19b2b4fe3ab35b0c2b2a03d0c7a1947107609af35",
- "chars": 37850,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.88cps)",
-  "transcribed_at": "2026-12-30T20:38:10.333676+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "xNJXZyE9i4I",
-   "url": "https://www.youtube.com/watch?v=xNJXZyE9i4I"
+  "v": 1,
+  "lid": "yt:xNJXZyE9i4I",
+  "vid": "xNJXZyE9i4I",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 482,
+  "n_src": "manifest",
+  "title": "الدرس 477: كتاب الحج - ما يحرم في الإحرام - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4260,
+  "sha256": "d6d2504e6379e2f717bfa1cbff50d10afe15142f3e87c823e8bdd3c686b35630",
+  "nh": "06154b0bd44b2d9ffe35c9d19b2b4fe3ab35b0c2b2a03d0c7a1947107609af35",
+  "chars": 37850,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.88cps)",
+    "transcribed_at": "2026-12-30T20:38:10.333676+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "xNJXZyE9i4I",
+      "url": "https://www.youtube.com/watch?v=xNJXZyE9i4I"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9955,
+    "spoken_align_pct": 99.55,
+    "audio_span_pct": 99.89,
+    "words": 7150,
+    "aligned": 7108,
+    "interpolated": 32,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 07:58"
   }
- ],
- "variants": [],
- "also_in": []
 }
