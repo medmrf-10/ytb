@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:fmU0lwXjQqg",
- "vid": "fmU0lwXjQqg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 647,
- "n_src": "manifest",
- "title": "الدرس 643: باب الجهاد - و سقط القتل و لو بعد الفتح | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4246,
- "sha256": "37660f86981686080c8a085aaa84b6c73d2da46f0023af764c32319f8c5ca9c5",
- "nh": "4b668ba7e5a178f9f70240d8072f457342de20ac22cd9ad3a8fca233200668b2",
- "chars": 36472,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.59cps)",
-  "transcribed_at": "2026-12-31T16:55:59.828463+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "fmU0lwXjQqg",
-   "url": "https://www.youtube.com/watch?v=fmU0lwXjQqg"
+  "v": 1,
+  "lid": "yt:fmU0lwXjQqg",
+  "vid": "fmU0lwXjQqg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 647,
+  "n_src": "manifest",
+  "title": "الدرس 643: باب الجهاد - و سقط القتل و لو بعد الفتح | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4246,
+  "sha256": "37660f86981686080c8a085aaa84b6c73d2da46f0023af764c32319f8c5ca9c5",
+  "nh": "4b668ba7e5a178f9f70240d8072f457342de20ac22cd9ad3a8fca233200668b2",
+  "chars": 36472,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.59cps)",
+    "transcribed_at": "2026-12-31T16:55:59.828463+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "fmU0lwXjQqg",
+      "url": "https://www.youtube.com/watch?v=fmU0lwXjQqg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.9,
+    "words": 6871,
+    "aligned": 6855,
+    "interpolated": 6,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 18:30"
   }
- ],
- "variants": [],
- "also_in": []
 }

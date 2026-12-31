@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:4i1xvz_um4A",
- "vid": "4i1xvz_um4A",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 645,
- "n_src": "manifest",
- "title": "الدرس 641: باب الجهاد - و الوفاء بما فتح لنا به بعضهم | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5233,
- "sha256": "115870304e648f7698418e862a90424b0387006a16a9fdb41657dba440f5ae95",
- "nh": "32e0a067b1f9258ddb8040ef3653504986cf9c1a23772c54554378fe1c2f622b",
- "chars": 43554,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.32cps)",
-  "transcribed_at": "2026-12-31T16:53:02.261721+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "4i1xvz_um4A",
-   "url": "https://www.youtube.com/watch?v=4i1xvz_um4A"
+  "v": 1,
+  "lid": "yt:4i1xvz_um4A",
+  "vid": "4i1xvz_um4A",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 645,
+  "n_src": "manifest",
+  "title": "الدرس 641: باب الجهاد - و الوفاء بما فتح لنا به بعضهم | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5233,
+  "sha256": "115870304e648f7698418e862a90424b0387006a16a9fdb41657dba440f5ae95",
+  "nh": "32e0a067b1f9258ddb8040ef3653504986cf9c1a23772c54554378fe1c2f622b",
+  "chars": 43554,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.32cps)",
+    "transcribed_at": "2026-12-31T16:53:02.261721+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "4i1xvz_um4A",
+      "url": "https://www.youtube.com/watch?v=4i1xvz_um4A"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9994,
+    "spoken_align_pct": 99.94,
+    "audio_span_pct": 99.91,
+    "words": 8411,
+    "aligned": 8392,
+    "interpolated": 5,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 18:27"
   }
- ],
- "variants": [],
- "also_in": []
 }
