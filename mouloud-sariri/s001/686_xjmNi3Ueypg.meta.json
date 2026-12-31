@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:xjmNi3Ueypg",
- "vid": "xjmNi3Ueypg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 686,
- "n_src": "manifest",
- "title": "الدرس 682: باب في خصائص النبي صلى الله عليه وسلم  - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3372,
- "sha256": "47debff71ad549181dee06520a167fd0d3a08257472f70e2b46cbf378f42a342",
- "nh": "91e3b7e7e3c5a70089a8d945c5ce9bc6b12d8998466e1fe197ac4917f3367faf",
- "chars": 28614,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(8.49cps)",
-  "transcribed_at": "2026-12-31T17:50:51.899542+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "xjmNi3Ueypg",
-   "url": "https://www.youtube.com/watch?v=xjmNi3Ueypg"
+  "v": 1,
+  "lid": "yt:xjmNi3Ueypg",
+  "vid": "xjmNi3Ueypg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 686,
+  "n_src": "manifest",
+  "title": "الدرس 682: باب في خصائص النبي صلى الله عليه وسلم  - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3372,
+  "sha256": "47debff71ad549181dee06520a167fd0d3a08257472f70e2b46cbf378f42a342",
+  "nh": "91e3b7e7e3c5a70089a8d945c5ce9bc6b12d8998466e1fe197ac4917f3367faf",
+  "chars": 28614,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(8.49cps)",
+    "transcribed_at": "2026-12-31T17:50:51.899542+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "xjmNi3Ueypg",
+      "url": "https://www.youtube.com/watch?v=xjmNi3Ueypg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.85,
+    "words": 5609,
+    "aligned": 5599,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 19:15"
   }
- ],
- "variants": [],
- "also_in": []
 }
