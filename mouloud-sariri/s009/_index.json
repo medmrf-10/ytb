@@ -1,126 +1,153 @@
 {
-  "aligned": 10,
-  "aligned_ratio": 1.0,
-  "category": "أصول الفقه ومقاصد الشريعة",
-  "coverage": 0.0262,
-  "declared_total": 382,
-  "key": "s009",
-  "lessons": [
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 38441,
-      "dur": 4162,
-      "file": "001_K7tLYUCX8dg.txt",
-      "n": 1,
-      "stem": "001_K7tLYUCX8dg",
-      "title": "الدرس 1: مقدمات | شرح جمع الجوامع",
-      "vid": "K7tLYUCX8dg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 23746,
-      "dur": 3409,
-      "file": "002_cEa0k0kZCFc.txt",
-      "n": 2,
-      "stem": "002_cEa0k0kZCFc",
-      "title": "الدرس 2: مقدمة المتن - مطالب البسملة | شرح جمع الجوامع",
-      "vid": "cEa0k0kZCFc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 30183,
-      "dur": 4196,
-      "file": "003_X-a63SQzSSo.txt",
-      "n": 3,
-      "stem": "003_X-a63SQzSSo",
-      "title": "الدرس 3: مقدمة المتن - مطالب الحمدلة | شرح جمع الجوامع",
-      "vid": "X-a63SQzSSo"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 22363,
-      "dur": 3481,
-      "file": "004_cpkHrsCN8Aw.txt",
-      "n": 4,
-      "stem": "004_cpkHrsCN8Aw",
-      "title": "الدرس 4: مقدمة المتن - الموازنة بين الحمدلتين | شرح جمع الجوامع",
-      "vid": "cpkHrsCN8Aw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 39051,
-      "dur": 4940,
-      "file": "005_lXUeo5u6ETs.txt",
-      "n": 5,
-      "stem": "005_lXUeo5u6ETs",
-      "title": "الدرس 5: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
-      "vid": "lXUeo5u6ETs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 23083,
-      "dur": 3090,
-      "file": "006_EObWCevEnK4.txt",
-      "n": 6,
-      "stem": "006_EObWCevEnK4",
-      "title": "الدرس 6: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
-      "vid": "EObWCevEnK4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 30723,
-      "dur": 4174,
-      "file": "007_5sLG2fp38Ik.txt",
-      "n": 7,
-      "stem": "007_5sLG2fp38Ik",
-      "title": "الدرس 7: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
-      "vid": "5sLG2fp38Ik"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 27829,
-      "dur": 3613,
-      "file": "008_f6lBOmhv6rc.txt",
-      "n": 8,
-      "stem": "008_f6lBOmhv6rc",
-      "title": "الدرس 8: فصل - مبحث: نحمدك اللهم | شرح جمع الجوامع",
-      "vid": "f6lBOmhv6rc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 25409,
-      "dur": 3600,
-      "file": "009_zMrmtZYboAA.txt",
-      "n": 9,
-      "stem": "009_zMrmtZYboAA",
-      "title": "الدرس 9: فصل- مبحث : نحمدك اللهم - تتمة | شرح جمع الجوامع",
-      "vid": "zMrmtZYboAA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 28593,
-      "dur": 3489,
-      "file": "010_hca125enqn8.txt",
-      "n": 10,
-      "stem": "010_hca125enqn8",
-      "title": "الدرس 10: فصل - مبحث : نحمدك اللهم - تتمة | شرح جمع الجوامع",
-      "vid": "hca125enqn8"
-    }
-  ],
-  "series_id": "sariri__s009",
-  "sheikh": "mouloud-sariri",
-  "sheikh_name": "مولود السريري",
-  "title": "شرح كتاب جمع الجوامع في أصول الفقه لتاج الدين السبكي (من المقدمات إلى بداية مبحث المجاز — الدروس 1 – 382)",
-  "transcribed": 10,
-  "v": 2
+ "v": 2,
+ "sheikh": "mouloud-sariri",
+ "key": "s009",
+ "series_id": "sariri__s009",
+ "title": "شرح كتاب جمع الجوامع في أصول الفقه لتاج الدين السبكي (من المقدمات إلى بداية مبحث المجاز — الدروس 1 – 382)",
+ "category": "أصول الفقه ومقاصد الشريعة",
+ "declared_total": 382,
+ "transcribed": 15,
+ "aligned": 10,
+ "aligned_pct": "66.7%",
+ "coverage": 0.0393,
+ "coverage_pct": "3.9%",
+ "chars": 421746,
+ "dur": 55775,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "K7tLYUCX8dg",
+   "title": "الدرس 1: مقدمات | شرح جمع الجوامع",
+   "file": "001_K7tLYUCX8dg.txt",
+   "chars": 38440,
+   "dur_s": 4162,
+   "aligned": true
+  },
+  {
+   "n": 2,
+   "vid": "cEa0k0kZCFc",
+   "title": "الدرس 2: مقدمة المتن - مطالب البسملة | شرح جمع الجوامع",
+   "file": "002_cEa0k0kZCFc.txt",
+   "chars": 23745,
+   "dur_s": 3409,
+   "aligned": true
+  },
+  {
+   "n": 3,
+   "vid": "X-a63SQzSSo",
+   "title": "الدرس 3: مقدمة المتن - مطالب الحمدلة | شرح جمع الجوامع",
+   "file": "003_X-a63SQzSSo.txt",
+   "chars": 30182,
+   "dur_s": 4196,
+   "aligned": true
+  },
+  {
+   "n": 4,
+   "vid": "cpkHrsCN8Aw",
+   "title": "الدرس 4: مقدمة المتن - الموازنة بين الحمدلتين | شرح جمع الجوامع",
+   "file": "004_cpkHrsCN8Aw.txt",
+   "chars": 22362,
+   "dur_s": 3481,
+   "aligned": true
+  },
+  {
+   "n": 5,
+   "vid": "lXUeo5u6ETs",
+   "title": "الدرس 5: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
+   "file": "005_lXUeo5u6ETs.txt",
+   "chars": 39050,
+   "dur_s": 4940,
+   "aligned": true
+  },
+  {
+   "n": 6,
+   "vid": "EObWCevEnK4",
+   "title": "الدرس 6: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
+   "file": "006_EObWCevEnK4.txt",
+   "chars": 23082,
+   "dur_s": 3090,
+   "aligned": true
+  },
+  {
+   "n": 7,
+   "vid": "5sLG2fp38Ik",
+   "title": "الدرس 7: مقدمة المتن - مبحث في وصف الشارح لشرحه | شرح جمع الجوامع",
+   "file": "007_5sLG2fp38Ik.txt",
+   "chars": 30722,
+   "dur_s": 4174,
+   "aligned": true
+  },
+  {
+   "n": 8,
+   "vid": "f6lBOmhv6rc",
+   "title": "الدرس 8: فصل - مبحث: نحمدك اللهم | شرح جمع الجوامع",
+   "file": "008_f6lBOmhv6rc.txt",
+   "chars": 27828,
+   "dur_s": 3613,
+   "aligned": true
+  },
+  {
+   "n": 9,
+   "vid": "zMrmtZYboAA",
+   "title": "الدرس 9: فصل- مبحث : نحمدك اللهم - تتمة | شرح جمع الجوامع",
+   "file": "009_zMrmtZYboAA.txt",
+   "chars": 25408,
+   "dur_s": 3600,
+   "aligned": true
+  },
+  {
+   "n": 10,
+   "vid": "hca125enqn8",
+   "title": "الدرس 10: فصل - مبحث : نحمدك اللهم - تتمة | شرح جمع الجوامع",
+   "file": "010_hca125enqn8.txt",
+   "chars": 28592,
+   "dur_s": 3489,
+   "aligned": true
+  },
+  {
+   "n": 12,
+   "vid": "lgf_cfv25SA",
+   "title": "الدرس 12: فصل - مبحث : الصلاة على النبي | شرح جمع الجوامع",
+   "file": "012_lgf_cfv25SA.txt",
+   "chars": 28193,
+   "dur_s": 3571,
+   "aligned": false
+  },
+  {
+   "n": 13,
+   "vid": "6GrTf86SoG0",
+   "title": "الدرس 13: فصل- مبحث: هادي الأمة | شرح جمع الجوامع",
+   "file": "013_6GrTf86SoG0.txt",
+   "chars": 26578,
+   "dur_s": 3351,
+   "aligned": false
+  },
+  {
+   "n": 16,
+   "vid": "Ms_8RJLMR0g",
+   "title": "الدرس 16: مبحث: من فن الأصول بالقواعد القواطع | شرح جمع الجوامع",
+   "file": "016_Ms_8RJLMR0g.txt",
+   "chars": 26836,
+   "dur_s": 3821,
+   "aligned": false
+  },
+  {
+   "n": 17,
+   "vid": "LtY11jNDETY",
+   "title": "الدرس 17: مبحث: من فن الأصول بالقواعد القواطع- تتمة | شرح جمع الجوامع",
+   "file": "017_LtY11jNDETY.txt",
+   "chars": 30197,
+   "dur_s": 3822,
+   "aligned": false
+  },
+  {
+   "n": 18,
+   "vid": "aM4SQXqF_Os",
+   "title": "الدرس 18: مبحث: البالغ من الإحاطة | شرح جمع الجوامع",
+   "file": "018_aM4SQXqF_Os.txt",
+   "chars": 20531,
+   "dur_s": 3056,
+   "aligned": false
+  }
+ ]
 }
