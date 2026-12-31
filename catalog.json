@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1046,
-   "chars": 35585943,
-   "lessons": 1173,
+   "chars": 35813352,
+   "lessons": 1179,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -11,17 +11,17 @@
    "series_list": [
     {
      "aligned": 804,
-     "aligned_pct": "88.4%",
+     "aligned_pct": "87.8%",
      "category": "الفقه المالكي وأصوله",
-     "coverage": 0.8341,
-     "coverage_pct": "83.4%",
+     "coverage": 0.8396,
+     "coverage_pct": "84.0%",
      "declared_total": 1091,
      "dir": "s001/",
-     "dur": 4004668,
+     "dur": 4030722,
      "key": "s001",
      "series_id": "sariri__s001",
      "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-     "transcribed": 910
+     "transcribed": 916
     },
     {
      "aligned": 0,
@@ -5924,9 +5924,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 398,
-  "lessons": 8174,
+  "lessons": 8180,
   "aligned": 5920,
-  "chars": 200920253
+  "chars": 201147662
  },
  "v": 2
 }
