@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LtY11jNDETY",
- "vid": "LtY11jNDETY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 17,
- "n_src": "manifest",
- "title": "الدرس 17: مبحث: من فن الأصول بالقواعد القواطع- تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3822,
- "sha256": "40d2189cf0fd01cddc21533f00aeb009fa2f8ffb957e91dfff27923d78c1e32a",
- "nh": "293f4157581853766a0d56338824badf3ce620f6e8cdedbdc8f1e1165f1670dc",
- "chars": 30197,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.90cps)",
-  "transcribed_at": "2026-12-31T22:36:41.682993+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LtY11jNDETY",
-   "url": "https://www.youtube.com/watch?v=LtY11jNDETY"
+  "v": 1,
+  "lid": "yt:LtY11jNDETY",
+  "vid": "LtY11jNDETY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 17,
+  "n_src": "manifest",
+  "title": "الدرس 17: مبحث: من فن الأصول بالقواعد القواطع- تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3822,
+  "sha256": "40d2189cf0fd01cddc21533f00aeb009fa2f8ffb957e91dfff27923d78c1e32a",
+  "nh": "293f4157581853766a0d56338824badf3ce620f6e8cdedbdc8f1e1165f1670dc",
+  "chars": 30197,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.90cps)",
+    "transcribed_at": "2026-12-31T22:36:41.682993+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LtY11jNDETY",
+      "url": "https://www.youtube.com/watch?v=LtY11jNDETY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9975,
+    "spoken_align_pct": 99.75,
+    "audio_span_pct": 99.93,
+    "words": 5630,
+    "aligned": 5616,
+    "interpolated": 14,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 23:56"
   }
- ],
- "variants": [],
- "also_in": []
 }

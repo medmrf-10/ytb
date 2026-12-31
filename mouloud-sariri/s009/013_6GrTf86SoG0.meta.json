@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:6GrTf86SoG0",
- "vid": "6GrTf86SoG0",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 13,
- "n_src": "manifest",
- "title": "الدرس 13: فصل- مبحث: هادي الأمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3351,
- "sha256": "7be7d783a53b5b5df4308386861a52055a0c74934be3c0931f3af1c3eca63e1a",
- "nh": "3386570da7c064d5025eddbd0866782f82222851a00659c9d0744456e7d30126",
- "chars": 26578,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.93cps)",
-  "transcribed_at": "2026-12-31T22:34:43.333442+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "6GrTf86SoG0",
-   "url": "https://www.youtube.com/watch?v=6GrTf86SoG0"
+  "v": 1,
+  "lid": "yt:6GrTf86SoG0",
+  "vid": "6GrTf86SoG0",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 13,
+  "n_src": "manifest",
+  "title": "الدرس 13: فصل- مبحث: هادي الأمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3351,
+  "sha256": "7be7d783a53b5b5df4308386861a52055a0c74934be3c0931f3af1c3eca63e1a",
+  "nh": "3386570da7c064d5025eddbd0866782f82222851a00659c9d0744456e7d30126",
+  "chars": 26578,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.93cps)",
+    "transcribed_at": "2026-12-31T22:34:43.333442+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "6GrTf86SoG0",
+      "url": "https://www.youtube.com/watch?v=6GrTf86SoG0"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9986,
+    "spoken_align_pct": 99.86,
+    "audio_span_pct": 99.92,
+    "words": 4923,
+    "aligned": 4896,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 23:53"
   }
- ],
- "variants": [],
- "also_in": []
 }
