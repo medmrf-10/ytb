@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:BAK1_IhKyNY",
- "vid": "BAK1_IhKyNY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 725,
- "n_src": "manifest",
- "title": "الدرس 721: باب في النكاح -  الأنكحة الفاسدة  ما يفسخ مطلقا | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3692,
- "sha256": "ffef6c215062076001c4b2bb5c07a462943769eb2449519236cc767a26a106bb",
- "nh": "9fd1c64049596f977f016456d8dff564b95cdd0045ace2f3324da6e4f07fed14",
- "chars": 33786,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(9.15cps)",
-  "transcribed_at": "2026-12-31T18:38:36.213803+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "BAK1_IhKyNY",
-   "url": "https://www.youtube.com/watch?v=BAK1_IhKyNY"
+  "v": 1,
+  "lid": "yt:BAK1_IhKyNY",
+  "vid": "BAK1_IhKyNY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 725,
+  "n_src": "manifest",
+  "title": "الدرس 721: باب في النكاح -  الأنكحة الفاسدة  ما يفسخ مطلقا | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3692,
+  "sha256": "ffef6c215062076001c4b2bb5c07a462943769eb2449519236cc767a26a106bb",
+  "nh": "9fd1c64049596f977f016456d8dff564b95cdd0045ace2f3324da6e4f07fed14",
+  "chars": 33786,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(9.15cps)",
+    "transcribed_at": "2026-12-31T18:38:36.213803+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "BAK1_IhKyNY",
+      "url": "https://www.youtube.com/watch?v=BAK1_IhKyNY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.79,
+    "words": 6507,
+    "aligned": 6497,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 20:01"
   }
- ],
- "variants": [],
- "also_in": []
 }

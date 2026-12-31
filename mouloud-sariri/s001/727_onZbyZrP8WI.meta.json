@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:onZbyZrP8WI",
- "vid": "onZbyZrP8WI",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 727,
- "n_src": "manifest",
- "title": "الدرس 723: باب في النكاح - النكاح الفاسد هل فيه الصداق أم لا ؟ | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4619,
- "sha256": "e88f0a1a984a2e5b9c58f5cd68254611a44feb88f043eb3df2aa5fc91b0a22ca",
- "nh": "1e24185a25cee65bba1c6ed00b60ef17ca30b534775d180a0a76d3668dfbf158",
- "chars": 41160,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.91cps)",
-  "transcribed_at": "2026-12-31T18:40:14.751375+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "onZbyZrP8WI",
-   "url": "https://www.youtube.com/watch?v=onZbyZrP8WI"
+  "v": 1,
+  "lid": "yt:onZbyZrP8WI",
+  "vid": "onZbyZrP8WI",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 727,
+  "n_src": "manifest",
+  "title": "الدرس 723: باب في النكاح - النكاح الفاسد هل فيه الصداق أم لا ؟ | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4619,
+  "sha256": "e88f0a1a984a2e5b9c58f5cd68254611a44feb88f043eb3df2aa5fc91b0a22ca",
+  "nh": "1e24185a25cee65bba1c6ed00b60ef17ca30b534775d180a0a76d3668dfbf158",
+  "chars": 41160,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.91cps)",
+    "transcribed_at": "2026-12-31T18:40:14.751375+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "onZbyZrP8WI",
+      "url": "https://www.youtube.com/watch?v=onZbyZrP8WI"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9949,
+    "spoken_align_pct": 99.49,
+    "audio_span_pct": 99.89,
+    "words": 7783,
+    "aligned": 7731,
+    "interpolated": 40,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2026-12-31 20:02"
   }
- ],
- "variants": [],
- "also_in": []
 }

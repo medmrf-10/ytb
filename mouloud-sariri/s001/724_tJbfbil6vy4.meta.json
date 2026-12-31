@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:tJbfbil6vy4",
- "vid": "tJbfbil6vy4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 724,
- "n_src": "manifest",
- "title": "الدرس 720: باب في النكاح -  الأنكحة الفاسدة  ما يفسخ قبل الدخول فقط | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3394,
- "sha256": "b6af8021ddfc8703930533fb0173947cfd53005c38f898bfe5ff2ba26ae7adc3",
- "nh": "f947c77c67e549c011da6130eb704fc65da1f48d5ca22a80ef79a76668d90f90",
- "chars": 32033,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(9.44cps)",
-  "transcribed_at": "2026-12-31T18:37:14.129300+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "tJbfbil6vy4",
-   "url": "https://www.youtube.com/watch?v=tJbfbil6vy4"
+  "v": 1,
+  "lid": "yt:tJbfbil6vy4",
+  "vid": "tJbfbil6vy4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 724,
+  "n_src": "manifest",
+  "title": "الدرس 720: باب في النكاح -  الأنكحة الفاسدة  ما يفسخ قبل الدخول فقط | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3394,
+  "sha256": "b6af8021ddfc8703930533fb0173947cfd53005c38f898bfe5ff2ba26ae7adc3",
+  "nh": "f947c77c67e549c011da6130eb704fc65da1f48d5ca22a80ef79a76668d90f90",
+  "chars": 32033,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(9.44cps)",
+    "transcribed_at": "2026-12-31T18:37:14.129300+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "tJbfbil6vy4",
+      "url": "https://www.youtube.com/watch?v=tJbfbil6vy4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9985,
+    "spoken_align_pct": 99.85,
+    "audio_span_pct": 99.94,
+    "words": 6188,
+    "aligned": 6177,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 19:59"
   }
- ],
- "variants": [],
- "also_in": []
 }
