@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:8MAC7XxqqJk",
- "vid": "8MAC7XxqqJk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 585,
- "n_src": "manifest",
- "title": "الدرس 581: باب في الأيمان - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 5917,
- "sha256": "e15a46f608916c1d483ee6b221b36b5d826afaedb7233b77e110b6d62cf4b8ab",
- "nh": "54d3207d4eeb8585fc7f7295a300b8de1273d22ea26ec7e7845ffde7ecae1579",
- "chars": 53035,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "7-chunks(8.96cps)",
-  "transcribed_at": "2026-12-31T07:14:14.506196+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "8MAC7XxqqJk",
-   "url": "https://www.youtube.com/watch?v=8MAC7XxqqJk"
+  "v": 1,
+  "lid": "yt:8MAC7XxqqJk",
+  "vid": "8MAC7XxqqJk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 585,
+  "n_src": "manifest",
+  "title": "الدرس 581: باب في الأيمان - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 5917,
+  "sha256": "e15a46f608916c1d483ee6b221b36b5d826afaedb7233b77e110b6d62cf4b8ab",
+  "nh": "54d3207d4eeb8585fc7f7295a300b8de1273d22ea26ec7e7845ffde7ecae1579",
+  "chars": 53035,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "7-chunks(8.96cps)",
+    "transcribed_at": "2026-12-31T07:14:14.506196+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "8MAC7XxqqJk",
+      "url": "https://www.youtube.com/watch?v=8MAC7XxqqJk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9983,
+    "spoken_align_pct": 99.83,
+    "audio_span_pct": 99.93,
+    "words": 10172,
+    "aligned": 10145,
+    "interpolated": 17,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 11:03"
   }
- ],
- "variants": [],
- "also_in": []
 }
