@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:L1SqQ9r4XHc",
- "vid": "L1SqQ9r4XHc",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 736,
- "n_src": "manifest",
- "title": "الدرس 732: باب في النكاح - من قوله \"و بطل إن ضمن في مرضه عن وارث\" | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4401,
- "sha256": "353b6afdc8fd709943c258f4aded954200728511210889d66a33bcba8d8d0f01",
- "nh": "aa1878ef7c2c3ad799e435a6ac2058854e10d15535800620f2fd87833f33cf0d",
- "chars": 41328,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(9.39cps)",
-  "transcribed_at": "2026-12-31T18:53:15.534254+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "L1SqQ9r4XHc",
-   "url": "https://www.youtube.com/watch?v=L1SqQ9r4XHc"
+  "v": 1,
+  "lid": "yt:L1SqQ9r4XHc",
+  "vid": "L1SqQ9r4XHc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 736,
+  "n_src": "manifest",
+  "title": "الدرس 732: باب في النكاح - من قوله \"و بطل إن ضمن في مرضه عن وارث\" | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4401,
+  "sha256": "353b6afdc8fd709943c258f4aded954200728511210889d66a33bcba8d8d0f01",
+  "nh": "aa1878ef7c2c3ad799e435a6ac2058854e10d15535800620f2fd87833f33cf0d",
+  "chars": 41328,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(9.39cps)",
+    "transcribed_at": "2026-12-31T18:53:15.534254+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "L1SqQ9r4XHc",
+      "url": "https://www.youtube.com/watch?v=L1SqQ9r4XHc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9993,
+    "spoken_align_pct": 99.93,
+    "audio_span_pct": 99.89,
+    "words": 8050,
+    "aligned": 8037,
+    "interpolated": 6,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 20:12"
   }
- ],
- "variants": [],
- "also_in": []
 }
