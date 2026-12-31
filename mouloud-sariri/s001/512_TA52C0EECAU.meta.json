@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:TA52C0EECAU",
- "vid": "TA52C0EECAU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 512,
- "n_src": "manifest",
- "title": "الدرس 508: كتاب الحج - أحكام الهدي - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3553,
- "sha256": "a2ab6406eacf7e71a94524d2e075e7fa6ea8ba5784c7e800942f18e2b75dd6ab",
- "nh": "ffb2ffb8fa3f8adfe8e50a8f4937f0f39d1a88a58857379831064445c6d51af5",
- "chars": 28796,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(8.10cps)",
-  "transcribed_at": "2026-12-30T20:49:52.837518+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "TA52C0EECAU",
-   "url": "https://www.youtube.com/watch?v=TA52C0EECAU"
+  "v": 1,
+  "lid": "yt:TA52C0EECAU",
+  "vid": "TA52C0EECAU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 512,
+  "n_src": "manifest",
+  "title": "الدرس 508: كتاب الحج - أحكام الهدي - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3553,
+  "sha256": "a2ab6406eacf7e71a94524d2e075e7fa6ea8ba5784c7e800942f18e2b75dd6ab",
+  "nh": "ffb2ffb8fa3f8adfe8e50a8f4937f0f39d1a88a58857379831064445c6d51af5",
+  "chars": 28796,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(8.10cps)",
+    "transcribed_at": "2026-12-30T20:49:52.837518+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "TA52C0EECAU",
+      "url": "https://www.youtube.com/watch?v=TA52C0EECAU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9986,
+    "spoken_align_pct": 99.86,
+    "audio_span_pct": 99.89,
+    "words": 5593,
+    "aligned": 5556,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 08:51"
   }
- ],
- "variants": [],
- "also_in": []
 }

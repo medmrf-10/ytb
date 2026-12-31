@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:VNV2b6FpBqA",
- "vid": "VNV2b6FpBqA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 505,
- "n_src": "manifest",
- "title": "الدرس 500: كتاب الحج - التعرض للصيد - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4097,
- "sha256": "3ec69b7b416f884fc5312448165903c8f80963b2d29abeb6f3859bce4abe9871",
- "nh": "81b784f0781bd86a3767efe887c91adc0ea8c1b255986ffdf7adf9517aaf1f8d",
- "chars": 35167,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.58cps)",
-  "transcribed_at": "2026-12-30T20:47:19.860446+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "VNV2b6FpBqA",
-   "url": "https://www.youtube.com/watch?v=VNV2b6FpBqA"
+  "v": 1,
+  "lid": "yt:VNV2b6FpBqA",
+  "vid": "VNV2b6FpBqA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 505,
+  "n_src": "manifest",
+  "title": "الدرس 500: كتاب الحج - التعرض للصيد - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4097,
+  "sha256": "3ec69b7b416f884fc5312448165903c8f80963b2d29abeb6f3859bce4abe9871",
+  "nh": "81b784f0781bd86a3767efe887c91adc0ea8c1b255986ffdf7adf9517aaf1f8d",
+  "chars": 35167,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.58cps)",
+    "transcribed_at": "2026-12-30T20:47:19.860446+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "VNV2b6FpBqA",
+      "url": "https://www.youtube.com/watch?v=VNV2b6FpBqA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9989,
+    "spoken_align_pct": 99.89,
+    "audio_span_pct": 99.88,
+    "words": 6656,
+    "aligned": 6649,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 08:39"
   }
- ],
- "variants": [],
- "also_in": []
 }
