@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:LJx7cc2YOXE",
- "vid": "LJx7cc2YOXE",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 495,
- "n_src": "manifest",
- "title": "الدرس 490: كتاب الحج - التعرض للصيد - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3709,
- "sha256": "a31c89300d437889be7fb9541ae302a8bf9fec1126e6a7f3719fd871b818d65b",
- "nh": "be57d7924f8676f2794d7327b5a886f1dda995c35ce3d47365691a8f3755c0d0",
- "chars": 29541,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(7.96cps)",
-  "transcribed_at": "2026-12-30T20:37:39.873610+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "LJx7cc2YOXE",
-   "url": "https://www.youtube.com/watch?v=LJx7cc2YOXE"
+  "v": 1,
+  "lid": "yt:LJx7cc2YOXE",
+  "vid": "LJx7cc2YOXE",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 495,
+  "n_src": "manifest",
+  "title": "الدرس 490: كتاب الحج - التعرض للصيد - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3709,
+  "sha256": "a31c89300d437889be7fb9541ae302a8bf9fec1126e6a7f3719fd871b818d65b",
+  "nh": "be57d7924f8676f2794d7327b5a886f1dda995c35ce3d47365691a8f3755c0d0",
+  "chars": 29541,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(7.96cps)",
+    "transcribed_at": "2026-12-30T20:37:39.873610+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "LJx7cc2YOXE",
+      "url": "https://www.youtube.com/watch?v=LJx7cc2YOXE"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9987,
+    "spoken_align_pct": 99.87,
+    "audio_span_pct": 99.87,
+    "words": 5591,
+    "aligned": 5553,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 08:21"
   }
- ],
- "variants": [],
- "also_in": []
 }
