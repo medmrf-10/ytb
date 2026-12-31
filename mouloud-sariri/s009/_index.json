@@ -6,13 +6,13 @@
  "title": "شرح كتاب جمع الجوامع في أصول الفقه لتاج الدين السبكي (من المقدمات إلى بداية مبحث المجاز — الدروس 1 – 382)",
  "category": "أصول الفقه ومقاصد الشريعة",
  "declared_total": 382,
- "transcribed": 39,
+ "transcribed": 44,
  "aligned": 34,
- "aligned_pct": "87.2%",
- "coverage": 0.1021,
- "coverage_pct": "10.2%",
- "chars": 1089912,
- "dur": 140634,
+ "aligned_pct": "77.3%",
+ "coverage": 0.1152,
+ "coverage_pct": "11.5%",
+ "chars": 1204041,
+ "dur": 155788,
  "lessons": [
   {
    "n": 1,
@@ -330,6 +330,15 @@
    "aligned": false
   },
   {
+   "n": 36,
+   "vid": "mNuEirxdsEI",
+   "title": "الدرس 36: تعريف الفقه - تتمة | شرح جمع الجوامع",
+   "file": "036_mNuEirxdsEI.txt",
+   "chars": 26780,
+   "dur_s": 3652,
+   "aligned": false
+  },
+  {
    "n": 38,
    "vid": "kzra-WTUj5Y",
    "title": "الدرس 38: تعريف الحكم - تتمة | شرح جمع الجوامع",
@@ -357,12 +366,48 @@
    "aligned": false
   },
   {
+   "n": 41,
+   "vid": "Xv5gd3DjF8E",
+   "title": "الدرس 41: تعريف الحكم - تتمة | شرح جمع الجوامع",
+   "file": "041_Xv5gd3DjF8E.txt",
+   "chars": 18277,
+   "dur_s": 2626,
+   "aligned": false
+  },
+  {
+   "n": 42,
+   "vid": "8NgLj-xdJeM",
+   "title": "الدرس 42: تعريف الحكم - تتمة | شرح جمع الجوامع",
+   "file": "042_8NgLj-xdJeM.txt",
+   "chars": 24438,
+   "dur_s": 3046,
+   "aligned": false
+  },
+  {
+   "n": 43,
+   "vid": "Y2Tqm8xQpZk",
+   "title": "الدرس 43: تعريف الحكم - تتمة | شرح جمع الجوامع",
+   "file": "043_Y2Tqm8xQpZk.txt",
+   "chars": 23293,
+   "dur_s": 3024,
+   "aligned": false
+  },
+  {
    "n": 44,
    "vid": "HbmUEm2ZuUk",
    "title": "الدرس 44: تعريف الحكم - تتمة | شرح جمع الجوامع",
    "file": "044_HbmUEm2ZuUk.txt",
    "chars": 28864,
    "dur_s": 3573,
+   "aligned": false
+  },
+  {
+   "n": 45,
+   "vid": "7LAWUe-hff4",
+   "title": "الدرس 45: التحسين والتقبيح | شرح جمع الجوامع",
+   "file": "045_7LAWUe-hff4.txt",
+   "chars": 21341,
+   "dur_s": 2806,
    "aligned": false
   }
  ]
