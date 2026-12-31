@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:HeGL6yl7-3s",
- "vid": "HeGL6yl7-3s",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 703,
- "n_src": "manifest",
- "title": "الدرس 699: باب في النكاح  - تتمة | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4387,
- "sha256": "c6f0fb9b0f3cd75135ec80ddc15cceca66823c68edccd01c8d78acb55be55a34",
- "nh": "a4366347f98814411cc28a105ac7c3dc4afee10664ffb950244d098f080f7938",
- "chars": 38582,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.79cps)",
-  "transcribed_at": "2026-12-31T18:09:36.164094+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "HeGL6yl7-3s",
-   "url": "https://www.youtube.com/watch?v=HeGL6yl7-3s"
+  "v": 1,
+  "lid": "yt:HeGL6yl7-3s",
+  "vid": "HeGL6yl7-3s",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 703,
+  "n_src": "manifest",
+  "title": "الدرس 699: باب في النكاح  - تتمة | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4387,
+  "sha256": "c6f0fb9b0f3cd75135ec80ddc15cceca66823c68edccd01c8d78acb55be55a34",
+  "nh": "a4366347f98814411cc28a105ac7c3dc4afee10664ffb950244d098f080f7938",
+  "chars": 38582,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.79cps)",
+    "transcribed_at": "2026-12-31T18:09:36.164094+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "HeGL6yl7-3s",
+      "url": "https://www.youtube.com/watch?v=HeGL6yl7-3s"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9988,
+    "spoken_align_pct": 99.88,
+    "audio_span_pct": 99.88,
+    "words": 7293,
+    "aligned": 7276,
+    "interpolated": 9,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 19:32"
   }
- ],
- "variants": [],
- "also_in": []
 }
