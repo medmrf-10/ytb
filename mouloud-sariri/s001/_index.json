@@ -1,8 +1,8 @@
 {
-  "aligned": 952,
-  "aligned_ratio": 0.9804,
+  "aligned": 958,
+  "aligned_ratio": 0.9846,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.89,
+  "coverage": 0.8918,
   "declared_total": 1091,
   "key": "s001",
   "lessons": [
@@ -7784,8 +7784,8 @@
       "vid": "jiYscQpcZNM"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 31747,
       "dur": 3659,
       "file": "616_F88AZhRJydQ.txt",
@@ -7795,8 +7795,8 @@
       "vid": "F88AZhRJydQ"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 36343,
       "dur": 3893,
       "file": "617_092uTDfRvLY.txt",
@@ -7806,8 +7806,8 @@
       "vid": "092uTDfRvLY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 31745,
       "dur": 3717,
       "file": "618_kIJ3A1LcuwY.txt",
@@ -7817,8 +7817,8 @@
       "vid": "kIJ3A1LcuwY"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 34171,
       "dur": 3933,
       "file": "619_mpSfWTN-i8A.txt",
@@ -7828,8 +7828,8 @@
       "vid": "mpSfWTN-i8A"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 33826,
       "dur": 3713,
       "file": "620_oQrkctNj2z4.txt",
@@ -7839,8 +7839,8 @@
       "vid": "oQrkctNj2z4"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 33291,
       "dur": 3976,
       "file": "621_C72t6_8PuPM.txt",
@@ -7991,6 +7991,28 @@
       "stem": "634_ScWJcfeYLQ0",
       "title": "الدرس 630: باب الجهاد - و دعو للإسلام وجوبا | شرح مختصر خليل",
       "vid": "ScWJcfeYLQ0"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 35423,
+      "dur": 4362,
+      "file": "639_rAmr5vhp-LU.txt",
+      "n": 639,
+      "stem": "639_rAmr5vhp-LU",
+      "title": "الدرس 635: باب الجهاد - و حرم الغلول | شرح مختصر خليل",
+      "vid": "rAmr5vhp-LU"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 18270,
+      "dur": 2266,
+      "file": "644_pWvupUUdeMg.txt",
+      "n": 644,
+      "stem": "644_pWvupUUdeMg",
+      "title": "الدرس 640: باب الجهاد - و قبول الامام هديتهم | شرح مختصر خليل",
+      "vid": "pWvupUUdeMg"
     },
     {
       "align_coverage": 100.0,
@@ -10692,6 +10714,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-  "transcribed": 971,
+  "transcribed": 973,
   "v": 2
 }
