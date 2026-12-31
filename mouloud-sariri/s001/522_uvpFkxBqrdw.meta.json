@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:uvpFkxBqrdw",
- "vid": "uvpFkxBqrdw",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 522,
- "n_src": "manifest",
- "title": "الدرس 518: تتمة أحكام الإحصار في الحج 03 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 3901,
- "sha256": "1f4a0f574dd604c640bff203e710db21bddcd37ee0a891338c6215d18bb75449",
- "nh": "078d51e2bc4f557c931cb190e34b65b7a604e58c7be3945552a28b9ca5620a60",
- "chars": 33159,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.50cps)",
-  "transcribed_at": "2026-12-30T21:01:24.048861+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "uvpFkxBqrdw",
-   "url": "https://www.youtube.com/watch?v=uvpFkxBqrdw"
+  "v": 1,
+  "lid": "yt:uvpFkxBqrdw",
+  "vid": "uvpFkxBqrdw",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 522,
+  "n_src": "manifest",
+  "title": "الدرس 518: تتمة أحكام الإحصار في الحج 03 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 3901,
+  "sha256": "1f4a0f574dd604c640bff203e710db21bddcd37ee0a891338c6215d18bb75449",
+  "nh": "078d51e2bc4f557c931cb190e34b65b7a604e58c7be3945552a28b9ca5620a60",
+  "chars": 33159,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.50cps)",
+    "transcribed_at": "2026-12-30T21:01:24.048861+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "uvpFkxBqrdw",
+      "url": "https://www.youtube.com/watch?v=uvpFkxBqrdw"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 100.0,
+    "words": 6420,
+    "aligned": 6405,
+    "interpolated": 6,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:08"
   }
- ],
- "variants": [],
- "also_in": []
 }

@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:UCsveIwbIi4",
- "vid": "UCsveIwbIi4",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s001",
- "n": 524,
- "n_src": "manifest",
- "title": "الدرس 520: تتمة أحكام الإحصار في الحج 05 | شرح مختصر خليل",
- "title_src": "yt_curated_s001",
- "dur_s": 4327,
- "sha256": "8c2de3b43b7c88dceb411661fe43aa5cc4393d907f5a2d03be208759958e9b71",
- "nh": "84b5a84e9b2c50f6ed647ac98e0a06eab499e094800d0cfdf31b457a223467b1",
- "chars": 34757,
- "quality": "ok",
- "winner": {
-  "store": "agy-gemini-helium-low-medmrf10",
-  "mode": "5-chunks(8.03cps)",
-  "transcribed_at": "2026-12-30T21:04:40.453835+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "UCsveIwbIi4",
-   "url": "https://www.youtube.com/watch?v=UCsveIwbIi4"
+  "v": 1,
+  "lid": "yt:UCsveIwbIi4",
+  "vid": "UCsveIwbIi4",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s001",
+  "n": 524,
+  "n_src": "manifest",
+  "title": "الدرس 520: تتمة أحكام الإحصار في الحج 05 | شرح مختصر خليل",
+  "title_src": "yt_curated_s001",
+  "dur_s": 4327,
+  "sha256": "8c2de3b43b7c88dceb411661fe43aa5cc4393d907f5a2d03be208759958e9b71",
+  "nh": "84b5a84e9b2c50f6ed647ac98e0a06eab499e094800d0cfdf31b457a223467b1",
+  "chars": 34757,
+  "quality": "ok",
+  "winner": {
+    "store": "agy-gemini-helium-low-medmrf10",
+    "mode": "5-chunks(8.03cps)",
+    "transcribed_at": "2026-12-30T21:04:40.453835+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "UCsveIwbIi4",
+      "url": "https://www.youtube.com/watch?v=UCsveIwbIi4"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9949,
+    "spoken_align_pct": 99.49,
+    "audio_span_pct": 99.99,
+    "words": 6726,
+    "aligned": 6673,
+    "interpolated": 34,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2026-12-31 09:11"
   }
- ],
- "variants": [],
- "also_in": []
 }
