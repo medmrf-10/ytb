@@ -1,8 +1,8 @@
 {
-  "aligned": 1056,
+  "aligned": 1058,
   "aligned_ratio": 0.986,
   "category": "الفقه المالكي وأصوله",
-  "coverage": 0.9817,
+  "coverage": 0.9835,
   "declared_total": 1091,
   "key": "s001",
   "lessons": [
@@ -8939,8 +8939,8 @@
       "vid": "FM7FPNPNOAA"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 41023,
       "dur": 5079,
       "file": "722_mmbjCxQBu38.txt",
@@ -8950,8 +8950,8 @@
       "vid": "mmbjCxQBu38"
     },
     {
-      "align_coverage": null,
-      "aligned": false,
+      "align_coverage": 100.0,
+      "aligned": true,
       "chars": 45573,
       "dur": 5364,
       "file": "723_uLmkK_7TQF4.txt",
@@ -9091,6 +9091,28 @@
       "stem": "735_OC7LJIumdW8",
       "title": "الدرس 731: باب في النكاح - من قوله \"و رجع الجميع لهم بالفساد\" | شرح مختصر خليل",
       "vid": "OC7LJIumdW8"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 41329,
+      "dur": 4401,
+      "file": "736_L1SqQ9r4XHc.txt",
+      "n": 736,
+      "stem": "736_L1SqQ9r4XHc",
+      "title": "الدرس 732: باب في النكاح - من قوله \"و بطل إن ضمن في مرضه عن وارث\" | شرح مختصر خليل",
+      "vid": "L1SqQ9r4XHc"
+    },
+    {
+      "align_coverage": null,
+      "aligned": false,
+      "chars": 39018,
+      "dur": 4336,
+      "file": "737_cmhCt6EK5y0.txt",
+      "n": 737,
+      "stem": "737_cmhCt6EK5y0",
+      "title": "الدرس 733: باب في النكاح - من قوله \"و الكفاءة الدين و الحال\" | شرح مختصر خليل",
+      "vid": "cmhCt6EK5y0"
     },
     {
       "align_coverage": 100.0,
@@ -11792,6 +11814,6 @@
   "sheikh": "mouloud-sariri",
   "sheikh_name": "مولود السريري",
   "title": "شرح مختصر خليل في الفقه المالكي (من المقدمة والطهارة إلى باب النكاح وفصل اللعان — الدروس 1 – 1087)",
-  "transcribed": 1071,
+  "transcribed": 1073,
   "v": 2
 }
