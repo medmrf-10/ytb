@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:KJo4EV0vgcA",
+  "vid": "KJo4EV0vgcA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 33,
+  "n_src": "manifest",
+  "title": "الدرس 33: تعريف الفقه | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3360,
+  "sha256": "9a1b8c07145cd63a8b53eea23f6e5cd6dae3be3d62590a30d2305c0163bfca13",
+  "nh": "a5122311fde57d456e7ada19e0577c71a233b15e3554cb299147490a0594eef9",
+  "chars": 24679,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.34cps)",
+    "transcribed_at": "2026-12-31T23:11:17.796792+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "KJo4EV0vgcA",
+      "url": "https://www.youtube.com/watch?v=KJo4EV0vgcA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9991,
+    "spoken_align_pct": 99.91,
+    "audio_span_pct": 99.91,
+    "words": 4454,
+    "aligned": 4435,
+    "interpolated": 4,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:43"
+  }
+}

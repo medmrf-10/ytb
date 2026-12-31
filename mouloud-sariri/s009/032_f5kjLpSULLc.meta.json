@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "lid": "yt:f5kjLpSULLc",
+  "vid": "f5kjLpSULLc",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 32,
+  "n_src": "manifest",
+  "title": "الدرس 32: تعريف الأصولي - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3163,
+  "sha256": "9353e6fc2aeca2b782e76be5fd650f532f9e4fa3845422e9a3cecdc4250295d1",
+  "nh": "f8e4e97101aca6c0ab3f2d5f31870081768680d715266cc18a4718b3e6381ba1",
+  "chars": 26601,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(8.41cps)",
+    "transcribed_at": "2026-12-31T23:12:51.078703+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "f5kjLpSULLc",
+      "url": "https://www.youtube.com/watch?v=f5kjLpSULLc"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9975,
+    "spoken_align_pct": 99.75,
+    "audio_span_pct": 99.93,
+    "words": 4796,
+    "aligned": 4776,
+    "interpolated": 12,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:42"
+  }
+}

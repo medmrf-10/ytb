@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:JmwwSwEVQHY",
- "vid": "JmwwSwEVQHY",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 21,
- "n_src": "manifest",
- "title": "الدرس 21: مبحث: وينحصر في مقدمات | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 4774,
- "sha256": "e5ea54edff0bf98e19abaa65540487b75af23ab41a24e0303bf51d10dbf39c0a",
- "nh": "d71c0c1fbb35c26cd3d2dad1ae2fb5e3d73c4e1cbe299555b086c5647e58df94",
- "chars": 38814,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "6-chunks(8.13cps)",
-  "transcribed_at": "2026-12-31T23:07:53.887714+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "JmwwSwEVQHY",
-   "url": "https://www.youtube.com/watch?v=JmwwSwEVQHY"
+  "v": 1,
+  "lid": "yt:JmwwSwEVQHY",
+  "vid": "JmwwSwEVQHY",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 21,
+  "n_src": "manifest",
+  "title": "الدرس 21: مبحث: وينحصر في مقدمات | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 4774,
+  "sha256": "e5ea54edff0bf98e19abaa65540487b75af23ab41a24e0303bf51d10dbf39c0a",
+  "nh": "d71c0c1fbb35c26cd3d2dad1ae2fb5e3d73c4e1cbe299555b086c5647e58df94",
+  "chars": 38814,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "6-chunks(8.13cps)",
+    "transcribed_at": "2026-12-31T23:07:53.887714+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "JmwwSwEVQHY",
+      "url": "https://www.youtube.com/watch?v=JmwwSwEVQHY"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-macro-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9979,
+    "spoken_align_pct": 99.79,
+    "audio_span_pct": 99.95,
+    "words": 7167,
+    "aligned": 7148,
+    "interpolated": 15,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:34"
   }
- ],
- "variants": [],
- "also_in": []
 }

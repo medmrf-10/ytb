@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:qsVU9X9uIIg",
- "vid": "qsVU9X9uIIg",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 28,
- "n_src": "manifest",
- "title": "الدرس 28: تعريف الأصولي - تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3430,
- "sha256": "59719fa69ca6591d4ea4e4f67e332300283ce9d68722718030255c73955d8537",
- "nh": "035365b038aad72254638ad95224b5e25f8e6f2ca2f34b405def05b139d81578",
- "chars": 25892,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.55cps)",
-  "transcribed_at": "2026-12-31T23:04:43.813472+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "qsVU9X9uIIg",
-   "url": "https://www.youtube.com/watch?v=qsVU9X9uIIg"
+  "v": 1,
+  "lid": "yt:qsVU9X9uIIg",
+  "vid": "qsVU9X9uIIg",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 28,
+  "n_src": "manifest",
+  "title": "الدرس 28: تعريف الأصولي - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3430,
+  "sha256": "59719fa69ca6591d4ea4e4f67e332300283ce9d68722718030255c73955d8537",
+  "nh": "035365b038aad72254638ad95224b5e25f8e6f2ca2f34b405def05b139d81578",
+  "chars": 25892,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.55cps)",
+    "transcribed_at": "2026-12-31T23:04:43.813472+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "qsVU9X9uIIg",
+      "url": "https://www.youtube.com/watch?v=qsVU9X9uIIg"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9955,
+    "spoken_align_pct": 99.55,
+    "audio_span_pct": 99.88,
+    "words": 4642,
+    "aligned": 4598,
+    "interpolated": 21,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:39"
   }
- ],
- "variants": [],
- "also_in": []
 }

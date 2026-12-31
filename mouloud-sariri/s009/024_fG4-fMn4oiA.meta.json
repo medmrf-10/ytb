@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:fG4-fMn4oiA",
- "vid": "fG4-fMn4oiA",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 24,
- "n_src": "manifest",
- "title": "الدرس 24: تعريف أصول الفقه - تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3287,
- "sha256": "81779f12660240a9704a9a8b4fc765a1bd96af0bd3614baf95e8de9bf2fd54b6",
- "nh": "eda1982e4acb3f8b2c644ffda0d44c58b442e6522a0ec163ee148054a13597bb",
- "chars": 24982,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.60cps)",
-  "transcribed_at": "2026-12-31T23:04:19.342389+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "fG4-fMn4oiA",
-   "url": "https://www.youtube.com/watch?v=fG4-fMn4oiA"
+  "v": 1,
+  "lid": "yt:fG4-fMn4oiA",
+  "vid": "fG4-fMn4oiA",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 24,
+  "n_src": "manifest",
+  "title": "الدرس 24: تعريف أصول الفقه - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3287,
+  "sha256": "81779f12660240a9704a9a8b4fc765a1bd96af0bd3614baf95e8de9bf2fd54b6",
+  "nh": "eda1982e4acb3f8b2c644ffda0d44c58b442e6522a0ec163ee148054a13597bb",
+  "chars": 24982,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.60cps)",
+    "transcribed_at": "2026-12-31T23:04:19.342389+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "fG4-fMn4oiA",
+      "url": "https://www.youtube.com/watch?v=fG4-fMn4oiA"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9984,
+    "spoken_align_pct": 99.84,
+    "audio_span_pct": 99.91,
+    "words": 4467,
+    "aligned": 4458,
+    "interpolated": 7,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:35"
   }
- ],
- "variants": [],
- "also_in": []
 }

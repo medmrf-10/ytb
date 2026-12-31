@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:yKhT18HGDts",
- "vid": "yKhT18HGDts",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 30,
- "n_src": "manifest",
- "title": "الدرس 30: تعريف الأصولي - تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3286,
- "sha256": "6bda210aae78aa6039944200b202c637a334f9a6be7872a360ae2a3e5af66950",
- "nh": "aec82c0febcd9e80d694748cbbed5973ded8eb2c40203fa07845c04115c95f85",
- "chars": 25479,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.75cps)",
-  "transcribed_at": "2026-12-31T23:01:18.003129+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "yKhT18HGDts",
-   "url": "https://www.youtube.com/watch?v=yKhT18HGDts"
+  "v": 1,
+  "lid": "yt:yKhT18HGDts",
+  "vid": "yKhT18HGDts",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 30,
+  "n_src": "manifest",
+  "title": "الدرس 30: تعريف الأصولي - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3286,
+  "sha256": "6bda210aae78aa6039944200b202c637a334f9a6be7872a360ae2a3e5af66950",
+  "nh": "aec82c0febcd9e80d694748cbbed5973ded8eb2c40203fa07845c04115c95f85",
+  "chars": 25479,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.75cps)",
+    "transcribed_at": "2026-12-31T23:01:18.003129+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "yKhT18HGDts",
+      "url": "https://www.youtube.com/watch?v=yKhT18HGDts"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9938,
+    "spoken_align_pct": 99.38,
+    "audio_span_pct": 99.88,
+    "words": 4558,
+    "aligned": 4516,
+    "interpolated": 28,
+    "unaligned_clusters_count": 1,
+    "local_agc_applied": false,
+    "at": "2027-01-01 00:41"
   }
- ],
- "variants": [],
- "also_in": []
 }
