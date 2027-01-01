@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:epqv6lATCkU",
- "vid": "epqv6lATCkU",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 48,
- "n_src": "manifest",
- "title": "الدرس 48: الحكم العقلي | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3380,
- "sha256": "c158fb8b3d878ae3527fc31eaf9221bcf6fc81353d41d21c8b4d0f6c930d4abf",
- "nh": "93c6b791431337342824550172ec004fa4fe8d8a18e58e16d2c9b687f26a8b8e",
- "chars": 26162,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.74cps)",
-  "transcribed_at": "2026-12-31T23:50:15.089867+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "epqv6lATCkU",
-   "url": "https://www.youtube.com/watch?v=epqv6lATCkU"
+  "v": 1,
+  "lid": "yt:epqv6lATCkU",
+  "vid": "epqv6lATCkU",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 48,
+  "n_src": "manifest",
+  "title": "الدرس 48: الحكم العقلي | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3380,
+  "sha256": "c158fb8b3d878ae3527fc31eaf9221bcf6fc81353d41d21c8b4d0f6c930d4abf",
+  "nh": "93c6b791431337342824550172ec004fa4fe8d8a18e58e16d2c9b687f26a8b8e",
+  "chars": 26162,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.74cps)",
+    "transcribed_at": "2026-12-31T23:50:15.089867+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "epqv6lATCkU",
+      "url": "https://www.youtube.com/watch?v=epqv6lATCkU"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9983,
+    "spoken_align_pct": 99.83,
+    "audio_span_pct": 99.93,
+    "words": 4781,
+    "aligned": 4769,
+    "interpolated": 8,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 01:24"
   }
- ],
- "variants": [],
- "also_in": []
 }
