@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:HbmUEm2ZuUk",
- "vid": "HbmUEm2ZuUk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 44,
- "n_src": "manifest",
- "title": "الدرس 44: تعريف الحكم - تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3573,
- "sha256": "42201ee89f0fd369ec9d8e4088e9baa0632285720062232f5f702ee856db27ec",
- "nh": "ec8ec5bfea2671a47094b82bb60d5b3fef869422faf56a62117047a35897f4c2",
- "chars": 28864,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(8.08cps)",
-  "transcribed_at": "2026-12-31T23:46:47.748879+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "HbmUEm2ZuUk",
-   "url": "https://www.youtube.com/watch?v=HbmUEm2ZuUk"
+  "v": 1,
+  "lid": "yt:HbmUEm2ZuUk",
+  "vid": "HbmUEm2ZuUk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 44,
+  "n_src": "manifest",
+  "title": "الدرس 44: تعريف الحكم - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3573,
+  "sha256": "42201ee89f0fd369ec9d8e4088e9baa0632285720062232f5f702ee856db27ec",
+  "nh": "ec8ec5bfea2671a47094b82bb60d5b3fef869422faf56a62117047a35897f4c2",
+  "chars": 28864,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(8.08cps)",
+    "transcribed_at": "2026-12-31T23:46:47.748879+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "HbmUEm2ZuUk",
+      "url": "https://www.youtube.com/watch?v=HbmUEm2ZuUk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.997,
+    "spoken_align_pct": 99.7,
+    "audio_span_pct": 99.92,
+    "words": 5406,
+    "aligned": 5386,
+    "interpolated": 16,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 01:20"
   }
- ],
- "variants": [],
- "also_in": []
 }

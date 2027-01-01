@@ -1,30 +1,43 @@
 {
- "v": 1,
- "lid": "yt:Y2Tqm8xQpZk",
- "vid": "Y2Tqm8xQpZk",
- "sheikh": "mouloud-sariri",
- "row_id": "mouloud-sariri--s009",
- "n": 43,
- "n_src": "manifest",
- "title": "الدرس 43: تعريف الحكم - تتمة | شرح جمع الجوامع",
- "title_src": "yt_curated_s009",
- "dur_s": 3024,
- "sha256": "15a29489693b8dada0d943106c37642393aa9c57905d0e74ea4e721286f65509",
- "nh": "01e9dc4d73fb3157fad5c1542a8059166afbce87727323e692cf38aff892a081",
- "chars": 23293,
- "quality": "ok",
- "winner": {
-  "store": "ide-gemini-helium-low-medmrf10",
-  "mode": "4-chunks(7.70cps)",
-  "transcribed_at": "2026-12-31T23:48:42.105793+00:00"
- },
- "sources": [
-  {
-   "store": "youtube",
-   "vid": "Y2Tqm8xQpZk",
-   "url": "https://www.youtube.com/watch?v=Y2Tqm8xQpZk"
+  "v": 1,
+  "lid": "yt:Y2Tqm8xQpZk",
+  "vid": "Y2Tqm8xQpZk",
+  "sheikh": "mouloud-sariri",
+  "row_id": "mouloud-sariri--s009",
+  "n": 43,
+  "n_src": "manifest",
+  "title": "الدرس 43: تعريف الحكم - تتمة | شرح جمع الجوامع",
+  "title_src": "yt_curated_s009",
+  "dur_s": 3024,
+  "sha256": "15a29489693b8dada0d943106c37642393aa9c57905d0e74ea4e721286f65509",
+  "nh": "01e9dc4d73fb3157fad5c1542a8059166afbce87727323e692cf38aff892a081",
+  "chars": 23293,
+  "quality": "ok",
+  "winner": {
+    "store": "ide-gemini-helium-low-medmrf10",
+    "mode": "4-chunks(7.70cps)",
+    "transcribed_at": "2026-12-31T23:48:42.105793+00:00"
+  },
+  "sources": [
+    {
+      "store": "youtube",
+      "vid": "Y2Tqm8xQpZk",
+      "url": "https://www.youtube.com/watch?v=Y2Tqm8xQpZk"
+    }
+  ],
+  "variants": [],
+  "also_in": [],
+  "align": {
+    "engine": "ctc-pure-global-exact-mac-mps-fp16",
+    "model": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+    "cov": 0.9998,
+    "spoken_align_pct": 99.98,
+    "audio_span_pct": 99.9,
+    "words": 4342,
+    "aligned": 4339,
+    "interpolated": 1,
+    "unaligned_clusters_count": 0,
+    "local_agc_applied": false,
+    "at": "2027-01-01 01:20"
   }
- ],
- "variants": [],
- "also_in": []
 }
