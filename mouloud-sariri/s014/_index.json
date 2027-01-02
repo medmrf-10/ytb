@@ -1,60 +1,108 @@
 {
-  "aligned": 0,
-  "aligned_ratio": 0.0,
-  "category": "أصول الفقه ومقاصد الشريعة",
-  "coverage": 0.1667,
-  "declared_total": 24,
-  "key": "s014",
-  "lessons": [
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 10913,
-      "dur": 1121,
-      "file": "001_WrHxk3spQXM.txt",
-      "n": 1,
-      "stem": "001_WrHxk3spQXM",
-      "title": "تعريف النص والظاهر // شرح إيصال السالك في أصول الإمام مالك",
-      "vid": "WrHxk3spQXM"
-    },
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 51044,
-      "dur": 4364,
-      "file": "002_cZ4WFJxg3E4.txt",
-      "n": 2,
-      "stem": "002_cZ4WFJxg3E4",
-      "title": "متجلَّيات الظّاهر // شرح إيصال السالك [2]",
-      "vid": "cZ4WFJxg3E4"
-    },
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 50154,
-      "dur": 4339,
-      "file": "003_U7Rcrkr2Cgo.txt",
-      "n": 3,
-      "stem": "003_U7Rcrkr2Cgo",
-      "title": "مفهوم المخالفة // شرح إيصال السالك [3]",
-      "vid": "U7Rcrkr2Cgo"
-    },
-    {
-      "align_coverage": null,
-      "aligned": false,
-      "chars": 38884,
-      "dur": 3690,
-      "file": "004_NwJzUlLsDJU.txt",
-      "n": 4,
-      "stem": "004_NwJzUlLsDJU",
-      "title": "تتمة مفهوم المخالفة 02، ومفهوم الموافقة // شرح إيصال السالك [4]",
-      "vid": "NwJzUlLsDJU"
-    }
-  ],
-  "series_id": "sariri__s014",
-  "sheikh": "mouloud-sariri",
-  "sheikh_name": "مولود السريري",
-  "title": "شرح كتاب إيصال السالك في أصول الإمام مالك لمحمد يحيى الولاتي (كاملاً — الدروس 1 – 24)",
-  "transcribed": 4,
-  "v": 2
+ "v": 2,
+ "sheikh": "mouloud-sariri",
+ "key": "s014",
+ "series_id": "sariri__s014",
+ "title": "شرح كتاب إيصال السالك في أصول الإمام مالك لمحمد يحيى الولاتي (كاملاً — الدروس 1 – 24)",
+ "category": "أصول الفقه ومقاصد الشريعة",
+ "declared_total": 24,
+ "transcribed": 10,
+ "aligned": 0,
+ "aligned_pct": "0.0%",
+ "coverage": 0.4167,
+ "coverage_pct": "41.7%",
+ "chars": 270448,
+ "dur": 25001,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "WrHxk3spQXM",
+   "title": "تعريف النص والظاهر // شرح إيصال السالك في أصول الإمام مالك",
+   "file": "001_WrHxk3spQXM.txt",
+   "chars": 10912,
+   "dur_s": 1121,
+   "aligned": false
+  },
+  {
+   "n": 2,
+   "vid": "cZ4WFJxg3E4",
+   "title": "متجلَّيات الظّاهر // شرح إيصال السالك [2]",
+   "file": "002_cZ4WFJxg3E4.txt",
+   "chars": 51043,
+   "dur_s": 4364,
+   "aligned": false
+  },
+  {
+   "n": 3,
+   "vid": "U7Rcrkr2Cgo",
+   "title": "مفهوم المخالفة // شرح إيصال السالك [3]",
+   "file": "003_U7Rcrkr2Cgo.txt",
+   "chars": 50153,
+   "dur_s": 4339,
+   "aligned": false
+  },
+  {
+   "n": 4,
+   "vid": "NwJzUlLsDJU",
+   "title": "تتمة مفهوم المخالفة 02، ومفهوم الموافقة // شرح إيصال السالك [4]",
+   "file": "004_NwJzUlLsDJU.txt",
+   "chars": 38883,
+   "dur_s": 3690,
+   "aligned": false
+  },
+  {
+   "n": 7,
+   "vid": "archive__sariri__isal_salik__ep007",
+   "title": "تتمة مسائل الإجماع // شرح إيصال السالك [7] [صوتي من موقع الشيخ]",
+   "file": "007_archive__sariri__isal_salik__ep007.txt",
+   "chars": 19962,
+   "dur_s": 1943,
+   "aligned": false
+  },
+  {
+   "n": 8,
+   "vid": "archive__sariri__isal_salik__ep008",
+   "title": "القياس // شرح إيصال السالك [8] [صوتي من موقع الشيخ]",
+   "file": "008_archive__sariri__isal_salik__ep008.txt",
+   "chars": 20750,
+   "dur_s": 1878,
+   "aligned": false
+  },
+  {
+   "n": 10,
+   "vid": "archive__sariri__isal_salik__ep010",
+   "title": "عمل أهل المدينة // شرح إيصال السالك [10] [صوتي من موقع الشيخ]",
+   "file": "010_archive__sariri__isal_salik__ep010.txt",
+   "chars": 12063,
+   "dur_s": 1194,
+   "aligned": false
+  },
+  {
+   "n": 11,
+   "vid": "archive__sariri__isal_salik__ep011",
+   "title": "قول الصحابي والاستحسان // شرح إيصال السالك [11] [صوتي من موقع الشيخ]",
+   "file": "011_archive__sariri__isal_salik__ep011.txt",
+   "chars": 30750,
+   "dur_s": 2781,
+   "aligned": false
+  },
+  {
+   "n": 13,
+   "vid": "archive__sariri__isal_salik__ep013",
+   "title": "سد الذرائع // شرح إيصال السالك [13] [صوتي من موقع الشيخ]",
+   "file": "013_archive__sariri__isal_salik__ep013.txt",
+   "chars": 12137,
+   "dur_s": 967,
+   "aligned": false
+  },
+  {
+   "n": 16,
+   "vid": "archive__sariri__isal_salik__ep016",
+   "title": "خبر الآحاد // شرح إيصال السالك [16] [صوتي من موقع الشيخ]",
+   "file": "016_archive__sariri__isal_salik__ep016.txt",
+   "chars": 23795,
+   "dur_s": 2724,
+   "aligned": false
+  }
+ ]
 }
