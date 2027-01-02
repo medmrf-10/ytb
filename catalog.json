@@ -5547,105 +5547,9 @@
    "slug": "saif-alasri"
   },
   {
-   "aligned": 7,
-   "chars": 384249,
-   "lessons": 39,
-   "name": "أبو بكر المشهور",
-   "path": "aboubakr-almashhour/",
-   "photo": "_meta/img/aboubakr-almashhour.jpg",
-   "series": 6,
-   "series_list": [
-    {
-     "aligned": 7,
-     "aligned_pct": "87.5%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 8,
-     "dir": "mashhour-azma/",
-     "dur": 10234,
-     "key": "mashhour-azma",
-     "series_id": "aboubakr-almashhour__mashhour-azma",
-     "title": "أزمة عصر",
-     "transcribed": 8
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 6,
-     "dir": "mashhour-irtibat1/",
-     "dur": 3891,
-     "key": "mashhour-irtibat1",
-     "series_id": "aboubakr-almashhour__mashhour-irtibat1",
-     "title": "الارتباط بالله ج1",
-     "transcribed": 6
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 8,
-     "dir": "mashhour-kahf3/",
-     "dur": 3840,
-     "key": "mashhour-kahf3",
-     "series_id": "aboubakr-almashhour__mashhour-kahf3",
-     "title": "الكهف ج3",
-     "transcribed": 8
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 8,
-     "dir": "mashhour-khawatir/",
-     "dur": 4055,
-     "key": "mashhour-khawatir",
-     "series_id": "aboubakr-almashhour__mashhour-khawatir",
-     "title": "خواطر رمضان",
-     "transcribed": 8
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 6,
-     "dir": "mashhour-ni3ma/",
-     "dur": 4219,
-     "key": "mashhour-ni3ma",
-     "series_id": "aboubakr-almashhour__mashhour-ni3ma",
-     "title": "وأما بنعمة ربك فحدث",
-     "transcribed": 6
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 3,
-     "dir": "mashhour-usus/",
-     "dur": 6040,
-     "key": "mashhour-usus",
-     "series_id": "aboubakr-almashhour__mashhour-usus",
-     "title": "الأسس والمنطلقات",
-     "transcribed": 3
-    }
-   ],
-   "slug": "aboubakr-almashhour"
-  },
-  {
    "aligned": 0,
-   "chars": 1836758,
-   "lessons": 39,
+   "chars": 2023029,
+   "lessons": 43,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5655,15 +5559,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.6964,
-     "coverage_pct": "69.6%",
+     "coverage": 0.7679,
+     "coverage_pct": "76.8%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 179915,
+     "dur": 198085,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 39
+     "transcribed": 43
     },
     {
      "aligned": 0,
@@ -5989,6 +5893,102 @@
     }
    ],
    "slug": "said-foda"
+  },
+  {
+   "aligned": 7,
+   "chars": 384249,
+   "lessons": 39,
+   "name": "أبو بكر المشهور",
+   "path": "aboubakr-almashhour/",
+   "photo": "_meta/img/aboubakr-almashhour.jpg",
+   "series": 6,
+   "series_list": [
+    {
+     "aligned": 7,
+     "aligned_pct": "87.5%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 8,
+     "dir": "mashhour-azma/",
+     "dur": 10234,
+     "key": "mashhour-azma",
+     "series_id": "aboubakr-almashhour__mashhour-azma",
+     "title": "أزمة عصر",
+     "transcribed": 8
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 6,
+     "dir": "mashhour-irtibat1/",
+     "dur": 3891,
+     "key": "mashhour-irtibat1",
+     "series_id": "aboubakr-almashhour__mashhour-irtibat1",
+     "title": "الارتباط بالله ج1",
+     "transcribed": 6
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 8,
+     "dir": "mashhour-kahf3/",
+     "dur": 3840,
+     "key": "mashhour-kahf3",
+     "series_id": "aboubakr-almashhour__mashhour-kahf3",
+     "title": "الكهف ج3",
+     "transcribed": 8
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 8,
+     "dir": "mashhour-khawatir/",
+     "dur": 4055,
+     "key": "mashhour-khawatir",
+     "series_id": "aboubakr-almashhour__mashhour-khawatir",
+     "title": "خواطر رمضان",
+     "transcribed": 8
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 6,
+     "dir": "mashhour-ni3ma/",
+     "dur": 4219,
+     "key": "mashhour-ni3ma",
+     "series_id": "aboubakr-almashhour__mashhour-ni3ma",
+     "title": "وأما بنعمة ربك فحدث",
+     "transcribed": 6
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 3,
+     "dir": "mashhour-usus/",
+     "dur": 6040,
+     "key": "mashhour-usus",
+     "series_id": "aboubakr-almashhour__mashhour-usus",
+     "title": "الأسس والمنطلقات",
+     "transcribed": 3
+    }
+   ],
+   "slug": "aboubakr-almashhour"
   },
   {
    "aligned": 0,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9089,
+  "lessons": 9093,
   "aligned": 6258,
-  "chars": 224784786
+  "chars": 224971057
  },
  "v": 2
 }
