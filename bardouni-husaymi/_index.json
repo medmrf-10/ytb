@@ -60,17 +60,17 @@
   },
   {
    "aligned": 3,
-   "aligned_pct": "6.5%",
+   "aligned_pct": "6.2%",
    "category": "الفقه المالكي وقواعده",
-   "coverage": 0.8214,
-   "coverage_pct": "82.1%",
+   "coverage": 0.8571,
+   "coverage_pct": "85.7%",
    "declared_total": 56,
    "dir": "s005/",
-   "dur": 131336,
+   "dur": 134957,
    "key": "s005",
    "series_id": "bardoni__s005",
    "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الأول: من المقدمة إلى باب الصيام — الدروس 1 – 55)",
-   "transcribed": 46
+   "transcribed": 48
   },
   {
    "aligned": 129,
@@ -144,17 +144,17 @@
   },
   {
    "aligned": 9,
-   "aligned_pct": "100.0%",
+   "aligned_pct": "75.0%",
    "category": "المنطق وآداب البحث",
-   "coverage": 0.2143,
-   "coverage_pct": "21.4%",
+   "coverage": 0.2857,
+   "coverage_pct": "28.6%",
    "declared_total": 42,
    "dir": "s015/",
-   "dur": 25367,
+   "dur": 29331,
    "key": "s015",
    "series_id": "bardoni__s015",
    "title": "شرح البناني على السلم المنورق في علم المنطق (كاملاً — الدروس 1 – 42)",
-   "transcribed": 9
+   "transcribed": 12
   },
   {
    "aligned": 15,
@@ -230,9 +230,9 @@
  "slug": "bardouni-husaymi",
  "totals": {
   "series": 16,
-  "lessons": 467,
+  "lessons": 472,
   "aligned": 285,
-  "chars": 8566659
+  "chars": 8616683
  },
  "v": 2
 }
