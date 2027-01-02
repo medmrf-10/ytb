@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1384,
-   "chars": 51937557,
-   "lessons": 1753,
+   "chars": 52142421,
+   "lessons": 1756,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -27,15 +27,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "الفقه المالكي وأصوله",
-     "coverage": 0.8571,
-     "coverage_pct": "85.7%",
+     "coverage": 0.9643,
+     "coverage_pct": "96.4%",
      "declared_total": 28,
      "dir": "s004/",
-     "dur": 167805,
+     "dur": 192246,
      "key": "s004",
      "series_id": "sariri__s004",
      "title": "سلسلة دروس الصناعة الفقهية (كاملاً — 26 محاضرة)",
-     "transcribed": 24
+     "transcribed": 27
     },
     {
      "aligned": 0,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8754,
+  "lessons": 8757,
   "aligned": 6258,
-  "chars": 217271867
+  "chars": 217476731
  },
  "v": 2
 }
