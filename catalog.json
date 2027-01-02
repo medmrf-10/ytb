@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1384,
-   "chars": 49889427,
-   "lessons": 1668,
+   "chars": 50015702,
+   "lessons": 1673,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -81,17 +81,17 @@
     },
     {
      "aligned": 51,
-     "aligned_pct": "16.2%",
+     "aligned_pct": "16.0%",
      "category": "أصول الفقه ومقاصد الشريعة",
-     "coverage": 0.822,
-     "coverage_pct": "82.2%",
+     "coverage": 0.8351,
+     "coverage_pct": "83.5%",
      "declared_total": 382,
      "dir": "s009/",
-     "dur": 1017808,
+     "dur": 1032930,
      "key": "s009",
      "series_id": "sariri__s009",
      "title": "شرح كتاب جمع الجوامع في أصول الفقه لتاج الدين السبكي (من المقدمات إلى بداية مبحث المجاز — الدروس 1 – 382)",
-     "transcribed": 314
+     "transcribed": 319
     },
     {
      "aligned": 0,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8669,
+  "lessons": 8674,
   "aligned": 6258,
-  "chars": 215223737
+  "chars": 215350012
  },
  "v": 2
 }
