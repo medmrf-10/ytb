@@ -5696,34 +5696,8 @@
   },
   {
    "aligned": 0,
-   "chars": 697911,
-   "lessons": 20,
-   "name": "أحمد عبد المنعم",
-   "path": "ahmed-abdelmonem/",
-   "photo": "_meta/img/ahmed-abdelmonem.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 20,
-     "dir": "abdelmonem-juz30/",
-     "dur": 51695,
-     "key": "abdelmonem-juz30",
-     "series_id": "ahmed-abdelmonem__abdelmonem-juz30",
-     "title": "تفسير جزء عمّ",
-     "transcribed": 20
-    }
-   ],
-   "slug": "ahmed-abdelmonem"
-  },
-  {
-   "aligned": 0,
-   "chars": 987116,
-   "lessons": 20,
+   "chars": 1064466,
+   "lessons": 22,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5733,15 +5707,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.3571,
-     "coverage_pct": "35.7%",
+     "coverage": 0.3929,
+     "coverage_pct": "39.3%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 97174,
+     "dur": 104437,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 20
+     "transcribed": 22
     },
     {
      "aligned": 0,
@@ -6070,6 +6044,32 @@
   },
   {
    "aligned": 0,
+   "chars": 697911,
+   "lessons": 20,
+   "name": "أحمد عبد المنعم",
+   "path": "ahmed-abdelmonem/",
+   "photo": "_meta/img/ahmed-abdelmonem.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 20,
+     "dir": "abdelmonem-juz30/",
+     "dur": 51695,
+     "key": "abdelmonem-juz30",
+     "series_id": "ahmed-abdelmonem__abdelmonem-juz30",
+     "title": "تفسير جزء عمّ",
+     "transcribed": 20
+    }
+   ],
+   "slug": "ahmed-abdelmonem"
+  },
+  {
+   "aligned": 0,
    "chars": 597400,
    "lessons": 19,
    "name": "حاتم العوني",
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9063,
+  "lessons": 9065,
   "aligned": 6258,
-  "chars": 223648109
+  "chars": 223725459
  },
  "v": 2
 }
