@@ -1,27 +1,54 @@
 {
-  "aligned": 1,
-  "aligned_ratio": 1.0,
-  "category": "أصول الفقه ومقاصد الشريعة",
-  "coverage": 0.1667,
-  "declared_total": 6,
-  "key": "s017",
-  "lessons": [
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 23454,
-      "dur": 2683,
-      "file": "004_UZDQXBtv2E8.txt",
-      "n": 4,
-      "stem": "004_UZDQXBtv2E8",
-      "title": "معالم النظر في الأدلة الشرعية - النظر في الجمع بين الأدلة | الشيخ العلامة مولود السريري",
-      "vid": "UZDQXBtv2E8"
-    }
-  ],
-  "series_id": "sariri__s017",
-  "sheikh": "mouloud-sariri",
-  "sheikh_name": "مولود السريري",
-  "title": "سلسلة معالم النظر في الأدلة الشرعية (6 دروس)",
-  "transcribed": 1,
-  "v": 2
+ "v": 2,
+ "sheikh": "mouloud-sariri",
+ "key": "s017",
+ "series_id": "sariri__s017",
+ "title": "سلسلة معالم النظر في الأدلة الشرعية (6 دروس)",
+ "category": "أصول الفقه ومقاصد الشريعة",
+ "declared_total": 6,
+ "transcribed": 4,
+ "aligned": 1,
+ "aligned_pct": "25.0%",
+ "coverage": 0.6667,
+ "coverage_pct": "66.7%",
+ "chars": 75945,
+ "dur": 9414,
+ "lessons": [
+  {
+   "n": 2,
+   "vid": "i4LOr5gc_Kg",
+   "title": "معالم النظر في الأدلة الشرعية - بناء المفاهيم | الشيخ العلامة مولود السريري",
+   "file": "002_i4LOr5gc_Kg.txt",
+   "chars": 17471,
+   "dur_s": 2375,
+   "aligned": false
+  },
+  {
+   "n": 4,
+   "vid": "UZDQXBtv2E8",
+   "title": "معالم النظر في الأدلة الشرعية - النظر في الجمع بين الأدلة | الشيخ العلامة مولود السريري",
+   "file": "004_UZDQXBtv2E8.txt",
+   "chars": 23453,
+   "dur_s": 2683,
+   "aligned": true
+  },
+  {
+   "n": 5,
+   "vid": "riU5RcuGZLE",
+   "title": "معالم النظر في الأدلة الشرعية - النظر في الترجيح بين الأدلة| الشيخ العلامة مولود السريري",
+   "file": "005_riU5RcuGZLE.txt",
+   "chars": 20470,
+   "dur_s": 2388,
+   "aligned": false
+  },
+  {
+   "n": 6,
+   "vid": "dZmAeZyv_us",
+   "title": "معالم النظر في الأدلة الشرعية - الترجيح بين المناطات المستنبطة | الشيخ العلامة مولود السريري",
+   "file": "006_dZmAeZyv_us.txt",
+   "chars": 14551,
+   "dur_s": 1968,
+   "aligned": false
+  }
+ ]
 }

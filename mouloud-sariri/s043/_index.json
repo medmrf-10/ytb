@@ -1,1512 +1,1260 @@
 {
-  "aligned": 136,
-  "aligned_ratio": 1.0,
-  "category": "الخطب والوعظ",
-  "coverage": 0.68,
-  "declared_total": 200,
-  "key": "s043",
-  "lessons": [
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14183,
-      "dur": 2037,
-      "file": "001_8_ssQFOI0Vs.txt",
-      "n": 1,
-      "stem": "001_8_ssQFOI0Vs",
-      "title": "خطب منبرية ： ＂ الرياء آفة النفوس ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "8_ssQFOI0Vs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10222,
-      "dur": 1457,
-      "file": "002_fwc_masHxbM.txt",
-      "n": 2,
-      "stem": "002_fwc_masHxbM",
-      "title": "خطب منبرية ： الحب في الله و مكانته في الإسلام ⧸ الشيخ العلامة مولود السريري",
-      "vid": "fwc_masHxbM"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13924,
-      "dur": 1974,
-      "file": "003_TZwYj8BbzXQ.txt",
-      "n": 3,
-      "stem": "003_TZwYj8BbzXQ",
-      "title": "خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري",
-      "vid": "TZwYj8BbzXQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12379,
-      "dur": 1828,
-      "file": "004_5he7a0ppSpI.txt",
-      "n": 4,
-      "stem": "004_5he7a0ppSpI",
-      "title": "خطب منبرية ： آفة الطغيان وأسبابه ⧸ الشيخ العلامة مولود السريري",
-      "vid": "5he7a0ppSpI"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13551,
-      "dur": 1815,
-      "file": "005_zpTBD5hh39s.txt",
-      "n": 5,
-      "stem": "005_zpTBD5hh39s",
-      "title": "خطب منبرية ： الجمع بين الأسباب المادية والروحية في كسب المسببات ⧸ الشيخ العلامة",
-      "vid": "zpTBD5hh39s"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14273,
-      "dur": 1747,
-      "file": "006_Fal2-1-ItyQ.txt",
-      "n": 6,
-      "stem": "006_Fal2-1-ItyQ",
-      "title": "خطب منبرية ： بدع عاشوراء ⧸ الشيخ العلامة مولود السريري",
-      "vid": "Fal2-1-ItyQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9323,
-      "dur": 1350,
-      "file": "007_iBkH1W_W-sw.txt",
-      "n": 7,
-      "stem": "007_iBkH1W_W-sw",
-      "title": "خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري",
-      "vid": "iBkH1W_W-sw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12345,
-      "dur": 1673,
-      "file": "008_RaHWcX6MSJg.txt",
-      "n": 8,
-      "stem": "008_RaHWcX6MSJg",
-      "title": "خطب منبرية： النفاق ومخالفة الباطن ⧸ الشيخ العلامة مولود السريري",
-      "vid": "RaHWcX6MSJg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13464,
-      "dur": 1691,
-      "file": "009_D2yFnc4_VQM.txt",
-      "n": 9,
-      "stem": "009_D2yFnc4_VQM",
-      "title": "خطب منبرية： النفاق ومخالفة الباطن ( تتمة ) ⧸ الشيخ العلامة مولود السريري",
-      "vid": "D2yFnc4_VQM"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9903,
-      "dur": 1276,
-      "file": "010_GaO1UcflFe4.txt",
-      "n": 10,
-      "stem": "010_GaO1UcflFe4",
-      "title": "خطب منبرية ： أمراض القلوب ( الجزء الأول ) ⧸ الشيخ العلامة مولود السريري",
-      "vid": "GaO1UcflFe4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11096,
-      "dur": 1526,
-      "file": "011_WhO37lMBhtY.txt",
-      "n": 11,
-      "stem": "011_WhO37lMBhtY",
-      "title": "خطب منبرية ： أمراض القلوب ( الجزء الثاني ) ⧸ الشيخ العلامة مولود السريري",
-      "vid": "WhO37lMBhtY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10225,
-      "dur": 1255,
-      "file": "012_XFiTkbrbq7Y.txt",
-      "n": 12,
-      "stem": "012_XFiTkbrbq7Y",
-      "title": "خطب منبرية ： أمراض القلوب ( الجزء الثالث ) ⧸ الشيخ العلامة مولود السريري",
-      "vid": "XFiTkbrbq7Y"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12087,
-      "dur": 1668,
-      "file": "013_4n1DlurKuic.txt",
-      "n": 13,
-      "stem": "013_4n1DlurKuic",
-      "title": "خطب منبرية ： حقوق الأموات في الإسلام ⧸ الشيخ العلامة مولود السريري",
-      "vid": "4n1DlurKuic"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13801,
-      "dur": 1793,
-      "file": "014_0hufSAm6sc4.txt",
-      "n": 14,
-      "stem": "014_0hufSAm6sc4",
-      "title": "خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري",
-      "vid": "0hufSAm6sc4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12406,
-      "dur": 1733,
-      "file": "015_Xe-zkZxxARY.txt",
-      "n": 15,
-      "stem": "015_Xe-zkZxxARY",
-      "title": "خطب منبرية ： حلاوة الإيمان ⧸ الشيخ العلامة مولود السريري",
-      "vid": "Xe-zkZxxARY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13919,
-      "dur": 1832,
-      "file": "016_PQO4BKyjb3A.txt",
-      "n": 16,
-      "stem": "016_PQO4BKyjb3A",
-      "title": "خطب منبرية： حقيقة الصلاة لرب العالمين ⧸ الشيخ العلامة مولود السريري",
-      "vid": "PQO4BKyjb3A"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11701,
-      "dur": 1461,
-      "file": "017_Tu-U4BS69jU.txt",
-      "n": 17,
-      "stem": "017_Tu-U4BS69jU",
-      "title": "خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري",
-      "vid": "Tu-U4BS69jU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14014,
-      "dur": 1742,
-      "file": "018_FPAOS7VvqKI.txt",
-      "n": 18,
-      "stem": "018_FPAOS7VvqKI",
-      "title": "خطب منبرية ： المشاركة في المعصية وصورها ⧸ الشيخ العلامة مولود السريري",
-      "vid": "FPAOS7VvqKI"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9142,
-      "dur": 1259,
-      "file": "019__LsKTra-XpA.txt",
-      "n": 19,
-      "stem": "019__LsKTra-XpA",
-      "title": "خطب منبرية ： المشاركة في المعصية ( الجزء الثاني ) ⧸ الشيخ العلامة مولود السريري",
-      "vid": "_LsKTra-XpA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13668,
-      "dur": 1909,
-      "file": "020__9wd1pPen6o.txt",
-      "n": 20,
-      "stem": "020__9wd1pPen6o",
-      "title": "خطب منبرية ： تغيير الباطن ⧸ الشيخ العلامة مولود السريري",
-      "vid": "_9wd1pPen6o"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12929,
-      "dur": 1705,
-      "file": "021_7xokdWGJVS4.txt",
-      "n": 21,
-      "stem": "021_7xokdWGJVS4",
-      "title": "خطبة منبرية ： ＂ والذين يبيتون لربهم سجدا وقياما ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "7xokdWGJVS4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12301,
-      "dur": 1682,
-      "file": "022_COVoh1efpCM.txt",
-      "n": 22,
-      "stem": "022_COVoh1efpCM",
-      "title": "خطب منبرية ： خصائص عباد الرحمان ⧸ الشيخ العلامة مولود السريري",
-      "vid": "COVoh1efpCM"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 15324,
-      "dur": 2032,
-      "file": "023_B_IkKgz_nXQ.txt",
-      "n": 23,
-      "stem": "023_B_IkKgz_nXQ",
-      "title": "خطب منبربة ： قتل النفس بغير بحق ⧸ العلامة الشيخ مولود السريري",
-      "vid": "B_IkKgz_nXQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10764,
-      "dur": 1464,
-      "file": "024_0vTimDu5v6g.txt",
-      "n": 24,
-      "stem": "024_0vTimDu5v6g",
-      "title": "خطب منبربة ： مفهوم الزنا في الإسلام ⧸ العلامة الشيخ مولود السريري",
-      "vid": "0vTimDu5v6g"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14101,
-      "dur": 1839,
-      "file": "025_mqHBgQk3eWw.txt",
-      "n": 25,
-      "stem": "025_mqHBgQk3eWw",
-      "title": "خطب منبرية ： ＂ مقام الصبر عند البلاء ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "mqHBgQk3eWw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11969,
-      "dur": 1665,
-      "file": "026_z6sQ2jEYFJg.txt",
-      "n": 26,
-      "stem": "026_z6sQ2jEYFJg",
-      "title": "خطب منبرية ： ＂ حالة الوجل عند أهل الإيمان ＂ ⧸ العلامة الشيخ مولود السريري",
-      "vid": "z6sQ2jEYFJg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 6652,
-      "dur": 983,
-      "file": "027_0HsAN8Hsi34.txt",
-      "n": 27,
-      "stem": "027_0HsAN8Hsi34",
-      "title": "خطب منبرية ： ＂ استحالة المعتقد ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "0HsAN8Hsi34"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11185,
-      "dur": 1482,
-      "file": "028_ySXrfakMTbc.txt",
-      "n": 28,
-      "stem": "028_ySXrfakMTbc",
-      "title": "خطب منبرية： ＂ سبُّ الدين ونقض العقود ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "ySXrfakMTbc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11229,
-      "dur": 1626,
-      "file": "029_tWKjG2bvZ7c.txt",
-      "n": 29,
-      "stem": "029_tWKjG2bvZ7c",
-      "title": "خطب منبرية： ＂ مرض التلون ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "tWKjG2bvZ7c"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13502,
-      "dur": 1829,
-      "file": "030_MplbrYF72xo.txt",
-      "n": 30,
-      "stem": "030_MplbrYF72xo",
-      "title": "خطب منبرية： ＂ بصيرة القلب ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "MplbrYF72xo"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11209,
-      "dur": 1538,
-      "file": "031_DFjq0eFtG_k.txt",
-      "n": 31,
-      "stem": "031_DFjq0eFtG_k",
-      "title": "خطب منبرية ： ＂ الوقاية النفسية ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "DFjq0eFtG_k"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 17743,
-      "dur": 2340,
-      "file": "032_xlJ6nQjYp6o.txt",
-      "n": 32,
-      "stem": "032_xlJ6nQjYp6o",
-      "title": "خطب منبرية ： ＂ آفة الغضب ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "xlJ6nQjYp6o"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14724,
-      "dur": 1915,
-      "file": "033_Rdb7g0zZcWY.txt",
-      "n": 33,
-      "stem": "033_Rdb7g0zZcWY",
-      "title": "خطب منبرية： ＂ بناء الأحكام على الأوهام ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "Rdb7g0zZcWY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14924,
-      "dur": 1990,
-      "file": "034_jEhAPqiiw98.txt",
-      "n": 34,
-      "stem": "034_jEhAPqiiw98",
-      "title": "خطب منبرية： ＂ تغير الحال سنة في دار الابتلاء ＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "jEhAPqiiw98"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14276,
-      "dur": 2177,
-      "file": "035_7AKrFseC5FQ.txt",
-      "n": 35,
-      "stem": "035_7AKrFseC5FQ",
-      "title": "خطب منبرية： ＂ الأحوال جوهر الأعمال ＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "7AKrFseC5FQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 5614,
-      "dur": 781,
-      "file": "036_mIUiJolDZdY.txt",
-      "n": 36,
-      "stem": "036_mIUiJolDZdY",
-      "title": "خطب منبرية： ＂ ثمرات المحبة ＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "mIUiJolDZdY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8505,
-      "dur": 1160,
-      "file": "037_63nNIT4_Bkw.txt",
-      "n": 37,
-      "stem": "037_63nNIT4_Bkw",
-      "title": "خطب منبرية： ＂ الأنس بالله ＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "63nNIT4_Bkw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8812,
-      "dur": 1190,
-      "file": "038_RubBHLjfNtI.txt",
-      "n": 38,
-      "stem": "038_RubBHLjfNtI",
-      "title": "خطب منبرية：＂ من علامة الصالحين： زيادة الإيمان عند المحن＂ ｜ الشيخ العلامة مولود",
-      "vid": "RubBHLjfNtI"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7887,
-      "dur": 1099,
-      "file": "039_fmqW-E1fM5k.txt",
-      "n": 39,
-      "stem": "039_fmqW-E1fM5k",
-      "title": "خطب منبرية：＂ حركة النفس عند الحوادث＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "fmqW-E1fM5k"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10300,
-      "dur": 1388,
-      "file": "040_Fc5d50BcOsE.txt",
-      "n": 40,
-      "stem": "040_Fc5d50BcOsE",
-      "title": "خطب منبرية：＂ إصلاح الإنسان بإصلاح النفس＂ ｜ الشيخ العلامة مولود السريري",
-      "vid": "Fc5d50BcOsE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7810,
-      "dur": 984,
-      "file": "041_Xw5T_R7at4o.txt",
-      "n": 41,
-      "stem": "041_Xw5T_R7at4o",
-      "title": "خطب منبرية：＂ رسالة الإسلام في إحياء الأسرار الخلقية في النفس＂ ｜ الشيخ العلامة مو",
-      "vid": "Xw5T_R7at4o"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11290,
-      "dur": 1662,
-      "file": "042_rWs8EXz43WU.txt",
-      "n": 42,
-      "stem": "042_rWs8EXz43WU",
-      "title": "خطب منبرية： حدود الإحسان بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري",
-      "vid": "rWs8EXz43WU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11293,
-      "dur": 1562,
-      "file": "043_t_Tr5RysA2s.txt",
-      "n": 43,
-      "stem": "043_t_Tr5RysA2s",
-      "title": "أركان الحكمة في التعامل ｜ الشيخ العلامة مولود السريري",
-      "vid": "t_Tr5RysA2s"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9152,
-      "dur": 1317,
-      "file": "044__Jff25iSF5k.txt",
-      "n": 44,
-      "stem": "044__Jff25iSF5k",
-      "title": "الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
-      "vid": "_Jff25iSF5k"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 15815,
-      "dur": 2077,
-      "file": "045_AozT_tX2pRY.txt",
-      "n": 45,
-      "stem": "045_AozT_tX2pRY",
-      "title": "خلق ＂ المصارحة والمناصحة ＂ في الإسلام ｜ الشيخ العلامة مولود السريري",
-      "vid": "AozT_tX2pRY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10884,
-      "dur": 1522,
-      "file": "046_uoRUGVKyQUo.txt",
-      "n": 46,
-      "stem": "046_uoRUGVKyQUo",
-      "title": "أسباب الشقاء في الدنيا ｜ الشيخ العلامة مولود السريريـ خطبة اليوم ـ",
-      "vid": "uoRUGVKyQUo"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8191,
-      "dur": 1276,
-      "file": "047_Rh-tL5CGc-U.txt",
-      "n": 47,
-      "stem": "047_Rh-tL5CGc-U",
-      "title": "صوم رمضان من أسباب تحصيل التقوى ｜ الشيخ العلامة مولود السريري",
-      "vid": "Rh-tL5CGc-U"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10588,
-      "dur": 1491,
-      "file": "048_FZZjG4G3Its.txt",
-      "n": 48,
-      "stem": "048_FZZjG4G3Its",
-      "title": "خطب منبرية： سنة الابتلاء｜ الشيخ العلامة مولود السريري",
-      "vid": "FZZjG4G3Its"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12087,
-      "dur": 1696,
-      "file": "049_ZQo8UTITGKA.txt",
-      "n": 49,
-      "stem": "049_ZQo8UTITGKA",
-      "title": "خطب منبرية： الإيمان وقوته الباطنية ｜ الشيخ العلامة مولود السريري",
-      "vid": "ZQo8UTITGKA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11148,
-      "dur": 1584,
-      "file": "050_x4lC6wmUx6s.txt",
-      "n": 50,
-      "stem": "050_x4lC6wmUx6s",
-      "title": "خطب منبرية： الشدائد منح ربانية عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
-      "vid": "x4lC6wmUx6s"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11333,
-      "dur": 1509,
-      "file": "051_1R45ERYqQOY.txt",
-      "n": 51,
-      "stem": "051_1R45ERYqQOY",
-      "title": "خطب منبرية： تقديس اسم الله ｜ الشيخ العلامة مولود السريري",
-      "vid": "1R45ERYqQOY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12179,
-      "dur": 1682,
-      "file": "052_1oY5ScWiGjU.txt",
-      "n": 52,
-      "stem": "052_1oY5ScWiGjU",
-      "title": "خطب منبرية： صدق الشعور عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
-      "vid": "1oY5ScWiGjU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7204,
-      "dur": 1050,
-      "file": "053_no35dBlFG0s.txt",
-      "n": 53,
-      "stem": "053_no35dBlFG0s",
-      "title": "خطب منبرية： تأثير الأفعال على الباطن ｜ الشيخ العلامة مولود السريري",
-      "vid": "no35dBlFG0s"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9048,
-      "dur": 1363,
-      "file": "054_kHKg-7RNAjY.txt",
-      "n": 54,
-      "stem": "054_kHKg-7RNAjY",
-      "title": "خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري",
-      "vid": "kHKg-7RNAjY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9238,
-      "dur": 1267,
-      "file": "055_c22FV_UzEtw.txt",
-      "n": 55,
-      "stem": "055_c22FV_UzEtw",
-      "title": "خطب منبرية： تأثير الوهم على سلوك الفرد والمجتمع ｜ الشيخ العلامة مولود السريري",
-      "vid": "c22FV_UzEtw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8537,
-      "dur": 1169,
-      "file": "056_i6afUtsKchA.txt",
-      "n": 56,
-      "stem": "056_i6afUtsKchA",
-      "title": "خطب منبرية： ثمرات الإيمان ｜ الشيخ العلامة مولود السريري",
-      "vid": "i6afUtsKchA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11759,
-      "dur": 1606,
-      "file": "057_SY4TAP_Y3Ek.txt",
-      "n": 57,
-      "stem": "057_SY4TAP_Y3Ek",
-      "title": "خطب منبرية： أسباب اليأس والإحباط عند الشباب ｜ الشيخ العلامة مولود السريري",
-      "vid": "SY4TAP_Y3Ek"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9973,
-      "dur": 1449,
-      "file": "058_16F1vlnpKVE.txt",
-      "n": 58,
-      "stem": "058_16F1vlnpKVE",
-      "title": "خطب منبرية： الحياة الطيبة ｜ الشيخ العلامة مولود السريري",
-      "vid": "16F1vlnpKVE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8616,
-      "dur": 1153,
-      "file": "059_Ab0nXGWC2bc.txt",
-      "n": 59,
-      "stem": "059_Ab0nXGWC2bc",
-      "title": "خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري",
-      "vid": "Ab0nXGWC2bc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9136,
-      "dur": 1315,
-      "file": "060_2BW70lk5RkY.txt",
-      "n": 60,
-      "stem": "060_2BW70lk5RkY",
-      "title": "خطب منبرية： قانون رفع الظلم في الإسلام ｜ الشيخ العلامة مولود السريري",
-      "vid": "2BW70lk5RkY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10224,
-      "dur": 1376,
-      "file": "061_jheAllU6UEA.txt",
-      "n": 61,
-      "stem": "061_jheAllU6UEA",
-      "title": "خطب منبرية： أخطاء المصلين + خطورة السحر ｜ الشيخ العلامة مولود السريري",
-      "vid": "jheAllU6UEA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9469,
-      "dur": 1316,
-      "file": "062_yTD9tB63LLU.txt",
-      "n": 62,
-      "stem": "062_yTD9tB63LLU",
-      "title": "خطب منبرية： الفرقان بين أولياء الرحمان وأولياء الشيطان ｜ الشيخ العلامة مولود ا",
-      "vid": "yTD9tB63LLU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10026,
-      "dur": 1546,
-      "file": "063_ASJXhnW8P8E.txt",
-      "n": 63,
-      "stem": "063_ASJXhnW8P8E",
-      "title": "خطب منبرية： خطورة الشرك وتاثير الإخلاص على الوجود ｜ الشيخ العلامة مولود السريري",
-      "vid": "ASJXhnW8P8E"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11216,
-      "dur": 1599,
-      "file": "064_WMYz1IeFUb0.txt",
-      "n": 64,
-      "stem": "064_WMYz1IeFUb0",
-      "title": "خطب منبرية： صياغة الذوق السليم و الذوق الفاسد ｜ الشيخ العلامة مولود السريري",
-      "vid": "WMYz1IeFUb0"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10849,
-      "dur": 1557,
-      "file": "065_SC7VNWpC5Vs.txt",
-      "n": 65,
-      "stem": "065_SC7VNWpC5Vs",
-      "title": "خطب منبرية： حسن الظن بالخلق ｜ الشيخ العلامة مولود السريري",
-      "vid": "SC7VNWpC5Vs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10041,
-      "dur": 1376,
-      "file": "066_VmfWEzK1c1c.txt",
-      "n": 66,
-      "stem": "066_VmfWEzK1c1c",
-      "title": "خطب منبرية： سبب تغير حال المؤمن｜ الشيخ العلامة مولود السريري",
-      "vid": "VmfWEzK1c1c"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9438,
-      "dur": 1306,
-      "file": "067_4d9747mZ6BA.txt",
-      "n": 67,
-      "stem": "067_4d9747mZ6BA",
-      "title": "خطب منبرية： النفس محل التغيير في الإنسان ｜ الشيخ العلامة مولود السريري",
-      "vid": "4d9747mZ6BA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10511,
-      "dur": 1456,
-      "file": "068_aAH19UCzi5E.txt",
-      "n": 68,
-      "stem": "068_aAH19UCzi5E",
-      "title": "خطب منبرية： فروق بين صفات ظاهرها التماثل ｜ الشيخ العلامة مولود السريري",
-      "vid": "aAH19UCzi5E"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8302,
-      "dur": 1118,
-      "file": "069_Und0QoV5Nso.txt",
-      "n": 69,
-      "stem": "069_Und0QoV5Nso",
-      "title": "خطب منبرية： حلاوة الطاعة عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
-      "vid": "Und0QoV5Nso"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10382,
-      "dur": 1452,
-      "file": "070_TytBWGeJIbA.txt",
-      "n": 70,
-      "stem": "070_TytBWGeJIbA",
-      "title": "خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري",
-      "vid": "TytBWGeJIbA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11146,
-      "dur": 1661,
-      "file": "071_YcS8Ic-HoKE.txt",
-      "n": 71,
-      "stem": "071_YcS8Ic-HoKE",
-      "title": "خطب منبرية： مكانة المرأة في الإسلام ｜ الشيخ العلامة مولود السريري",
-      "vid": "YcS8Ic-HoKE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8703,
-      "dur": 1165,
-      "file": "072_ywJUiYhcCA4.txt",
-      "n": 72,
-      "stem": "072_ywJUiYhcCA4",
-      "title": "خطب منبرية： بدع رمضان ｜ الشيخ العلامة مولود السريري",
-      "vid": "ywJUiYhcCA4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9118,
-      "dur": 1345,
-      "file": "073_BCF9ve6IVMA.txt",
-      "n": 73,
-      "stem": "073_BCF9ve6IVMA",
-      "title": "خطب منبرية： أثر التربية الغربية في إفساد الأسر ｜ الشيخ العلامة مولود السريري",
-      "vid": "BCF9ve6IVMA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8560,
-      "dur": 1209,
-      "file": "074_DacE5ngh72w.txt",
-      "n": 74,
-      "stem": "074_DacE5ngh72w",
-      "title": "خطب منبرية： مراقبة النفس من آفة اللسان ｜ الشيخ العلامة مولود السريري",
-      "vid": "DacE5ngh72w"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7824,
-      "dur": 1163,
-      "file": "075_Yi0AkawykHU.txt",
-      "n": 75,
-      "stem": "075_Yi0AkawykHU",
-      "title": "خطب منبرية： تغير الأحوال ｜ الشيخ العلامة مولود السريري",
-      "vid": "Yi0AkawykHU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14185,
-      "dur": 1834,
-      "file": "076_A3sYm3LR4a0.txt",
-      "n": 76,
-      "stem": "076_A3sYm3LR4a0",
-      "title": "خطب منبرية： حقوق وواجبات شرعية ｜ الشيخ العلامة مولود السريري",
-      "vid": "A3sYm3LR4a0"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8566,
-      "dur": 1152,
-      "file": "077__0aYE6DRCfc.txt",
-      "n": 77,
-      "stem": "077__0aYE6DRCfc",
-      "title": "خطب منبرية： قبح الغدر ｜ الشيخ العلامة مولود السريري",
-      "vid": "_0aYE6DRCfc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10853,
-      "dur": 1442,
-      "file": "078_fmlSLO6r3a8.txt",
-      "n": 78,
-      "stem": "078_fmlSLO6r3a8",
-      "title": "خطب منبرية： الدين النصيحة ｜ الشيخ العلامة مولود السريري",
-      "vid": "fmlSLO6r3a8"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8222,
-      "dur": 1202,
-      "file": "079_INyN6DCvhpE.txt",
-      "n": 79,
-      "stem": "079_INyN6DCvhpE",
-      "title": "خطب منبرية： اتق الله حيثما كنت ｜ الشيخ العلامة مولود السريري",
-      "vid": "INyN6DCvhpE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9879,
-      "dur": 1349,
-      "file": "080_YP_NSEo15Lk.txt",
-      "n": 80,
-      "stem": "080_YP_NSEo15Lk",
-      "title": "خطب منبرية： حال الإنسان وتأثر الوجود ｜ الشيخ العلامة مولود السريري",
-      "vid": "YP_NSEo15Lk"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11142,
-      "dur": 1484,
-      "file": "081_7O4Mtq7eFIY.txt",
-      "n": 81,
-      "stem": "081_7O4Mtq7eFIY",
-      "title": "خطب منبرية： تأثير الذكر على الحياة ｜ الشيخ العلامة مولود السريري",
-      "vid": "7O4Mtq7eFIY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7603,
-      "dur": 1107,
-      "file": "082_1ZI-2A1Hhqg.txt",
-      "n": 82,
-      "stem": "082_1ZI-2A1Hhqg",
-      "title": "خطب منبرية ： ＂ العبرة بالباطن ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "1ZI-2A1Hhqg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8754,
-      "dur": 1290,
-      "file": "083_hWBm5kdBRFY.txt",
-      "n": 83,
-      "stem": "083_hWBm5kdBRFY",
-      "title": "خطب منبرية ： ＂ حقوق المسجد ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "hWBm5kdBRFY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 8515,
-      "dur": 1194,
-      "file": "084_JJGV1J8elmY.txt",
-      "n": 84,
-      "stem": "084_JJGV1J8elmY",
-      "title": "خطب منبرية ： ＂ صفات المؤمنين ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "JJGV1J8elmY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 7898,
-      "dur": 1174,
-      "file": "085_F0N0JdjF9-E.txt",
-      "n": 85,
-      "stem": "085_F0N0JdjF9-E",
-      "title": "خطب منبرية ： ＂ الوفاء بالعهد ＂ ⧸ الشيخ العلامة مولود السريري",
-      "vid": "F0N0JdjF9-E"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9013,
-      "dur": 1287,
-      "file": "086_qf5CqFCQzrQ.txt",
-      "n": 86,
-      "stem": "086_qf5CqFCQzrQ",
-      "title": "خطب منبرية : \"فتنة لقمة العيش و الشرف \" / الشيخ العلامة مولود السريري",
-      "vid": "qf5CqFCQzrQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11324,
-      "dur": 1547,
-      "file": "087_bWYH-pQSZLc.txt",
-      "n": 87,
-      "stem": "087_bWYH-pQSZLc",
-      "title": "خطب منبرية : \"منهج الرسول في التربية والتغيير\" / الشيخ العلامة مولود السريري",
-      "vid": "bWYH-pQSZLc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11380,
-      "dur": 1427,
-      "file": "088_x2-0ck2q6Xo.txt",
-      "n": 88,
-      "stem": "088_x2-0ck2q6Xo",
-      "title": "خطب منبرية : \"سبب مسخ القلوب\" / الشيخ العلامة مولود السريري",
-      "vid": "x2-0ck2q6Xo"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11194,
-      "dur": 1462,
-      "file": "089_5iJ6xf4C4mU.txt",
-      "n": 89,
-      "stem": "089_5iJ6xf4C4mU",
-      "title": "خطب منبرية : \"داء الكبر\" / الشيخ العلامة مولود السريري",
-      "vid": "5iJ6xf4C4mU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14234,
-      "dur": 1839,
-      "file": "090_WDYAX-mzErQ.txt",
-      "n": 90,
-      "stem": "090_WDYAX-mzErQ",
-      "title": "خطب منبرية : خطبة مميزة \"بعض ما خص به المؤمن\" / الشيخ العلامة مولود السريري",
-      "vid": "WDYAX-mzErQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 15756,
-      "dur": 1950,
-      "file": "091_bixCWvvALYA.txt",
-      "n": 91,
-      "stem": "091_bixCWvvALYA",
-      "title": "خطب منبرية : خطبة مميزة \"بعض ما خص به المؤمن تتمة\" / الشيخ العلامة مولود السريري",
-      "vid": "bixCWvvALYA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10303,
-      "dur": 1284,
-      "file": "092_fGcXWhxNt8M.txt",
-      "n": 92,
-      "stem": "092_fGcXWhxNt8M",
-      "title": "خطب منبرية : خطبة مميزة \"بركة الإسلام\" / الشيخ العلامة مولود السريري",
-      "vid": "fGcXWhxNt8M"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11745,
-      "dur": 1596,
-      "file": "093_js6hZoGljqY.txt",
-      "n": 93,
-      "stem": "093_js6hZoGljqY",
-      "title": "خطب منبرية : \"  ظاهرة التجارة بالأخلاق \"  / الشيخ العلامة مولود السريري",
-      "vid": "js6hZoGljqY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12746,
-      "dur": 1900,
-      "file": "094_j6VFWSHbREU.txt",
-      "n": 94,
-      "stem": "094_j6VFWSHbREU",
-      "title": "خطب منبرية : \" فتنة الدعاء \" / الشيخ العلامة مولود السريري",
-      "vid": "j6VFWSHbREU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13227,
-      "dur": 1711,
-      "file": "095_XqLJNq8SUtM.txt",
-      "n": 95,
-      "stem": "095_XqLJNq8SUtM",
-      "title": "خطب منبرية : \"ما به يكون المسلم سيئا \" / الشيخ العلامة مولود السريري",
-      "vid": "XqLJNq8SUtM"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9087,
-      "dur": 1250,
-      "file": "096_IlTd69Pj3xE.txt",
-      "n": 96,
-      "stem": "096_IlTd69Pj3xE",
-      "title": "خطب منبرية : خطبة مميزة \"حواس أخرى للمؤمن\" / الشيخ العلامة مولود السريري",
-      "vid": "IlTd69Pj3xE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 15299,
-      "dur": 1934,
-      "file": "097_vglRIlZLLC0.txt",
-      "n": 97,
-      "stem": "097_vglRIlZLLC0",
-      "title": "خطب منبرية :  \"استفزاز الشيطان لابن ادم\" / الشيخ العلامة مولود السريري",
-      "vid": "vglRIlZLLC0"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12229,
-      "dur": 1627,
-      "file": "098_JvcuUtI_5Ls.txt",
-      "n": 98,
-      "stem": "098_JvcuUtI_5Ls",
-      "title": "خطب منبرية : \"استحوذ عليهم الشيطان\" / الشيخ العلامة مولود السريري",
-      "vid": "JvcuUtI_5Ls"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10295,
-      "dur": 1465,
-      "file": "099_d224HamPwdE.txt",
-      "n": 99,
-      "stem": "099_d224HamPwdE",
-      "title": "خطب منبرية : \"الحي و الميت شرعا \" / الشيخ العلامة مولود السريري",
-      "vid": "d224HamPwdE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14492,
-      "dur": 1905,
-      "file": "101_ThMDSV1aUvk.txt",
-      "n": 101,
-      "stem": "101_ThMDSV1aUvk",
-      "title": "خطب منبرية : \"فضل الإصلاح بين الناس \" / الشيخ العلامة مولود السريري",
-      "vid": "ThMDSV1aUvk"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9651,
-      "dur": 1317,
-      "file": "102_jpykKliQtao.txt",
-      "n": 102,
-      "stem": "102_jpykKliQtao",
-      "title": "خطب منبرية : \"وقفة مع دعاء يا مقلب القلوب ثبت قلبي على دينك \" / الشيخ العلامة مولود السريري",
-      "vid": "jpykKliQtao"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11739,
-      "dur": 1629,
-      "file": "103_AlhYO1xD-X0.txt",
-      "n": 103,
-      "stem": "103_AlhYO1xD-X0",
-      "title": "خطب منبرية : \"الزمان كشاف \" / الشيخ العلامة مولود السريري",
-      "vid": "AlhYO1xD-X0"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12433,
-      "dur": 1635,
-      "file": "104_mI4HstINW1A.txt",
-      "n": 104,
-      "stem": "104_mI4HstINW1A",
-      "title": "خطب منبرية : \"نعمة الابتلاء \" / الشيخ العلامة مولود السريري",
-      "vid": "mI4HstINW1A"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 16605,
-      "dur": 2009,
-      "file": "105_0feJNOv3qDQ.txt",
-      "n": 105,
-      "stem": "105_0feJNOv3qDQ",
-      "title": "خطب منبرية : \"كما تدين تدان \" / الشيخ العلامة مولود السريري",
-      "vid": "0feJNOv3qDQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13075,
-      "dur": 1613,
-      "file": "106_4DZyeaenfaQ.txt",
-      "n": 106,
-      "stem": "106_4DZyeaenfaQ",
-      "title": "خطب منبرية : \"حدود يجب أن تحفظ \" / الشيخ العلامة مولود السريري",
-      "vid": "4DZyeaenfaQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14071,
-      "dur": 1876,
-      "file": "107_lmQNLM9ENis.txt",
-      "n": 107,
-      "stem": "107_lmQNLM9ENis",
-      "title": "خطب منبرية : \"من أكبر أنواع الظلم \" / الشيخ العلامة مولود السريري",
-      "vid": "lmQNLM9ENis"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11954,
-      "dur": 1605,
-      "file": "108_qQYLLsNM99s.txt",
-      "n": 108,
-      "stem": "108_qQYLLsNM99s",
-      "title": "خطب منبرية : \"أدم قرع الباب \" / الشيخ العلامة مولود السريري",
-      "vid": "qQYLLsNM99s"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11784,
-      "dur": 1630,
-      "file": "110_nhtKVMDpCfU.txt",
-      "n": 110,
-      "stem": "110_nhtKVMDpCfU",
-      "title": "خطب منبرية ; ذنوب لاتكفرها الأعمال الصالحة الشيخ العلامة مولود السريري",
-      "vid": "nhtKVMDpCfU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11863,
-      "dur": 1508,
-      "file": "111_c4GbEEuWQFg.txt",
-      "n": 111,
-      "stem": "111_c4GbEEuWQFg",
-      "title": "خطب منبرية(مميزة) : \"أثر الأعمال الصالحة و السيئة \" / الشيخ العلامة مولود السريري",
-      "vid": "c4GbEEuWQFg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11498,
-      "dur": 1444,
-      "file": "112_zy16l0EevHk.txt",
-      "n": 112,
-      "stem": "112_zy16l0EevHk",
-      "title": "خطب منبرية(مميزة) : \"الطرق المؤدية الى تغيير الأحوال \" / الشيخ العلامة مولود السريري",
-      "vid": "zy16l0EevHk"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 10447,
-      "dur": 1390,
-      "file": "113_06Tx9-m6990.txt",
-      "n": 113,
-      "stem": "113_06Tx9-m6990",
-      "title": "خطب منبرية(مميزة) : \"المسلم يثبت و لا ينهزم \" / الشيخ العلامة مولود السريري",
-      "vid": "06Tx9-m6990"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11481,
-      "dur": 1390,
-      "file": "114_IPI3JbdeQW8.txt",
-      "n": 114,
-      "stem": "114_IPI3JbdeQW8",
-      "title": "خطب منبرية(مميزة) : \"حقيقة الامانة \" / الشيخ العلامة مولود السريري",
-      "vid": "IPI3JbdeQW8"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11997,
-      "dur": 1502,
-      "file": "115_4UL0O4dIB4w.txt",
-      "n": 115,
-      "stem": "115_4UL0O4dIB4w",
-      "title": "خطب منبرية(مميزة) : \"السعي الى إماتة الرحمة \" / الشيخ العلامة مولود السريري",
-      "vid": "4UL0O4dIB4w"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9339,
-      "dur": 1208,
-      "file": "116_SEcOlfWNc3Q.txt",
-      "n": 116,
-      "stem": "116_SEcOlfWNc3Q",
-      "title": "خطب منبرية(مميزة) : \" الثبات عند المحن \" / الشيخ العلامة مولود السريري",
-      "vid": "SEcOlfWNc3Q"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12381,
-      "dur": 1527,
-      "file": "117_psHeqjjNssI.txt",
-      "n": 117,
-      "stem": "117_psHeqjjNssI",
-      "title": "خطب منبرية(مميزة) : \" إنما المومنون إخوة \" / الشيخ العلامة مولود السريري",
-      "vid": "psHeqjjNssI"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13676,
-      "dur": 1795,
-      "file": "118_o_EYjPfLVXg.txt",
-      "n": 118,
-      "stem": "118_o_EYjPfLVXg",
-      "title": "خطب منبرية(مميزة) :  \" الصراع على امتلاك القلوب \"  | الشيخ العلامة مولود السريري",
-      "vid": "o_EYjPfLVXg"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14470,
-      "dur": 1888,
-      "file": "119_uJKNPOjkCf4.txt",
-      "n": 119,
-      "stem": "119_uJKNPOjkCf4",
-      "title": "خطب منبرية : \" مفاسد الجهل بأحكام الشرع  \" / الشيخ العلامة مولود السريري",
-      "vid": "uJKNPOjkCf4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12644,
-      "dur": 1638,
-      "file": "120_Fz_2rOVNlUs.txt",
-      "n": 120,
-      "stem": "120_Fz_2rOVNlUs",
-      "title": "خطب منبرية : \" الحرمان من النعم \" / الشيخ العلامة مولود السريري",
-      "vid": "Fz_2rOVNlUs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14446,
-      "dur": 1917,
-      "file": "121_FvF4ufmKBxE.txt",
-      "n": 121,
-      "stem": "121_FvF4ufmKBxE",
-      "title": "خطب منبرية : \" المؤمن لا ييأس \" / الشيخ العلامة مولود السريري",
-      "vid": "FvF4ufmKBxE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11844,
-      "dur": 1567,
-      "file": "122_WojjB-TLrIA.txt",
-      "n": 122,
-      "stem": "122_WojjB-TLrIA",
-      "title": "خطب منبرية : \" أوهام وقع فيها كثير من الناس \" / الشيخ العلامة مولود السريري",
-      "vid": "WojjB-TLrIA"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14687,
-      "dur": 1809,
-      "file": "123_qFTWwgpfYXQ.txt",
-      "n": 123,
-      "stem": "123_qFTWwgpfYXQ",
-      "title": "خطب منبرية : \" الزمان يتقلب \" / الشيخ العلامة مولود السريري",
-      "vid": "qFTWwgpfYXQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 16031,
-      "dur": 1938,
-      "file": "124_WLfKVzN0Dbs.txt",
-      "n": 124,
-      "stem": "124_WLfKVzN0Dbs",
-      "title": "خطب منبرية (مميزة) : \" خطر الغرور \" | الشيخ العلامة مولود السريري",
-      "vid": "WLfKVzN0Dbs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14957,
-      "dur": 1936,
-      "file": "125_K_ugvIEzatI.txt",
-      "n": 125,
-      "stem": "125_K_ugvIEzatI",
-      "title": "خطب منبرية  : \" سنن الله لا تتغير \" | الشيخ العلامة مولود السريري",
-      "vid": "K_ugvIEzatI"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11307,
-      "dur": 1390,
-      "file": "126_gcLs6IeQmGc.txt",
-      "n": 126,
-      "stem": "126_gcLs6IeQmGc",
-      "title": "خطب منبرية : \" و لا تكتمو الشهادة  \" | الشيخ العلامة مولود السريري",
-      "vid": "gcLs6IeQmGc"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 11017,
-      "dur": 1547,
-      "file": "127_oU8lQ_EZDbk.txt",
-      "n": 127,
-      "stem": "127_oU8lQ_EZDbk",
-      "title": "خطب منبرية : \" بعض ثمرات الإسلام \" | الشيخ العلامة مولود السريري",
-      "vid": "oU8lQ_EZDbk"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 17918,
-      "dur": 2137,
-      "file": "128_GVf7FYg1mX4.txt",
-      "n": 128,
-      "stem": "128_GVf7FYg1mX4",
-      "title": "خطب منبرية : \" عاقبة السخرية والاستهزاء \" | الشيخ العلامة مولود السريري",
-      "vid": "GVf7FYg1mX4"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 13159,
-      "dur": 1686,
-      "file": "131_RFI3r3rh4_I.txt",
-      "n": 131,
-      "stem": "131_RFI3r3rh4_I",
-      "title": "خطب منبرية : \" وقفة مع حديث  إن الله تعالى فرض فرائض فلا تضيّعوها \" | الشيخ العلامة مولود السريري",
-      "vid": "RFI3r3rh4_I"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14089,
-      "dur": 1918,
-      "file": "132_lCmm-CFvEFY.txt",
-      "n": 132,
-      "stem": "132_lCmm-CFvEFY",
-      "title": "خطب منبرية : \"  تكريم الله للإنسان \" | الشيخ العلامة مولود السريري",
-      "vid": "lCmm-CFvEFY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12883,
-      "dur": 1791,
-      "file": "133_1Hvje81cPms.txt",
-      "n": 133,
-      "stem": "133_1Hvje81cPms",
-      "title": "خطب منبرية : \" صلو أرحامكم \" | الشيخ العلامة مولود السريري",
-      "vid": "1Hvje81cPms"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12487,
-      "dur": 1487,
-      "file": "134_nMoGneMgMyE.txt",
-      "n": 134,
-      "stem": "134_nMoGneMgMyE",
-      "title": "خطب منبرية (مميزة) : \" أحوال الانسان إنما تعرف بالقرآن \" | الشيخ العلامة مولود السريري",
-      "vid": "nMoGneMgMyE"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 15104,
-      "dur": 1721,
-      "file": "135_5X3xskyVNxQ.txt",
-      "n": 135,
-      "stem": "135_5X3xskyVNxQ",
-      "title": "خطب منبرية (مميزة) : \" سبل تثبيت الايمان \" | الشيخ العلامة مولود السريري",
-      "vid": "5X3xskyVNxQ"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 12697,
-      "dur": 1469,
-      "file": "136_fQlyIaqcazw.txt",
-      "n": 136,
-      "stem": "136_fQlyIaqcazw",
-      "title": "خطب منبرية (مميزة) : \" ظلم البيوت \" | الشيخ العلامة مولود السريري",
-      "vid": "fQlyIaqcazw"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14826,
-      "dur": 1959,
-      "file": "137_158LMbBbCXs.txt",
-      "n": 137,
-      "stem": "137_158LMbBbCXs",
-      "title": "خطب منبرية (مميزة) : \" ما فرطنا في الكتاب من شيء \"  | الشيخ العلامة مولود السريري",
-      "vid": "158LMbBbCXs"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 18132,
-      "dur": 2034,
-      "file": "138_ToQNxA9VWrY.txt",
-      "n": 138,
-      "stem": "138_ToQNxA9VWrY",
-      "title": "خطب منبرية : \" لا تكن ساذجا \"  | الشيخ العلامة مولود السريري",
-      "vid": "ToQNxA9VWrY"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 14692,
-      "dur": 1812,
-      "file": "139_msBJxzwcqtU.txt",
-      "n": 139,
-      "stem": "139_msBJxzwcqtU",
-      "title": "خطب منبرية : \"  زمان الغش \"  | الشيخ العلامة مولود السريري",
-      "vid": "msBJxzwcqtU"
-    },
-    {
-      "align_coverage": 100.0,
-      "aligned": true,
-      "chars": 9572,
-      "dur": 1297,
-      "file": "140_DvtxdFtk6RE.txt",
-      "n": 140,
-      "stem": "140_DvtxdFtk6RE",
-      "title": "خطب منبرية \" تنبيهات مهمة للمسلمين  \"  | الشيخ العلامة مولود السريري",
-      "vid": "DvtxdFtk6RE"
-    }
-  ],
-  "series_id": "sariri__s043",
-  "sheikh": "mouloud-sariri",
-  "sheikh_name": "مولود السريري",
-  "title": "خطب منبرية وخطب الجمعة",
-  "transcribed": 136,
-  "v": 2
+ "v": 2,
+ "sheikh": "mouloud-sariri",
+ "key": "s043",
+ "series_id": "sariri__s043",
+ "title": "خطب منبرية وخطب الجمعة",
+ "category": "الخطب والوعظ",
+ "declared_total": 200,
+ "transcribed": 138,
+ "aligned": 136,
+ "aligned_pct": "98.6%",
+ "coverage": 0.69,
+ "coverage_pct": "69.0%",
+ "chars": 1601169,
+ "dur": 214733,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "8_ssQFOI0Vs",
+   "title": "خطب منبرية ： ＂ الرياء آفة النفوس ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "001_8_ssQFOI0Vs.txt",
+   "chars": 14182,
+   "dur_s": 2038,
+   "aligned": true
+  },
+  {
+   "n": 2,
+   "vid": "fwc_masHxbM",
+   "title": "خطب منبرية ： الحب في الله و مكانته في الإسلام ⧸ الشيخ العلامة مولود السريري",
+   "file": "002_fwc_masHxbM.txt",
+   "chars": 10221,
+   "dur_s": 1457,
+   "aligned": true
+  },
+  {
+   "n": 3,
+   "vid": "TZwYj8BbzXQ",
+   "title": "خطب منبرية ： إرادة العلو والفساد من موانع دخول الجنة ⧸ الشيخ العلامة مولود السري",
+   "file": "003_TZwYj8BbzXQ.txt",
+   "chars": 13923,
+   "dur_s": 1974,
+   "aligned": true
+  },
+  {
+   "n": 4,
+   "vid": "5he7a0ppSpI",
+   "title": "خطب منبرية ： آفة الطغيان وأسبابه ⧸ الشيخ العلامة مولود السريري",
+   "file": "004_5he7a0ppSpI.txt",
+   "chars": 12378,
+   "dur_s": 1828,
+   "aligned": true
+  },
+  {
+   "n": 5,
+   "vid": "zpTBD5hh39s",
+   "title": "خطب منبرية ： الجمع بين الأسباب المادية والروحية في كسب المسببات ⧸ الشيخ العلامة",
+   "file": "005_zpTBD5hh39s.txt",
+   "chars": 13550,
+   "dur_s": 1816,
+   "aligned": true
+  },
+  {
+   "n": 6,
+   "vid": "Fal2-1-ItyQ",
+   "title": "خطب منبرية ： بدع عاشوراء ⧸ الشيخ العلامة مولود السريري",
+   "file": "006_Fal2-1-ItyQ.txt",
+   "chars": 14272,
+   "dur_s": 1747,
+   "aligned": true
+  },
+  {
+   "n": 7,
+   "vid": "iBkH1W_W-sw",
+   "title": "خطب منبرية ： من لوازم الإيمان محبة الله ⧸ الشيخ العلامة مولود السريري",
+   "file": "007_iBkH1W_W-sw.txt",
+   "chars": 9322,
+   "dur_s": 1350,
+   "aligned": true
+  },
+  {
+   "n": 8,
+   "vid": "RaHWcX6MSJg",
+   "title": "خطب منبرية： النفاق ومخالفة الباطن ⧸ الشيخ العلامة مولود السريري",
+   "file": "008_RaHWcX6MSJg.txt",
+   "chars": 12344,
+   "dur_s": 1673,
+   "aligned": true
+  },
+  {
+   "n": 9,
+   "vid": "D2yFnc4_VQM",
+   "title": "خطب منبرية： النفاق ومخالفة الباطن ( تتمة ) ⧸ الشيخ العلامة مولود السريري",
+   "file": "009_D2yFnc4_VQM.txt",
+   "chars": 13463,
+   "dur_s": 1691,
+   "aligned": true
+  },
+  {
+   "n": 10,
+   "vid": "GaO1UcflFe4",
+   "title": "خطب منبرية ： أمراض القلوب ( الجزء الأول ) ⧸ الشيخ العلامة مولود السريري",
+   "file": "010_GaO1UcflFe4.txt",
+   "chars": 9902,
+   "dur_s": 1276,
+   "aligned": true
+  },
+  {
+   "n": 11,
+   "vid": "WhO37lMBhtY",
+   "title": "خطب منبرية ： أمراض القلوب ( الجزء الثاني ) ⧸ الشيخ العلامة مولود السريري",
+   "file": "011_WhO37lMBhtY.txt",
+   "chars": 11095,
+   "dur_s": 1526,
+   "aligned": true
+  },
+  {
+   "n": 12,
+   "vid": "XFiTkbrbq7Y",
+   "title": "خطب منبرية ： أمراض القلوب ( الجزء الثالث ) ⧸ الشيخ العلامة مولود السريري",
+   "file": "012_XFiTkbrbq7Y.txt",
+   "chars": 10224,
+   "dur_s": 1255,
+   "aligned": true
+  },
+  {
+   "n": 13,
+   "vid": "4n1DlurKuic",
+   "title": "خطب منبرية ： حقوق الأموات في الإسلام ⧸ الشيخ العلامة مولود السريري",
+   "file": "013_4n1DlurKuic.txt",
+   "chars": 12086,
+   "dur_s": 1668,
+   "aligned": true
+  },
+  {
+   "n": 14,
+   "vid": "0hufSAm6sc4",
+   "title": "خطب منبرية ： التدرج في المعصية ⧸ الشيخ العلامة مولود السريري",
+   "file": "014_0hufSAm6sc4.txt",
+   "chars": 13800,
+   "dur_s": 1794,
+   "aligned": true
+  },
+  {
+   "n": 15,
+   "vid": "Xe-zkZxxARY",
+   "title": "خطب منبرية ： حلاوة الإيمان ⧸ الشيخ العلامة مولود السريري",
+   "file": "015_Xe-zkZxxARY.txt",
+   "chars": 12405,
+   "dur_s": 1734,
+   "aligned": true
+  },
+  {
+   "n": 16,
+   "vid": "PQO4BKyjb3A",
+   "title": "خطب منبرية： حقيقة الصلاة لرب العالمين ⧸ الشيخ العلامة مولود السريري",
+   "file": "016_PQO4BKyjb3A.txt",
+   "chars": 13918,
+   "dur_s": 1833,
+   "aligned": true
+  },
+  {
+   "n": 17,
+   "vid": "Tu-U4BS69jU",
+   "title": "خطب منبرية ： المسارعة إلى الجنة ⧸ الشيخ العلامة مولود السريري",
+   "file": "017_Tu-U4BS69jU.txt",
+   "chars": 11700,
+   "dur_s": 1462,
+   "aligned": true
+  },
+  {
+   "n": 18,
+   "vid": "FPAOS7VvqKI",
+   "title": "خطب منبرية ： المشاركة في المعصية وصورها ⧸ الشيخ العلامة مولود السريري",
+   "file": "018_FPAOS7VvqKI.txt",
+   "chars": 14013,
+   "dur_s": 1742,
+   "aligned": true
+  },
+  {
+   "n": 19,
+   "vid": "_LsKTra-XpA",
+   "title": "خطب منبرية ： المشاركة في المعصية ( الجزء الثاني ) ⧸ الشيخ العلامة مولود السريري",
+   "file": "019__LsKTra-XpA.txt",
+   "chars": 9141,
+   "dur_s": 1260,
+   "aligned": true
+  },
+  {
+   "n": 20,
+   "vid": "_9wd1pPen6o",
+   "title": "خطب منبرية ： تغيير الباطن ⧸ الشيخ العلامة مولود السريري",
+   "file": "020__9wd1pPen6o.txt",
+   "chars": 13667,
+   "dur_s": 1910,
+   "aligned": true
+  },
+  {
+   "n": 21,
+   "vid": "7xokdWGJVS4",
+   "title": "خطبة منبرية ： ＂ والذين يبيتون لربهم سجدا وقياما ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "021_7xokdWGJVS4.txt",
+   "chars": 12928,
+   "dur_s": 1706,
+   "aligned": true
+  },
+  {
+   "n": 22,
+   "vid": "COVoh1efpCM",
+   "title": "خطب منبرية ： خصائص عباد الرحمان ⧸ الشيخ العلامة مولود السريري",
+   "file": "022_COVoh1efpCM.txt",
+   "chars": 12300,
+   "dur_s": 1682,
+   "aligned": true
+  },
+  {
+   "n": 23,
+   "vid": "B_IkKgz_nXQ",
+   "title": "خطب منبربة ： قتل النفس بغير بحق ⧸ العلامة الشيخ مولود السريري",
+   "file": "023_B_IkKgz_nXQ.txt",
+   "chars": 15323,
+   "dur_s": 2032,
+   "aligned": true
+  },
+  {
+   "n": 24,
+   "vid": "0vTimDu5v6g",
+   "title": "خطب منبربة ： مفهوم الزنا في الإسلام ⧸ العلامة الشيخ مولود السريري",
+   "file": "024_0vTimDu5v6g.txt",
+   "chars": 10763,
+   "dur_s": 1464,
+   "aligned": true
+  },
+  {
+   "n": 25,
+   "vid": "mqHBgQk3eWw",
+   "title": "خطب منبرية ： ＂ مقام الصبر عند البلاء ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "025_mqHBgQk3eWw.txt",
+   "chars": 14100,
+   "dur_s": 1839,
+   "aligned": true
+  },
+  {
+   "n": 26,
+   "vid": "z6sQ2jEYFJg",
+   "title": "خطب منبرية ： ＂ حالة الوجل عند أهل الإيمان ＂ ⧸ العلامة الشيخ مولود السريري",
+   "file": "026_z6sQ2jEYFJg.txt",
+   "chars": 11968,
+   "dur_s": 1666,
+   "aligned": true
+  },
+  {
+   "n": 27,
+   "vid": "0HsAN8Hsi34",
+   "title": "خطب منبرية ： ＂ استحالة المعتقد ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "027_0HsAN8Hsi34.txt",
+   "chars": 6651,
+   "dur_s": 983,
+   "aligned": true
+  },
+  {
+   "n": 28,
+   "vid": "ySXrfakMTbc",
+   "title": "خطب منبرية： ＂ سبُّ الدين ونقض العقود ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "028_ySXrfakMTbc.txt",
+   "chars": 11184,
+   "dur_s": 1483,
+   "aligned": true
+  },
+  {
+   "n": 29,
+   "vid": "tWKjG2bvZ7c",
+   "title": "خطب منبرية： ＂ مرض التلون ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "029_tWKjG2bvZ7c.txt",
+   "chars": 11228,
+   "dur_s": 1626,
+   "aligned": true
+  },
+  {
+   "n": 30,
+   "vid": "MplbrYF72xo",
+   "title": "خطب منبرية： ＂ بصيرة القلب ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "030_MplbrYF72xo.txt",
+   "chars": 13501,
+   "dur_s": 1830,
+   "aligned": true
+  },
+  {
+   "n": 31,
+   "vid": "DFjq0eFtG_k",
+   "title": "خطب منبرية ： ＂ الوقاية النفسية ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "031_DFjq0eFtG_k.txt",
+   "chars": 11208,
+   "dur_s": 1539,
+   "aligned": true
+  },
+  {
+   "n": 32,
+   "vid": "xlJ6nQjYp6o",
+   "title": "خطب منبرية ： ＂ آفة الغضب ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "032_xlJ6nQjYp6o.txt",
+   "chars": 17742,
+   "dur_s": 2340,
+   "aligned": true
+  },
+  {
+   "n": 33,
+   "vid": "Rdb7g0zZcWY",
+   "title": "خطب منبرية： ＂ بناء الأحكام على الأوهام ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "033_Rdb7g0zZcWY.txt",
+   "chars": 14723,
+   "dur_s": 1915,
+   "aligned": true
+  },
+  {
+   "n": 34,
+   "vid": "jEhAPqiiw98",
+   "title": "خطب منبرية： ＂ تغير الحال سنة في دار الابتلاء ＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "034_jEhAPqiiw98.txt",
+   "chars": 14923,
+   "dur_s": 1990,
+   "aligned": true
+  },
+  {
+   "n": 35,
+   "vid": "7AKrFseC5FQ",
+   "title": "خطب منبرية： ＂ الأحوال جوهر الأعمال ＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "035_7AKrFseC5FQ.txt",
+   "chars": 14275,
+   "dur_s": 2178,
+   "aligned": true
+  },
+  {
+   "n": 36,
+   "vid": "mIUiJolDZdY",
+   "title": "خطب منبرية： ＂ ثمرات المحبة ＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "036_mIUiJolDZdY.txt",
+   "chars": 5613,
+   "dur_s": 781,
+   "aligned": true
+  },
+  {
+   "n": 37,
+   "vid": "63nNIT4_Bkw",
+   "title": "خطب منبرية： ＂ الأنس بالله ＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "037_63nNIT4_Bkw.txt",
+   "chars": 8504,
+   "dur_s": 1160,
+   "aligned": true
+  },
+  {
+   "n": 38,
+   "vid": "RubBHLjfNtI",
+   "title": "خطب منبرية：＂ من علامة الصالحين： زيادة الإيمان عند المحن＂ ｜ الشيخ العلامة مولود",
+   "file": "038_RubBHLjfNtI.txt",
+   "chars": 8811,
+   "dur_s": 1190,
+   "aligned": true
+  },
+  {
+   "n": 39,
+   "vid": "fmqW-E1fM5k",
+   "title": "خطب منبرية：＂ حركة النفس عند الحوادث＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "039_fmqW-E1fM5k.txt",
+   "chars": 7886,
+   "dur_s": 1100,
+   "aligned": true
+  },
+  {
+   "n": 40,
+   "vid": "Fc5d50BcOsE",
+   "title": "خطب منبرية：＂ إصلاح الإنسان بإصلاح النفس＂ ｜ الشيخ العلامة مولود السريري",
+   "file": "040_Fc5d50BcOsE.txt",
+   "chars": 10299,
+   "dur_s": 1389,
+   "aligned": true
+  },
+  {
+   "n": 41,
+   "vid": "Xw5T_R7at4o",
+   "title": "خطب منبرية：＂ رسالة الإسلام في إحياء الأسرار الخلقية في النفس＂ ｜ الشيخ العلامة مو",
+   "file": "041_Xw5T_R7at4o.txt",
+   "chars": 7809,
+   "dur_s": 985,
+   "aligned": true
+  },
+  {
+   "n": 42,
+   "vid": "rWs8EXz43WU",
+   "title": "خطب منبرية： حدود الإحسان بين الوالدين والأولاد ｜ الشيخ العلامة مولود السريري",
+   "file": "042_rWs8EXz43WU.txt",
+   "chars": 11289,
+   "dur_s": 1663,
+   "aligned": true
+  },
+  {
+   "n": 43,
+   "vid": "t_Tr5RysA2s",
+   "title": "أركان الحكمة في التعامل ｜ الشيخ العلامة مولود السريري",
+   "file": "043_t_Tr5RysA2s.txt",
+   "chars": 11292,
+   "dur_s": 1563,
+   "aligned": true
+  },
+  {
+   "n": 44,
+   "vid": "_Jff25iSF5k",
+   "title": "الأحوال عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
+   "file": "044__Jff25iSF5k.txt",
+   "chars": 9151,
+   "dur_s": 1317,
+   "aligned": true
+  },
+  {
+   "n": 45,
+   "vid": "AozT_tX2pRY",
+   "title": "خلق ＂ المصارحة والمناصحة ＂ في الإسلام ｜ الشيخ العلامة مولود السريري",
+   "file": "045_AozT_tX2pRY.txt",
+   "chars": 15814,
+   "dur_s": 2078,
+   "aligned": true
+  },
+  {
+   "n": 46,
+   "vid": "uoRUGVKyQUo",
+   "title": "أسباب الشقاء في الدنيا ｜ الشيخ العلامة مولود السريريـ خطبة اليوم ـ",
+   "file": "046_uoRUGVKyQUo.txt",
+   "chars": 10883,
+   "dur_s": 1522,
+   "aligned": true
+  },
+  {
+   "n": 47,
+   "vid": "Rh-tL5CGc-U",
+   "title": "صوم رمضان من أسباب تحصيل التقوى ｜ الشيخ العلامة مولود السريري",
+   "file": "047_Rh-tL5CGc-U.txt",
+   "chars": 8190,
+   "dur_s": 1277,
+   "aligned": true
+  },
+  {
+   "n": 48,
+   "vid": "FZZjG4G3Its",
+   "title": "خطب منبرية： سنة الابتلاء｜ الشيخ العلامة مولود السريري",
+   "file": "048_FZZjG4G3Its.txt",
+   "chars": 10587,
+   "dur_s": 1491,
+   "aligned": true
+  },
+  {
+   "n": 49,
+   "vid": "ZQo8UTITGKA",
+   "title": "خطب منبرية： الإيمان وقوته الباطنية ｜ الشيخ العلامة مولود السريري",
+   "file": "049_ZQo8UTITGKA.txt",
+   "chars": 12086,
+   "dur_s": 1696,
+   "aligned": true
+  },
+  {
+   "n": 50,
+   "vid": "x4lC6wmUx6s",
+   "title": "خطب منبرية： الشدائد منح ربانية عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
+   "file": "050_x4lC6wmUx6s.txt",
+   "chars": 11147,
+   "dur_s": 1585,
+   "aligned": true
+  },
+  {
+   "n": 51,
+   "vid": "1R45ERYqQOY",
+   "title": "خطب منبرية： تقديس اسم الله ｜ الشيخ العلامة مولود السريري",
+   "file": "051_1R45ERYqQOY.txt",
+   "chars": 11332,
+   "dur_s": 1509,
+   "aligned": true
+  },
+  {
+   "n": 52,
+   "vid": "1oY5ScWiGjU",
+   "title": "خطب منبرية： صدق الشعور عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
+   "file": "052_1oY5ScWiGjU.txt",
+   "chars": 12178,
+   "dur_s": 1682,
+   "aligned": true
+  },
+  {
+   "n": 53,
+   "vid": "no35dBlFG0s",
+   "title": "خطب منبرية： تأثير الأفعال على الباطن ｜ الشيخ العلامة مولود السريري",
+   "file": "053_no35dBlFG0s.txt",
+   "chars": 7203,
+   "dur_s": 1051,
+   "aligned": true
+  },
+  {
+   "n": 54,
+   "vid": "kHKg-7RNAjY",
+   "title": "خطب منبرية： فقه الاستنجاء ـ بدع عيد الأضحى ｜ الشيخ العلامة مولود السريري",
+   "file": "054_kHKg-7RNAjY.txt",
+   "chars": 9047,
+   "dur_s": 1364,
+   "aligned": true
+  },
+  {
+   "n": 55,
+   "vid": "c22FV_UzEtw",
+   "title": "خطب منبرية： تأثير الوهم على سلوك الفرد والمجتمع ｜ الشيخ العلامة مولود السريري",
+   "file": "055_c22FV_UzEtw.txt",
+   "chars": 9237,
+   "dur_s": 1268,
+   "aligned": true
+  },
+  {
+   "n": 56,
+   "vid": "i6afUtsKchA",
+   "title": "خطب منبرية： ثمرات الإيمان ｜ الشيخ العلامة مولود السريري",
+   "file": "056_i6afUtsKchA.txt",
+   "chars": 8536,
+   "dur_s": 1169,
+   "aligned": true
+  },
+  {
+   "n": 57,
+   "vid": "SY4TAP_Y3Ek",
+   "title": "خطب منبرية： أسباب اليأس والإحباط عند الشباب ｜ الشيخ العلامة مولود السريري",
+   "file": "057_SY4TAP_Y3Ek.txt",
+   "chars": 11758,
+   "dur_s": 1606,
+   "aligned": true
+  },
+  {
+   "n": 58,
+   "vid": "16F1vlnpKVE",
+   "title": "خطب منبرية： الحياة الطيبة ｜ الشيخ العلامة مولود السريري",
+   "file": "058_16F1vlnpKVE.txt",
+   "chars": 9972,
+   "dur_s": 1449,
+   "aligned": true
+  },
+  {
+   "n": 59,
+   "vid": "Ab0nXGWC2bc",
+   "title": "خطب منبرية： سبل الاستقامة ｜ الشيخ العلامة مولود السريري",
+   "file": "059_Ab0nXGWC2bc.txt",
+   "chars": 8615,
+   "dur_s": 1153,
+   "aligned": true
+  },
+  {
+   "n": 60,
+   "vid": "2BW70lk5RkY",
+   "title": "خطب منبرية： قانون رفع الظلم في الإسلام ｜ الشيخ العلامة مولود السريري",
+   "file": "060_2BW70lk5RkY.txt",
+   "chars": 9135,
+   "dur_s": 1315,
+   "aligned": true
+  },
+  {
+   "n": 61,
+   "vid": "jheAllU6UEA",
+   "title": "خطب منبرية： أخطاء المصلين + خطورة السحر ｜ الشيخ العلامة مولود السريري",
+   "file": "061_jheAllU6UEA.txt",
+   "chars": 10223,
+   "dur_s": 1376,
+   "aligned": true
+  },
+  {
+   "n": 62,
+   "vid": "yTD9tB63LLU",
+   "title": "خطب منبرية： الفرقان بين أولياء الرحمان وأولياء الشيطان ｜ الشيخ العلامة مولود ا",
+   "file": "062_yTD9tB63LLU.txt",
+   "chars": 9468,
+   "dur_s": 1316,
+   "aligned": true
+  },
+  {
+   "n": 63,
+   "vid": "ASJXhnW8P8E",
+   "title": "خطب منبرية： خطورة الشرك وتاثير الإخلاص على الوجود ｜ الشيخ العلامة مولود السريري",
+   "file": "063_ASJXhnW8P8E.txt",
+   "chars": 10025,
+   "dur_s": 1546,
+   "aligned": true
+  },
+  {
+   "n": 64,
+   "vid": "WMYz1IeFUb0",
+   "title": "خطب منبرية： صياغة الذوق السليم و الذوق الفاسد ｜ الشيخ العلامة مولود السريري",
+   "file": "064_WMYz1IeFUb0.txt",
+   "chars": 11215,
+   "dur_s": 1599,
+   "aligned": true
+  },
+  {
+   "n": 65,
+   "vid": "SC7VNWpC5Vs",
+   "title": "خطب منبرية： حسن الظن بالخلق ｜ الشيخ العلامة مولود السريري",
+   "file": "065_SC7VNWpC5Vs.txt",
+   "chars": 10848,
+   "dur_s": 1557,
+   "aligned": true
+  },
+  {
+   "n": 66,
+   "vid": "VmfWEzK1c1c",
+   "title": "خطب منبرية： سبب تغير حال المؤمن｜ الشيخ العلامة مولود السريري",
+   "file": "066_VmfWEzK1c1c.txt",
+   "chars": 10040,
+   "dur_s": 1377,
+   "aligned": true
+  },
+  {
+   "n": 67,
+   "vid": "4d9747mZ6BA",
+   "title": "خطب منبرية： النفس محل التغيير في الإنسان ｜ الشيخ العلامة مولود السريري",
+   "file": "067_4d9747mZ6BA.txt",
+   "chars": 9437,
+   "dur_s": 1307,
+   "aligned": true
+  },
+  {
+   "n": 68,
+   "vid": "aAH19UCzi5E",
+   "title": "خطب منبرية： فروق بين صفات ظاهرها التماثل ｜ الشيخ العلامة مولود السريري",
+   "file": "068_aAH19UCzi5E.txt",
+   "chars": 10510,
+   "dur_s": 1457,
+   "aligned": true
+  },
+  {
+   "n": 69,
+   "vid": "Und0QoV5Nso",
+   "title": "خطب منبرية： حلاوة الطاعة عند أهل الإيمان ｜ الشيخ العلامة مولود السريري",
+   "file": "069_Und0QoV5Nso.txt",
+   "chars": 8301,
+   "dur_s": 1119,
+   "aligned": true
+  },
+  {
+   "n": 70,
+   "vid": "TytBWGeJIbA",
+   "title": "خطب منبرية： خطورة الشرك المتشعب في الأعراف ｜ الشيخ العلامة مولود السريري",
+   "file": "070_TytBWGeJIbA.txt",
+   "chars": 10381,
+   "dur_s": 1453,
+   "aligned": true
+  },
+  {
+   "n": 71,
+   "vid": "YcS8Ic-HoKE",
+   "title": "خطب منبرية： مكانة المرأة في الإسلام ｜ الشيخ العلامة مولود السريري",
+   "file": "071_YcS8Ic-HoKE.txt",
+   "chars": 11145,
+   "dur_s": 1661,
+   "aligned": true
+  },
+  {
+   "n": 72,
+   "vid": "ywJUiYhcCA4",
+   "title": "خطب منبرية： بدع رمضان ｜ الشيخ العلامة مولود السريري",
+   "file": "072_ywJUiYhcCA4.txt",
+   "chars": 8702,
+   "dur_s": 1165,
+   "aligned": true
+  },
+  {
+   "n": 73,
+   "vid": "BCF9ve6IVMA",
+   "title": "خطب منبرية： أثر التربية الغربية في إفساد الأسر ｜ الشيخ العلامة مولود السريري",
+   "file": "073_BCF9ve6IVMA.txt",
+   "chars": 9117,
+   "dur_s": 1345,
+   "aligned": true
+  },
+  {
+   "n": 74,
+   "vid": "DacE5ngh72w",
+   "title": "خطب منبرية： مراقبة النفس من آفة اللسان ｜ الشيخ العلامة مولود السريري",
+   "file": "074_DacE5ngh72w.txt",
+   "chars": 8559,
+   "dur_s": 1209,
+   "aligned": true
+  },
+  {
+   "n": 75,
+   "vid": "Yi0AkawykHU",
+   "title": "خطب منبرية： تغير الأحوال ｜ الشيخ العلامة مولود السريري",
+   "file": "075_Yi0AkawykHU.txt",
+   "chars": 7823,
+   "dur_s": 1163,
+   "aligned": true
+  },
+  {
+   "n": 76,
+   "vid": "A3sYm3LR4a0",
+   "title": "خطب منبرية： حقوق وواجبات شرعية ｜ الشيخ العلامة مولود السريري",
+   "file": "076_A3sYm3LR4a0.txt",
+   "chars": 14184,
+   "dur_s": 1834,
+   "aligned": true
+  },
+  {
+   "n": 77,
+   "vid": "_0aYE6DRCfc",
+   "title": "خطب منبرية： قبح الغدر ｜ الشيخ العلامة مولود السريري",
+   "file": "077__0aYE6DRCfc.txt",
+   "chars": 8565,
+   "dur_s": 1152,
+   "aligned": true
+  },
+  {
+   "n": 78,
+   "vid": "fmlSLO6r3a8",
+   "title": "خطب منبرية： الدين النصيحة ｜ الشيخ العلامة مولود السريري",
+   "file": "078_fmlSLO6r3a8.txt",
+   "chars": 10852,
+   "dur_s": 1442,
+   "aligned": true
+  },
+  {
+   "n": 79,
+   "vid": "INyN6DCvhpE",
+   "title": "خطب منبرية： اتق الله حيثما كنت ｜ الشيخ العلامة مولود السريري",
+   "file": "079_INyN6DCvhpE.txt",
+   "chars": 8221,
+   "dur_s": 1202,
+   "aligned": true
+  },
+  {
+   "n": 80,
+   "vid": "YP_NSEo15Lk",
+   "title": "خطب منبرية： حال الإنسان وتأثر الوجود ｜ الشيخ العلامة مولود السريري",
+   "file": "080_YP_NSEo15Lk.txt",
+   "chars": 9878,
+   "dur_s": 1349,
+   "aligned": true
+  },
+  {
+   "n": 81,
+   "vid": "7O4Mtq7eFIY",
+   "title": "خطب منبرية： تأثير الذكر على الحياة ｜ الشيخ العلامة مولود السريري",
+   "file": "081_7O4Mtq7eFIY.txt",
+   "chars": 11141,
+   "dur_s": 1485,
+   "aligned": true
+  },
+  {
+   "n": 82,
+   "vid": "1ZI-2A1Hhqg",
+   "title": "خطب منبرية ： ＂ العبرة بالباطن ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "082_1ZI-2A1Hhqg.txt",
+   "chars": 7602,
+   "dur_s": 1108,
+   "aligned": true
+  },
+  {
+   "n": 83,
+   "vid": "hWBm5kdBRFY",
+   "title": "خطب منبرية ： ＂ حقوق المسجد ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "083_hWBm5kdBRFY.txt",
+   "chars": 8753,
+   "dur_s": 1290,
+   "aligned": true
+  },
+  {
+   "n": 84,
+   "vid": "JJGV1J8elmY",
+   "title": "خطب منبرية ： ＂ صفات المؤمنين ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "084_JJGV1J8elmY.txt",
+   "chars": 8514,
+   "dur_s": 1194,
+   "aligned": true
+  },
+  {
+   "n": 85,
+   "vid": "F0N0JdjF9-E",
+   "title": "خطب منبرية ： ＂ الوفاء بالعهد ＂ ⧸ الشيخ العلامة مولود السريري",
+   "file": "085_F0N0JdjF9-E.txt",
+   "chars": 7897,
+   "dur_s": 1174,
+   "aligned": true
+  },
+  {
+   "n": 86,
+   "vid": "qf5CqFCQzrQ",
+   "title": "خطب منبرية : \"فتنة لقمة العيش و الشرف \" / الشيخ العلامة مولود السريري",
+   "file": "086_qf5CqFCQzrQ.txt",
+   "chars": 9012,
+   "dur_s": 1287,
+   "aligned": true
+  },
+  {
+   "n": 87,
+   "vid": "bWYH-pQSZLc",
+   "title": "خطب منبرية : \"منهج الرسول في التربية والتغيير\" / الشيخ العلامة مولود السريري",
+   "file": "087_bWYH-pQSZLc.txt",
+   "chars": 11323,
+   "dur_s": 1546,
+   "aligned": true
+  },
+  {
+   "n": 88,
+   "vid": "x2-0ck2q6Xo",
+   "title": "خطب منبرية : \"سبب مسخ القلوب\" / الشيخ العلامة مولود السريري",
+   "file": "088_x2-0ck2q6Xo.txt",
+   "chars": 11379,
+   "dur_s": 1426,
+   "aligned": true
+  },
+  {
+   "n": 89,
+   "vid": "5iJ6xf4C4mU",
+   "title": "خطب منبرية : \"داء الكبر\" / الشيخ العلامة مولود السريري",
+   "file": "089_5iJ6xf4C4mU.txt",
+   "chars": 11193,
+   "dur_s": 1462,
+   "aligned": true
+  },
+  {
+   "n": 90,
+   "vid": "WDYAX-mzErQ",
+   "title": "خطب منبرية : خطبة مميزة \"بعض ما خص به المؤمن\" / الشيخ العلامة مولود السريري",
+   "file": "090_WDYAX-mzErQ.txt",
+   "chars": 14233,
+   "dur_s": 1839,
+   "aligned": true
+  },
+  {
+   "n": 91,
+   "vid": "bixCWvvALYA",
+   "title": "خطب منبرية : خطبة مميزة \"بعض ما خص به المؤمن تتمة\" / الشيخ العلامة مولود السريري",
+   "file": "091_bixCWvvALYA.txt",
+   "chars": 15755,
+   "dur_s": 1949,
+   "aligned": true
+  },
+  {
+   "n": 92,
+   "vid": "fGcXWhxNt8M",
+   "title": "خطب منبرية : خطبة مميزة \"بركة الإسلام\" / الشيخ العلامة مولود السريري",
+   "file": "092_fGcXWhxNt8M.txt",
+   "chars": 10302,
+   "dur_s": 1283,
+   "aligned": true
+  },
+  {
+   "n": 93,
+   "vid": "js6hZoGljqY",
+   "title": "خطب منبرية : \"  ظاهرة التجارة بالأخلاق \"  / الشيخ العلامة مولود السريري",
+   "file": "093_js6hZoGljqY.txt",
+   "chars": 11744,
+   "dur_s": 1595,
+   "aligned": true
+  },
+  {
+   "n": 94,
+   "vid": "j6VFWSHbREU",
+   "title": "خطب منبرية : \" فتنة الدعاء \" / الشيخ العلامة مولود السريري",
+   "file": "094_j6VFWSHbREU.txt",
+   "chars": 12745,
+   "dur_s": 1899,
+   "aligned": true
+  },
+  {
+   "n": 95,
+   "vid": "XqLJNq8SUtM",
+   "title": "خطب منبرية : \"ما به يكون المسلم سيئا \" / الشيخ العلامة مولود السريري",
+   "file": "095_XqLJNq8SUtM.txt",
+   "chars": 13226,
+   "dur_s": 1711,
+   "aligned": true
+  },
+  {
+   "n": 96,
+   "vid": "IlTd69Pj3xE",
+   "title": "خطب منبرية : خطبة مميزة \"حواس أخرى للمؤمن\" / الشيخ العلامة مولود السريري",
+   "file": "096_IlTd69Pj3xE.txt",
+   "chars": 9086,
+   "dur_s": 1249,
+   "aligned": true
+  },
+  {
+   "n": 97,
+   "vid": "vglRIlZLLC0",
+   "title": "خطب منبرية :  \"استفزاز الشيطان لابن ادم\" / الشيخ العلامة مولود السريري",
+   "file": "097_vglRIlZLLC0.txt",
+   "chars": 15298,
+   "dur_s": 1933,
+   "aligned": true
+  },
+  {
+   "n": 98,
+   "vid": "JvcuUtI_5Ls",
+   "title": "خطب منبرية : \"استحوذ عليهم الشيطان\" / الشيخ العلامة مولود السريري",
+   "file": "098_JvcuUtI_5Ls.txt",
+   "chars": 12228,
+   "dur_s": 1627,
+   "aligned": true
+  },
+  {
+   "n": 99,
+   "vid": "d224HamPwdE",
+   "title": "خطب منبرية : \"الحي و الميت شرعا \" / الشيخ العلامة مولود السريري",
+   "file": "099_d224HamPwdE.txt",
+   "chars": 10294,
+   "dur_s": 1465,
+   "aligned": true
+  },
+  {
+   "n": 100,
+   "vid": "IXpCCl8sDpk",
+   "title": "خطب منبرية : \"حقيقة الصوم \" / الشيخ العلامة مولود السريري",
+   "file": "100_IXpCCl8sDpk.txt",
+   "chars": 11136,
+   "dur_s": 1592,
+   "aligned": false
+  },
+  {
+   "n": 101,
+   "vid": "ThMDSV1aUvk",
+   "title": "خطب منبرية : \"فضل الإصلاح بين الناس \" / الشيخ العلامة مولود السريري",
+   "file": "101_ThMDSV1aUvk.txt",
+   "chars": 14491,
+   "dur_s": 1905,
+   "aligned": true
+  },
+  {
+   "n": 102,
+   "vid": "jpykKliQtao",
+   "title": "خطب منبرية : \"وقفة مع دعاء يا مقلب القلوب ثبت قلبي على دينك \" / الشيخ العلامة مولود السريري",
+   "file": "102_jpykKliQtao.txt",
+   "chars": 9650,
+   "dur_s": 1316,
+   "aligned": true
+  },
+  {
+   "n": 103,
+   "vid": "AlhYO1xD-X0",
+   "title": "خطب منبرية : \"الزمان كشاف \" / الشيخ العلامة مولود السريري",
+   "file": "103_AlhYO1xD-X0.txt",
+   "chars": 11738,
+   "dur_s": 1629,
+   "aligned": true
+  },
+  {
+   "n": 104,
+   "vid": "mI4HstINW1A",
+   "title": "خطب منبرية : \"نعمة الابتلاء \" / الشيخ العلامة مولود السريري",
+   "file": "104_mI4HstINW1A.txt",
+   "chars": 12432,
+   "dur_s": 1635,
+   "aligned": true
+  },
+  {
+   "n": 105,
+   "vid": "0feJNOv3qDQ",
+   "title": "خطب منبرية : \"كما تدين تدان \" / الشيخ العلامة مولود السريري",
+   "file": "105_0feJNOv3qDQ.txt",
+   "chars": 16604,
+   "dur_s": 2008,
+   "aligned": true
+  },
+  {
+   "n": 106,
+   "vid": "4DZyeaenfaQ",
+   "title": "خطب منبرية : \"حدود يجب أن تحفظ \" / الشيخ العلامة مولود السريري",
+   "file": "106_4DZyeaenfaQ.txt",
+   "chars": 13074,
+   "dur_s": 1613,
+   "aligned": true
+  },
+  {
+   "n": 107,
+   "vid": "lmQNLM9ENis",
+   "title": "خطب منبرية : \"من أكبر أنواع الظلم \" / الشيخ العلامة مولود السريري",
+   "file": "107_lmQNLM9ENis.txt",
+   "chars": 14070,
+   "dur_s": 1875,
+   "aligned": true
+  },
+  {
+   "n": 108,
+   "vid": "qQYLLsNM99s",
+   "title": "خطب منبرية : \"أدم قرع الباب \" / الشيخ العلامة مولود السريري",
+   "file": "108_qQYLLsNM99s.txt",
+   "chars": 11953,
+   "dur_s": 1604,
+   "aligned": true
+  },
+  {
+   "n": 109,
+   "vid": "sCVZtTrblzo",
+   "title": "خطب منبرية : \"بعض أحكام الأضحية \" / الشيخ العلامة مولود السريري",
+   "file": "109_sCVZtTrblzo.txt",
+   "chars": 10606,
+   "dur_s": 1410,
+   "aligned": false
+  },
+  {
+   "n": 110,
+   "vid": "nhtKVMDpCfU",
+   "title": "خطب منبرية ; ذنوب لاتكفرها الأعمال الصالحة الشيخ العلامة مولود السريري",
+   "file": "110_nhtKVMDpCfU.txt",
+   "chars": 11783,
+   "dur_s": 1629,
+   "aligned": true
+  },
+  {
+   "n": 111,
+   "vid": "c4GbEEuWQFg",
+   "title": "خطب منبرية(مميزة) : \"أثر الأعمال الصالحة و السيئة \" / الشيخ العلامة مولود السريري",
+   "file": "111_c4GbEEuWQFg.txt",
+   "chars": 11862,
+   "dur_s": 1508,
+   "aligned": true
+  },
+  {
+   "n": 112,
+   "vid": "zy16l0EevHk",
+   "title": "خطب منبرية(مميزة) : \"الطرق المؤدية الى تغيير الأحوال \" / الشيخ العلامة مولود السريري",
+   "file": "112_zy16l0EevHk.txt",
+   "chars": 11497,
+   "dur_s": 1443,
+   "aligned": true
+  },
+  {
+   "n": 113,
+   "vid": "06Tx9-m6990",
+   "title": "خطب منبرية(مميزة) : \"المسلم يثبت و لا ينهزم \" / الشيخ العلامة مولود السريري",
+   "file": "113_06Tx9-m6990.txt",
+   "chars": 10446,
+   "dur_s": 1390,
+   "aligned": true
+  },
+  {
+   "n": 114,
+   "vid": "IPI3JbdeQW8",
+   "title": "خطب منبرية(مميزة) : \"حقيقة الامانة \" / الشيخ العلامة مولود السريري",
+   "file": "114_IPI3JbdeQW8.txt",
+   "chars": 11480,
+   "dur_s": 1389,
+   "aligned": true
+  },
+  {
+   "n": 115,
+   "vid": "4UL0O4dIB4w",
+   "title": "خطب منبرية(مميزة) : \"السعي الى إماتة الرحمة \" / الشيخ العلامة مولود السريري",
+   "file": "115_4UL0O4dIB4w.txt",
+   "chars": 11996,
+   "dur_s": 1502,
+   "aligned": true
+  },
+  {
+   "n": 116,
+   "vid": "SEcOlfWNc3Q",
+   "title": "خطب منبرية(مميزة) : \" الثبات عند المحن \" / الشيخ العلامة مولود السريري",
+   "file": "116_SEcOlfWNc3Q.txt",
+   "chars": 9338,
+   "dur_s": 1208,
+   "aligned": true
+  },
+  {
+   "n": 117,
+   "vid": "psHeqjjNssI",
+   "title": "خطب منبرية(مميزة) : \" إنما المومنون إخوة \" / الشيخ العلامة مولود السريري",
+   "file": "117_psHeqjjNssI.txt",
+   "chars": 12380,
+   "dur_s": 1526,
+   "aligned": true
+  },
+  {
+   "n": 118,
+   "vid": "o_EYjPfLVXg",
+   "title": "خطب منبرية(مميزة) :  \" الصراع على امتلاك القلوب \"  | الشيخ العلامة مولود السريري",
+   "file": "118_o_EYjPfLVXg.txt",
+   "chars": 13675,
+   "dur_s": 1794,
+   "aligned": true
+  },
+  {
+   "n": 119,
+   "vid": "uJKNPOjkCf4",
+   "title": "خطب منبرية : \" مفاسد الجهل بأحكام الشرع  \" / الشيخ العلامة مولود السريري",
+   "file": "119_uJKNPOjkCf4.txt",
+   "chars": 14469,
+   "dur_s": 1888,
+   "aligned": true
+  },
+  {
+   "n": 120,
+   "vid": "Fz_2rOVNlUs",
+   "title": "خطب منبرية : \" الحرمان من النعم \" / الشيخ العلامة مولود السريري",
+   "file": "120_Fz_2rOVNlUs.txt",
+   "chars": 12643,
+   "dur_s": 1637,
+   "aligned": true
+  },
+  {
+   "n": 121,
+   "vid": "FvF4ufmKBxE",
+   "title": "خطب منبرية : \" المؤمن لا ييأس \" / الشيخ العلامة مولود السريري",
+   "file": "121_FvF4ufmKBxE.txt",
+   "chars": 14445,
+   "dur_s": 1917,
+   "aligned": true
+  },
+  {
+   "n": 122,
+   "vid": "WojjB-TLrIA",
+   "title": "خطب منبرية : \" أوهام وقع فيها كثير من الناس \" / الشيخ العلامة مولود السريري",
+   "file": "122_WojjB-TLrIA.txt",
+   "chars": 11843,
+   "dur_s": 1566,
+   "aligned": true
+  },
+  {
+   "n": 123,
+   "vid": "qFTWwgpfYXQ",
+   "title": "خطب منبرية : \" الزمان يتقلب \" / الشيخ العلامة مولود السريري",
+   "file": "123_qFTWwgpfYXQ.txt",
+   "chars": 14686,
+   "dur_s": 1809,
+   "aligned": true
+  },
+  {
+   "n": 124,
+   "vid": "WLfKVzN0Dbs",
+   "title": "خطب منبرية (مميزة) : \" خطر الغرور \" | الشيخ العلامة مولود السريري",
+   "file": "124_WLfKVzN0Dbs.txt",
+   "chars": 16030,
+   "dur_s": 1938,
+   "aligned": true
+  },
+  {
+   "n": 125,
+   "vid": "K_ugvIEzatI",
+   "title": "خطب منبرية  : \" سنن الله لا تتغير \" | الشيخ العلامة مولود السريري",
+   "file": "125_K_ugvIEzatI.txt",
+   "chars": 14956,
+   "dur_s": 1936,
+   "aligned": true
+  },
+  {
+   "n": 126,
+   "vid": "gcLs6IeQmGc",
+   "title": "خطب منبرية : \" و لا تكتمو الشهادة  \" | الشيخ العلامة مولود السريري",
+   "file": "126_gcLs6IeQmGc.txt",
+   "chars": 11306,
+   "dur_s": 1390,
+   "aligned": true
+  },
+  {
+   "n": 127,
+   "vid": "oU8lQ_EZDbk",
+   "title": "خطب منبرية : \" بعض ثمرات الإسلام \" | الشيخ العلامة مولود السريري",
+   "file": "127_oU8lQ_EZDbk.txt",
+   "chars": 11016,
+   "dur_s": 1546,
+   "aligned": true
+  },
+  {
+   "n": 128,
+   "vid": "GVf7FYg1mX4",
+   "title": "خطب منبرية : \" عاقبة السخرية والاستهزاء \" | الشيخ العلامة مولود السريري",
+   "file": "128_GVf7FYg1mX4.txt",
+   "chars": 17917,
+   "dur_s": 2136,
+   "aligned": true
+  },
+  {
+   "n": 131,
+   "vid": "RFI3r3rh4_I",
+   "title": "خطب منبرية : \" وقفة مع حديث  إن الله تعالى فرض فرائض فلا تضيّعوها \" | الشيخ العلامة مولود السريري",
+   "file": "131_RFI3r3rh4_I.txt",
+   "chars": 13158,
+   "dur_s": 1686,
+   "aligned": true
+  },
+  {
+   "n": 132,
+   "vid": "lCmm-CFvEFY",
+   "title": "خطب منبرية : \"  تكريم الله للإنسان \" | الشيخ العلامة مولود السريري",
+   "file": "132_lCmm-CFvEFY.txt",
+   "chars": 14088,
+   "dur_s": 1918,
+   "aligned": true
+  },
+  {
+   "n": 133,
+   "vid": "1Hvje81cPms",
+   "title": "خطب منبرية : \" صلو أرحامكم \" | الشيخ العلامة مولود السريري",
+   "file": "133_1Hvje81cPms.txt",
+   "chars": 12882,
+   "dur_s": 1790,
+   "aligned": true
+  },
+  {
+   "n": 134,
+   "vid": "nMoGneMgMyE",
+   "title": "خطب منبرية (مميزة) : \" أحوال الانسان إنما تعرف بالقرآن \" | الشيخ العلامة مولود السريري",
+   "file": "134_nMoGneMgMyE.txt",
+   "chars": 12486,
+   "dur_s": 1487,
+   "aligned": true
+  },
+  {
+   "n": 135,
+   "vid": "5X3xskyVNxQ",
+   "title": "خطب منبرية (مميزة) : \" سبل تثبيت الايمان \" | الشيخ العلامة مولود السريري",
+   "file": "135_5X3xskyVNxQ.txt",
+   "chars": 15103,
+   "dur_s": 1721,
+   "aligned": true
+  },
+  {
+   "n": 136,
+   "vid": "fQlyIaqcazw",
+   "title": "خطب منبرية (مميزة) : \" ظلم البيوت \" | الشيخ العلامة مولود السريري",
+   "file": "136_fQlyIaqcazw.txt",
+   "chars": 12696,
+   "dur_s": 1469,
+   "aligned": true
+  },
+  {
+   "n": 137,
+   "vid": "158LMbBbCXs",
+   "title": "خطب منبرية (مميزة) : \" ما فرطنا في الكتاب من شيء \"  | الشيخ العلامة مولود السريري",
+   "file": "137_158LMbBbCXs.txt",
+   "chars": 14825,
+   "dur_s": 1959,
+   "aligned": true
+  },
+  {
+   "n": 138,
+   "vid": "ToQNxA9VWrY",
+   "title": "خطب منبرية : \" لا تكن ساذجا \"  | الشيخ العلامة مولود السريري",
+   "file": "138_ToQNxA9VWrY.txt",
+   "chars": 18131,
+   "dur_s": 2034,
+   "aligned": true
+  },
+  {
+   "n": 139,
+   "vid": "msBJxzwcqtU",
+   "title": "خطب منبرية : \"  زمان الغش \"  | الشيخ العلامة مولود السريري",
+   "file": "139_msBJxzwcqtU.txt",
+   "chars": 14691,
+   "dur_s": 1812,
+   "aligned": true
+  },
+  {
+   "n": 140,
+   "vid": "DvtxdFtk6RE",
+   "title": "خطب منبرية \" تنبيهات مهمة للمسلمين  \"  | الشيخ العلامة مولود السريري",
+   "file": "140_DvtxdFtk6RE.txt",
+   "chars": 9571,
+   "dur_s": 1297,
+   "aligned": true
+  }
+ ]
 }

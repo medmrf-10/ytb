@@ -102,17 +102,17 @@
   },
   {
    "aligned": 1,
-   "aligned_pct": "100.0%",
+   "aligned_pct": "25.0%",
    "category": "أصول الفقه ومقاصد الشريعة",
-   "coverage": 0.1667,
-   "coverage_pct": "16.7%",
+   "coverage": 0.6667,
+   "coverage_pct": "66.7%",
    "declared_total": 6,
    "dir": "s017/",
-   "dur": 2683,
+   "dur": 9414,
    "key": "s017",
    "series_id": "sariri__s017",
    "title": "سلسلة معالم النظر في الأدلة الشرعية (6 دروس)",
-   "transcribed": 1
+   "transcribed": 4
   },
   {
    "aligned": 3,
@@ -242,25 +242,25 @@
   },
   {
    "aligned": 136,
-   "aligned_pct": "100.0%",
+   "aligned_pct": "98.6%",
    "category": "الخطب والوعظ",
-   "coverage": 0.68,
-   "coverage_pct": "68.0%",
+   "coverage": 0.69,
+   "coverage_pct": "69.0%",
    "declared_total": 200,
    "dir": "s043/",
-   "dur": 211721,
+   "dur": 214733,
    "key": "s043",
    "series_id": "sariri__s043",
    "title": "خطب منبرية وخطب الجمعة",
-   "transcribed": 136
+   "transcribed": 138
   }
  ],
  "slug": "mouloud-sariri",
  "totals": {
   "series": 18,
-  "lessons": 1743,
+  "lessons": 1748,
   "aligned": 1384,
-  "chars": 51636521
+  "chars": 51710618
  },
  "v": 2
 }
