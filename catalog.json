@@ -5468,62 +5468,8 @@
   },
   {
    "aligned": 0,
-   "chars": 1283569,
-   "lessons": 89,
-   "name": "فاضل سليمان",
-   "path": "fadhel-sulaiman/",
-   "photo": "_meta/img/fadhel-sulaiman.jpg",
-   "series": 3,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 14,
-     "dir": "fadel-dawra/",
-     "dur": 9089,
-     "key": "fadel-dawra",
-     "series_id": "fadhel-sulaiman__fadel-dawra",
-     "title": "دورة مفاتح التدبر",
-     "transcribed": 14
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 28,
-     "dir": "fadel-farsh/",
-     "dur": 23164,
-     "key": "fadel-farsh",
-     "series_id": "fadhel-sulaiman__fadel-farsh",
-     "title": "تدبر فرش القراءات",
-     "transcribed": 28
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 47,
-     "dir": "fadel-juz30/",
-     "dur": 62831,
-     "key": "fadel-juz30",
-     "series_id": "fadhel-sulaiman__fadel-juz30",
-     "title": "تدبر سور الجزء الثلاثين",
-     "transcribed": 47
-    }
-   ],
-   "slug": "fadhel-sulaiman"
-  },
-  {
-   "aligned": 0,
-   "chars": 3712000,
-   "lessons": 88,
+   "chars": 3854583,
+   "lessons": 92,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5561,15 +5507,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.64,
-     "coverage_pct": "64.0%",
+     "coverage": 0.72,
+     "coverage_pct": "72.0%",
      "declared_total": 50,
      "dir": "s003/",
-     "dur": 116355,
+     "dur": 130911,
      "key": "s003",
      "series_id": "foda__s003",
      "title": "شرح السنوسية الصغرى (أم البراهين للإمام السنوسي — 50 درساً)",
-     "transcribed": 32
+     "transcribed": 36
     },
     {
      "aligned": 0,
@@ -5867,6 +5813,60 @@
     }
    ],
    "slug": "said-foda"
+  },
+  {
+   "aligned": 0,
+   "chars": 1283569,
+   "lessons": 89,
+   "name": "فاضل سليمان",
+   "path": "fadhel-sulaiman/",
+   "photo": "_meta/img/fadhel-sulaiman.jpg",
+   "series": 3,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 14,
+     "dir": "fadel-dawra/",
+     "dur": 9089,
+     "key": "fadel-dawra",
+     "series_id": "fadhel-sulaiman__fadel-dawra",
+     "title": "دورة مفاتح التدبر",
+     "transcribed": 14
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 28,
+     "dir": "fadel-farsh/",
+     "dur": 23164,
+     "key": "fadel-farsh",
+     "series_id": "fadhel-sulaiman__fadel-farsh",
+     "title": "تدبر فرش القراءات",
+     "transcribed": 28
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 47,
+     "dir": "fadel-juz30/",
+     "dur": 62831,
+     "key": "fadel-juz30",
+     "series_id": "fadhel-sulaiman__fadel-juz30",
+     "title": "تدبر سور الجزء الثلاثين",
+     "transcribed": 47
+    }
+   ],
+   "slug": "fadhel-sulaiman"
   },
   {
    "aligned": 0,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9160,
+  "lessons": 9164,
   "aligned": 6258,
-  "chars": 227399001
+  "chars": 227541584
  },
  "v": 2
 }
