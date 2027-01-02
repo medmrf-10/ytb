@@ -5992,34 +5992,8 @@
   },
   {
    "aligned": 0,
-   "chars": 2475223,
-   "lessons": 38,
-   "name": "محمد عبد الواحد الحنبلي",
-   "path": "muhammad-abdelwahid-hanbali/",
-   "photo": "_meta/img/muhammad-abdelwahid-hanbali.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 38,
-     "dir": "abdelwahid-tawassul/",
-     "dur": 183346,
-     "key": "abdelwahid-tawassul",
-     "series_id": "muhammad-abdelwahid-hanbali__abdelwahid-tawassul",
-     "title": "التوسل والاستغاثة عند الحنابلة",
-     "transcribed": 38
-    }
-   ],
-   "slug": "muhammad-abdelwahid-hanbali"
-  },
-  {
-   "aligned": 0,
-   "chars": 1386016,
-   "lessons": 38,
+   "chars": 1422625,
+   "lessons": 39,
    "name": "محمد محمد أبو موسى",
    "path": "muhammad-abu-musa/",
    "photo": "",
@@ -6043,18 +6017,44 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.0763,
-     "coverage_pct": "7.6%",
+     "coverage": 0.0803,
+     "coverage_pct": "8.0%",
      "declared_total": 249,
      "dir": "s002/",
-     "dur": 87972,
+     "dur": 93274,
      "key": "s002",
      "series_id": "abumusa__s002",
      "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
-     "transcribed": 19
+     "transcribed": 20
     }
    ],
    "slug": "muhammad-abu-musa"
+  },
+  {
+   "aligned": 0,
+   "chars": 2475223,
+   "lessons": 38,
+   "name": "محمد عبد الواحد الحنبلي",
+   "path": "muhammad-abdelwahid-hanbali/",
+   "photo": "_meta/img/muhammad-abdelwahid-hanbali.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 38,
+     "dir": "abdelwahid-tawassul/",
+     "dur": 183346,
+     "key": "abdelwahid-tawassul",
+     "series_id": "muhammad-abdelwahid-hanbali__abdelwahid-tawassul",
+     "title": "التوسل والاستغاثة عند الحنابلة",
+     "transcribed": 38
+    }
+   ],
+   "slug": "muhammad-abdelwahid-hanbali"
   },
   {
    "aligned": 27,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9155,
+  "lessons": 9156,
   "aligned": 6258,
-  "chars": 227204341
+  "chars": 227240950
  },
  "v": 2
 }
