@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1384,
-   "chars": 52600573,
-   "lessons": 1780,
+   "chars": 52727451,
+   "lessons": 1784,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -97,15 +97,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "أصول الفقه ومقاصد الشريعة",
-     "coverage": 0.625,
-     "coverage_pct": "62.5%",
+     "coverage": 0.7917,
+     "coverage_pct": "79.2%",
      "declared_total": 24,
      "dir": "s014/",
-     "dur": 39421,
+     "dur": 51146,
      "key": "s014",
      "series_id": "sariri__s014",
      "title": "شرح كتاب إيصال السالك في أصول الإمام مالك لمحمد يحيى الولاتي (كاملاً — الدروس 1 – 24)",
-     "transcribed": 15
+     "transcribed": 19
     },
     {
      "aligned": 1,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8781,
+  "lessons": 8785,
   "aligned": 6258,
-  "chars": 217934883
+  "chars": 218061761
  },
  "v": 2
 }
