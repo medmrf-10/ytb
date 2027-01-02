@@ -5895,6 +5895,46 @@
    "slug": "saif-alasri"
   },
   {
+   "aligned": 0,
+   "chars": 1495459,
+   "lessons": 41,
+   "name": "محمد محمد أبو موسى",
+   "path": "muhammad-abu-musa/",
+   "photo": "",
+   "series": 2,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "البلاغة العربية وإعجاز القرآن",
+     "coverage": 0.2174,
+     "coverage_pct": "21.7%",
+     "declared_total": 92,
+     "dir": "s001/",
+     "dur": 100790,
+     "key": "s001",
+     "series_id": "abumusa__s001",
+     "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
+     "transcribed": 20
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "البلاغة العربية وإعجاز القرآن",
+     "coverage": 0.0843,
+     "coverage_pct": "8.4%",
+     "declared_total": 249,
+     "dir": "s002/",
+     "dur": 97128,
+     "key": "s002",
+     "series_id": "abumusa__s002",
+     "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
+     "transcribed": 21
+    }
+   ],
+   "slug": "muhammad-abu-musa"
+  },
+  {
    "aligned": 7,
    "chars": 384249,
    "lessons": 39,
@@ -5989,46 +6029,6 @@
     }
    ],
    "slug": "aboubakr-almashhour"
-  },
-  {
-   "aligned": 0,
-   "chars": 1422625,
-   "lessons": 39,
-   "name": "محمد محمد أبو موسى",
-   "path": "muhammad-abu-musa/",
-   "photo": "",
-   "series": 2,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.2065,
-     "coverage_pct": "20.6%",
-     "declared_total": 92,
-     "dir": "s001/",
-     "dur": 95264,
-     "key": "s001",
-     "series_id": "abumusa__s001",
-     "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
-     "transcribed": 19
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.0803,
-     "coverage_pct": "8.0%",
-     "declared_total": 249,
-     "dir": "s002/",
-     "dur": 93274,
-     "key": "s002",
-     "series_id": "abumusa__s002",
-     "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
-     "transcribed": 20
-    }
-   ],
-   "slug": "muhammad-abu-musa"
   },
   {
    "aligned": 0,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9158,
+  "lessons": 9160,
   "aligned": 6258,
-  "chars": 227326167
+  "chars": 227399001
  },
  "v": 2
 }
