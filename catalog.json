@@ -5776,48 +5776,8 @@
   },
   {
    "aligned": 0,
-   "chars": 357442,
-   "lessons": 9,
-   "name": "محمد محمد أبو موسى",
-   "path": "muhammad-abu-musa/",
-   "photo": "",
-   "series": 2,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.0652,
-     "coverage_pct": "6.5%",
-     "declared_total": 92,
-     "dir": "s001/",
-     "dur": 32504,
-     "key": "s001",
-     "series_id": "abumusa__s001",
-     "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
-     "transcribed": 6
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.012,
-     "coverage_pct": "1.2%",
-     "declared_total": 249,
-     "dir": "s002/",
-     "dur": 14182,
-     "key": "s002",
-     "series_id": "abumusa__s002",
-     "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
-     "transcribed": 3
-    }
-   ],
-   "slug": "muhammad-abu-musa"
-  },
-  {
-   "aligned": 0,
-   "chars": 470309,
-   "lessons": 9,
+   "chars": 570348,
+   "lessons": 11,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5827,15 +5787,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.1607,
-     "coverage_pct": "16.1%",
+     "coverage": 0.1964,
+     "coverage_pct": "19.6%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 45732,
+     "dur": 55976,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 9
+     "transcribed": 11
     },
     {
      "aligned": 0,
@@ -6164,6 +6124,46 @@
   },
   {
    "aligned": 0,
+   "chars": 357442,
+   "lessons": 9,
+   "name": "محمد محمد أبو موسى",
+   "path": "muhammad-abu-musa/",
+   "photo": "",
+   "series": 2,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "البلاغة العربية وإعجاز القرآن",
+     "coverage": 0.0652,
+     "coverage_pct": "6.5%",
+     "declared_total": 92,
+     "dir": "s001/",
+     "dur": 32504,
+     "key": "s001",
+     "series_id": "abumusa__s001",
+     "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
+     "transcribed": 6
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "البلاغة العربية وإعجاز القرآن",
+     "coverage": 0.012,
+     "coverage_pct": "1.2%",
+     "declared_total": 249,
+     "dir": "s002/",
+     "dur": 14182,
+     "key": "s002",
+     "series_id": "abumusa__s002",
+     "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
+     "transcribed": 3
+    }
+   ],
+   "slug": "muhammad-abu-musa"
+  },
+  {
+   "aligned": 0,
    "chars": 132251,
    "lessons": 6,
    "name": "bilal-aji",
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9049,
+  "lessons": 9051,
   "aligned": 6258,
-  "chars": 223019293
+  "chars": 223119332
  },
  "v": 2
 }
