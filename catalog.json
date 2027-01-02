@@ -6044,34 +6044,8 @@
   },
   {
    "aligned": 0,
-   "chars": 697911,
-   "lessons": 20,
-   "name": "أحمد عبد المنعم",
-   "path": "ahmed-abdelmonem/",
-   "photo": "_meta/img/ahmed-abdelmonem.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 20,
-     "dir": "abdelmonem-juz30/",
-     "dur": 51695,
-     "key": "abdelmonem-juz30",
-     "series_id": "ahmed-abdelmonem__abdelmonem-juz30",
-     "title": "تفسير جزء عمّ",
-     "transcribed": 20
-    }
-   ],
-   "slug": "ahmed-abdelmonem"
-  },
-  {
-   "aligned": 0,
-   "chars": 779934,
-   "lessons": 20,
+   "chars": 820652,
+   "lessons": 21,
    "name": "محمد محمد أبو موسى",
    "path": "muhammad-abu-musa/",
    "photo": "",
@@ -6095,18 +6069,44 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.0281,
-     "coverage_pct": "2.8%",
+     "coverage": 0.0321,
+     "coverage_pct": "3.2%",
      "declared_total": 249,
      "dir": "s002/",
-     "dur": 34197,
+     "dur": 39408,
      "key": "s002",
      "series_id": "abumusa__s002",
      "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
-     "transcribed": 7
+     "transcribed": 8
     }
    ],
    "slug": "muhammad-abu-musa"
+  },
+  {
+   "aligned": 0,
+   "chars": 697911,
+   "lessons": 20,
+   "name": "أحمد عبد المنعم",
+   "path": "ahmed-abdelmonem/",
+   "photo": "_meta/img/ahmed-abdelmonem.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 20,
+     "dir": "abdelmonem-juz30/",
+     "dur": 51695,
+     "key": "abdelmonem-juz30",
+     "series_id": "ahmed-abdelmonem__abdelmonem-juz30",
+     "title": "تفسير جزء عمّ",
+     "transcribed": 20
+    }
+   ],
+   "slug": "ahmed-abdelmonem"
   },
   {
    "aligned": 0,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9100,
+  "lessons": 9101,
   "aligned": 6258,
-  "chars": 225264610
+  "chars": 225305328
  },
  "v": 2
 }
