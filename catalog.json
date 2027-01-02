@@ -5522,34 +5522,8 @@
   },
   {
    "aligned": 0,
-   "chars": 1132274,
-   "lessons": 56,
-   "name": "سيف العصري",
-   "path": "saif-alasri/",
-   "photo": "_meta/img/saif-alasri.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 56,
-     "dir": "alasri-arbaa/",
-     "dur": 83873,
-     "key": "alasri-arbaa",
-     "series_id": "saif-alasri__alasri-arbaa",
-     "title": "لقاء الأربعاء",
-     "transcribed": 56
-    }
-   ],
-   "slug": "saif-alasri"
-  },
-  {
-   "aligned": 0,
-   "chars": 2540742,
-   "lessons": 55,
+   "chars": 2690095,
+   "lessons": 59,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5587,15 +5561,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.0,
-     "coverage_pct": "0.0%",
+     "coverage": 0.08,
+     "coverage_pct": "8.0%",
      "declared_total": 50,
      "dir": "s003/",
-     "dur": 0,
+     "dur": 15918,
      "key": "s003",
      "series_id": "foda__s003",
      "title": "شرح السنوسية الصغرى (أم البراهين للإمام السنوسي — 50 درساً)",
-     "transcribed": 0
+     "transcribed": 4
     },
     {
      "aligned": 0,
@@ -5893,6 +5867,32 @@
     }
    ],
    "slug": "said-foda"
+  },
+  {
+   "aligned": 0,
+   "chars": 1132274,
+   "lessons": 56,
+   "name": "سيف العصري",
+   "path": "saif-alasri/",
+   "photo": "_meta/img/saif-alasri.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 56,
+     "dir": "alasri-arbaa/",
+     "dur": 83873,
+     "key": "alasri-arbaa",
+     "series_id": "saif-alasri__alasri-arbaa",
+     "title": "لقاء الأربعاء",
+     "transcribed": 56
+    }
+   ],
+   "slug": "saif-alasri"
   },
   {
    "aligned": 7,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9113,
+  "lessons": 9117,
   "aligned": 6258,
-  "chars": 225734056
+  "chars": 225883409
  },
  "v": 2
 }

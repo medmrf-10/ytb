@@ -1,17 +1,54 @@
 {
-  "v": 2,
-  "sheikh": "said-foda",
-  "key": "s003",
-  "series_id": "foda__s003",
-  "title": "شرح السنوسية الصغرى (أم البراهين للإمام السنوسي — 50 درساً)",
-  "category": "العقيدة وعلم الكلام",
-  "declared_total": 50,
-  "transcribed": 0,
-  "aligned": 0,
-  "aligned_pct": "0.0%",
-  "coverage": 0.0,
-  "coverage_pct": "0.0%",
-  "chars": 0,
-  "dur": 0,
-  "lessons": []
+ "v": 2,
+ "sheikh": "said-foda",
+ "key": "s003",
+ "series_id": "foda__s003",
+ "title": "شرح السنوسية الصغرى (أم البراهين للإمام السنوسي — 50 درساً)",
+ "category": "العقيدة وعلم الكلام",
+ "declared_total": 50,
+ "transcribed": 4,
+ "aligned": 0,
+ "aligned_pct": "0.0%",
+ "coverage": 0.08,
+ "coverage_pct": "8.0%",
+ "chars": 149353,
+ "dur": 15918,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "archive__said-foda__umm_barahin__ep001",
+   "title": "شرح السنوسية الصغرى (أم البراهين) — الدرس 01",
+   "file": "001_archive__said-foda__umm_barahin__ep001.txt",
+   "chars": 50281,
+   "dur_s": 5351,
+   "aligned": false
+  },
+  {
+   "n": 2,
+   "vid": "archive__said-foda__umm_barahin__ep002",
+   "title": "شرح السنوسية الصغرى (أم البراهين) — الدرس 02",
+   "file": "002_archive__said-foda__umm_barahin__ep002.txt",
+   "chars": 14016,
+   "dur_s": 1320,
+   "aligned": false
+  },
+  {
+   "n": 3,
+   "vid": "archive__said-foda__umm_barahin__ep003",
+   "title": "شرح السنوسية الصغرى (أم البراهين) — الدرس 03",
+   "file": "003_archive__said-foda__umm_barahin__ep003.txt",
+   "chars": 50347,
+   "dur_s": 5461,
+   "aligned": false
+  },
+  {
+   "n": 4,
+   "vid": "archive__said-foda__umm_barahin__ep004",
+   "title": "شرح السنوسية الصغرى (أم البراهين) — الدرس 04",
+   "file": "004_archive__said-foda__umm_barahin__ep004.txt",
+   "chars": 34709,
+   "dur_s": 3786,
+   "aligned": false
+  }
+ ]
 }

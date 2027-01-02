@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "lid": "arch:archive__said-foda__umm_barahin__ep001",
+ "vid": "archive__said-foda__umm_barahin__ep001",
+ "sheikh": "said-foda",
+ "row_id": "said-foda--s003",
+ "n": 1,
+ "n_src": "manifest",
+ "title": "شرح السنوسية الصغرى (أم البراهين) — الدرس 01",
+ "title_src": "foda_meta_s003",
+ "dur_s": 5351,
+ "sha256": "6713c8eaf8791f32e2f7ff759d618e2e50f005fd77e4ad5e62631fdbb6bb8013",
+ "nh": "95d2a30e76221b16d53dc451b22f523682227abee2aba989f957df009465784e",
+ "chars": 50281,
+ "quality": "ok",
+ "winner": {
+  "store": "ide-gemini-helium-low-medmrf10",
+  "mode": "6-chunks(9.40cps)",
+  "transcribed_at": "2027-01-02T17:22:45.579389+00:00"
+ },
+ "sources": [
+  {
+   "store": "archive.org",
+   "vid": "archive__said-foda__umm_barahin__ep001",
+   "url": "https://archive.org/download/alsanoseea/001.mp3"
+  }
+ ],
+ "variants": [],
+ "also_in": []
+}
