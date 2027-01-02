@@ -5722,62 +5722,8 @@
   },
   {
    "aligned": 0,
-   "chars": 597400,
-   "lessons": 19,
-   "name": "حاتم العوني",
-   "path": "hatem-alaouni/",
-   "photo": "_meta/img/hatem-alaouni.jpg",
-   "series": 3,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 6,
-     "dir": "aouni-ibada/",
-     "dur": 29963,
-     "key": "aouni-ibada",
-     "series_id": "hatem-alaouni__aouni-ibada",
-     "title": "العبادة في القرآن",
-     "transcribed": 6
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 8,
-     "dir": "aouni-jabir/",
-     "dur": 6783,
-     "key": "aouni-jabir",
-     "series_id": "hatem-alaouni__aouni-jabir",
-     "title": "قصة سيدنا جابر",
-     "transcribed": 8
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 5,
-     "dir": "aouni-mousiqa/",
-     "dur": 7505,
-     "key": "aouni-mousiqa",
-     "series_id": "hatem-alaouni__aouni-mousiqa",
-     "title": "الموسيقى والغناء في القرآن",
-     "transcribed": 5
-    }
-   ],
-   "slug": "hatem-alaouni"
-  },
-  {
-   "aligned": 0,
-   "chars": 913134,
-   "lessons": 18,
+   "chars": 987116,
+   "lessons": 20,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5787,15 +5733,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.3214,
-     "coverage_pct": "32.1%",
+     "coverage": 0.3571,
+     "coverage_pct": "35.7%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 89867,
+     "dur": 97174,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 18
+     "transcribed": 20
     },
     {
      "aligned": 0,
@@ -6124,6 +6070,60 @@
   },
   {
    "aligned": 0,
+   "chars": 597400,
+   "lessons": 19,
+   "name": "حاتم العوني",
+   "path": "hatem-alaouni/",
+   "photo": "_meta/img/hatem-alaouni.jpg",
+   "series": 3,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 6,
+     "dir": "aouni-ibada/",
+     "dur": 29963,
+     "key": "aouni-ibada",
+     "series_id": "hatem-alaouni__aouni-ibada",
+     "title": "العبادة في القرآن",
+     "transcribed": 6
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 8,
+     "dir": "aouni-jabir/",
+     "dur": 6783,
+     "key": "aouni-jabir",
+     "series_id": "hatem-alaouni__aouni-jabir",
+     "title": "قصة سيدنا جابر",
+     "transcribed": 8
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 5,
+     "dir": "aouni-mousiqa/",
+     "dur": 7505,
+     "key": "aouni-mousiqa",
+     "series_id": "hatem-alaouni__aouni-mousiqa",
+     "title": "الموسيقى والغناء في القرآن",
+     "transcribed": 5
+    }
+   ],
+   "slug": "hatem-alaouni"
+  },
+  {
+   "aligned": 0,
    "chars": 469451,
    "lessons": 12,
    "name": "محمد محمد أبو موسى",
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9061,
+  "lessons": 9063,
   "aligned": 6258,
-  "chars": 223574127
+  "chars": 223648109
  },
  "v": 2
 }
