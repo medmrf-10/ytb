@@ -5331,35 +5331,9 @@
    "slug": "ayman-abdelrahim"
   },
   {
-   "aligned": 96,
-   "chars": 1962464,
-   "lessons": 96,
-   "name": "بن صايب",
-   "path": "bensaib/",
-   "photo": "_meta/img/bensaib.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 96,
-     "aligned_pct": "100.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 96,
-     "dir": "binsayib-akhadari/",
-     "dur": 212508,
-     "key": "binsayib-akhadari",
-     "series_id": "bensaib__binsayib-akhadari",
-     "title": "شرح الأخضري",
-     "transcribed": 96
-    }
-   ],
-   "slug": "bensaib"
-  },
-  {
    "aligned": 0,
-   "chars": 3993893,
-   "lessons": 96,
+   "chars": 4165390,
+   "lessons": 101,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5397,15 +5371,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.8,
-     "coverage_pct": "80.0%",
+     "coverage": 0.9,
+     "coverage_pct": "90.0%",
      "declared_total": 50,
      "dir": "s003/",
-     "dur": 144982,
+     "dur": 162192,
      "key": "s003",
      "series_id": "foda__s003",
      "title": "شرح السنوسية الصغرى (أم البراهين للإمام السنوسي — 50 درساً)",
-     "transcribed": 40
+     "transcribed": 45
     },
     {
      "aligned": 0,
@@ -5703,6 +5677,32 @@
     }
    ],
    "slug": "said-foda"
+  },
+  {
+   "aligned": 96,
+   "chars": 1962464,
+   "lessons": 96,
+   "name": "بن صايب",
+   "path": "bensaib/",
+   "photo": "_meta/img/bensaib.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 96,
+     "aligned_pct": "100.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 96,
+     "dir": "binsayib-akhadari/",
+     "dur": 212508,
+     "key": "binsayib-akhadari",
+     "series_id": "bensaib__binsayib-akhadari",
+     "title": "شرح الأخضري",
+     "transcribed": 96
+    }
+   ],
+   "slug": "bensaib"
   },
   {
    "aligned": 92,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9172,
+  "lessons": 9177,
   "aligned": 6258,
-  "chars": 227816007
+  "chars": 227987504
  },
  "v": 2
 }
