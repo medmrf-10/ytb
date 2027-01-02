@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "lid": "arch:archive__said-foda__minhaj_baydawi__ep001",
+ "vid": "archive__said-foda__minhaj_baydawi__ep001",
+ "sheikh": "said-foda",
+ "row_id": "said-foda--s006",
+ "n": 1,
+ "n_src": "manifest",
+ "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 01",
+ "title_src": "foda_meta_s006",
+ "dur_s": 5157,
+ "sha256": "28e2dbd935561e77bf5ab51bed632973a4160aab904ccd394dd9991ca3cf0bd3",
+ "nh": "15b14733060c036805296ac49b5f402af6ebb1b92943e4202d36ef2bef48f6ac",
+ "chars": 51546,
+ "quality": "ok",
+ "winner": {
+  "store": "ide-gemini-helium-low-medmrf10",
+  "mode": "6-chunks(10.00cps)",
+  "transcribed_at": "2027-01-02T18:13:32.754277+00:00"
+ },
+ "sources": [
+  {
+   "store": "archive.org",
+   "vid": "archive__said-foda__minhaj_baydawi__ep001",
+   "url": "https://archive.org/download/SaeedFoudh_AlMenhag/001.mp3"
+  }
+ ],
+ "variants": [],
+ "also_in": []
+}
