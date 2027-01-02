@@ -2580,8 +2580,8 @@
   },
   {
    "aligned": 285,
-   "chars": 8704478,
-   "lessons": 477,
+   "chars": 8808103,
+   "lessons": 482,
    "name": "محمد البردوني الحسيمي",
    "path": "bardouni-husaymi/",
    "photo": "_meta/img/bardouni-husaymi.jpg",
@@ -2645,17 +2645,17 @@
     },
     {
      "aligned": 3,
-     "aligned_pct": "5.7%",
+     "aligned_pct": "5.5%",
      "category": "الفقه المالكي وقواعده",
-     "coverage": 0.9464,
-     "coverage_pct": "94.6%",
+     "coverage": 0.9821,
+     "coverage_pct": "98.2%",
      "declared_total": 56,
      "dir": "s005/",
-     "dur": 149823,
+     "dur": 156973,
      "key": "s005",
      "series_id": "bardoni__s005",
      "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الأول: من المقدمة إلى باب الصيام — الدروس 1 – 55)",
-     "transcribed": 53
+     "transcribed": 55
     },
     {
      "aligned": 129,
@@ -2729,17 +2729,17 @@
     },
     {
      "aligned": 9,
-     "aligned_pct": "75.0%",
+     "aligned_pct": "60.0%",
      "category": "المنطق وآداب البحث",
-     "coverage": 0.2857,
-     "coverage_pct": "28.6%",
+     "coverage": 0.3571,
+     "coverage_pct": "35.7%",
      "declared_total": 42,
      "dir": "s015/",
-     "dur": 29331,
+     "dur": 37769,
      "key": "s015",
      "series_id": "bardoni__s015",
      "title": "شرح البناني على السلم المنورق في علم المنطق (كاملاً — الدروس 1 – 42)",
-     "transcribed": 12
+     "transcribed": 15
     },
     {
      "aligned": 15,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8974,
+  "lessons": 8979,
   "aligned": 6258,
-  "chars": 221290732
+  "chars": 221394357
  },
  "v": 2
 }
