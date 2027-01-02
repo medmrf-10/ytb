@@ -5816,34 +5816,8 @@
   },
   {
    "aligned": 0,
-   "chars": 132251,
-   "lessons": 6,
-   "name": "bilal-aji",
-   "path": "bilal-aji/",
-   "photo": "",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "الدعوة والخطابة",
-     "coverage": 0.5455,
-     "coverage_pct": "54.5%",
-     "declared_total": 11,
-     "dir": "s001/",
-     "dur": 14392,
-     "key": "s001",
-     "series_id": "bilal-aji__s001",
-     "title": "دورة فن الخطابة",
-     "transcribed": 6
-    }
-   ],
-   "slug": "bilal-aji"
-  },
-  {
-   "aligned": 0,
-   "chars": 287911,
-   "lessons": 6,
+   "chars": 336335,
+   "lessons": 7,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5853,15 +5827,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.1071,
-     "coverage_pct": "10.7%",
+     "coverage": 0.125,
+     "coverage_pct": "12.5%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 28372,
+     "dur": 33012,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 6
+     "transcribed": 7
     },
     {
      "aligned": 0,
@@ -6190,6 +6164,32 @@
   },
   {
    "aligned": 0,
+   "chars": 132251,
+   "lessons": 6,
+   "name": "bilal-aji",
+   "path": "bilal-aji/",
+   "photo": "",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "الدعوة والخطابة",
+     "coverage": 0.5455,
+     "coverage_pct": "54.5%",
+     "declared_total": 11,
+     "dir": "s001/",
+     "dur": 14392,
+     "key": "s001",
+     "series_id": "bilal-aji__s001",
+     "title": "دورة فن الخطابة",
+     "transcribed": 6
+    }
+   ],
+   "slug": "bilal-aji"
+  },
+  {
+   "aligned": 0,
    "chars": 34775,
    "lessons": 3,
    "name": "محمد بومعراف",
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9046,
+  "lessons": 9047,
   "aligned": 6258,
-  "chars": 222836895
+  "chars": 222885319
  },
  "v": 2
 }
