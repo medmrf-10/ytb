@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1384,
-   "chars": 53177521,
-   "lessons": 1814,
+   "chars": 53228312,
+   "lessons": 1819,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -249,17 +249,17 @@
     },
     {
      "aligned": 136,
-     "aligned_pct": "77.7%",
+     "aligned_pct": "75.6%",
      "category": "الخطب والوعظ",
-     "coverage": 0.875,
-     "coverage_pct": "87.5%",
+     "coverage": 0.9,
+     "coverage_pct": "90.0%",
      "declared_total": 200,
      "dir": "s043/",
-     "dur": 277689,
+     "dur": 284352,
      "key": "s043",
      "series_id": "sariri__s043",
      "title": "خطب منبرية وخطب الجمعة",
-     "transcribed": 175
+     "transcribed": 180
     }
    ],
    "slug": "mouloud-sariri"
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8815,
+  "lessons": 8820,
   "aligned": 6258,
-  "chars": 218511831
+  "chars": 218562622
  },
  "v": 2
 }
