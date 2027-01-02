@@ -3513,49 +3513,9 @@
    "slug": "fadhel-samarrai"
   },
   {
-   "aligned": 385,
-   "chars": 8485534,
-   "lessons": 385,
-   "name": "سعيد الكملي",
-   "path": "said-kamali/",
-   "photo": "_meta/img/said-kamali.jpg",
-   "series": 2,
-   "series_list": [
-    {
-     "aligned": 374,
-     "aligned_pct": "100.0%",
-     "category": "الحديث",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 374,
-     "dir": "muwatta-malik/",
-     "dur": 956472,
-     "key": "muwatta-malik",
-     "series_id": "said-kamali__muwatta-malik",
-     "title": "شرح موطأ الإمام مالك",
-     "transcribed": 374
-    },
-    {
-     "aligned": 11,
-     "aligned_pct": "100.0%",
-     "category": "خطب ومحاضرات",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 11,
-     "dir": "s026/",
-     "dur": 9876,
-     "key": "s026",
-     "series_id": "kamali__s026",
-     "title": "خطب الجمعة والعيدين",
-     "transcribed": 11
-    }
-   ],
-   "slug": "said-kamali"
-  },
-  {
    "aligned": 285,
-   "chars": 6810834,
-   "lessons": 384,
+   "chars": 6890349,
+   "lessons": 389,
    "name": "محمد البردوني الحسيمي",
    "path": "bardouni-husaymi/",
    "photo": "_meta/img/bardouni-husaymi.jpg",
@@ -3649,15 +3609,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "الفقه المالكي وقواعده",
-     "coverage": 0.5333,
-     "coverage_pct": "53.3%",
+     "coverage": 0.581,
+     "coverage_pct": "58.1%",
      "declared_total": 105,
      "dir": "s007/",
-     "dur": 117375,
+     "dur": 128172,
      "key": "s007",
      "series_id": "bardoni__s007",
      "title": "شرح المنهج المنتخب إلى قواعد المذهب للزقاق (كاملاً — الدروس 1 – 104)",
-     "transcribed": 56
+     "transcribed": 61
     },
     {
      "aligned": 0,
@@ -3787,6 +3747,46 @@
     }
    ],
    "slug": "bardouni-husaymi"
+  },
+  {
+   "aligned": 385,
+   "chars": 8485534,
+   "lessons": 385,
+   "name": "سعيد الكملي",
+   "path": "said-kamali/",
+   "photo": "_meta/img/said-kamali.jpg",
+   "series": 2,
+   "series_list": [
+    {
+     "aligned": 374,
+     "aligned_pct": "100.0%",
+     "category": "الحديث",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 374,
+     "dir": "muwatta-malik/",
+     "dur": 956472,
+     "key": "muwatta-malik",
+     "series_id": "said-kamali__muwatta-malik",
+     "title": "شرح موطأ الإمام مالك",
+     "transcribed": 374
+    },
+    {
+     "aligned": 11,
+     "aligned_pct": "100.0%",
+     "category": "خطب ومحاضرات",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 11,
+     "dir": "s026/",
+     "dur": 9876,
+     "key": "s026",
+     "series_id": "kamali__s026",
+     "title": "خطب الجمعة والعيدين",
+     "transcribed": 11
+    }
+   ],
+   "slug": "said-kamali"
   },
   {
    "aligned": 241,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8881,
+  "lessons": 8886,
   "aligned": 6258,
-  "chars": 219397088
+  "chars": 219476603
  },
  "v": 2
 }
