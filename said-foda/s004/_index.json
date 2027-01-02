@@ -1,17 +1,45 @@
 {
-  "v": 2,
-  "sheikh": "said-foda",
-  "key": "s004",
-  "series_id": "foda__s004",
-  "title": "شرح جوهرة التوحيد للإمام إبراهيم اللقاني (28 درساً)",
-  "category": "العقيدة وعلم الكلام",
-  "declared_total": 28,
-  "transcribed": 0,
-  "aligned": 0,
-  "aligned_pct": "0.0%",
-  "coverage": 0.0,
-  "coverage_pct": "0.0%",
-  "chars": 0,
-  "dur": 0,
-  "lessons": []
+ "v": 2,
+ "sheikh": "said-foda",
+ "key": "s004",
+ "series_id": "foda__s004",
+ "title": "شرح جوهرة التوحيد للإمام إبراهيم اللقاني (28 درساً)",
+ "category": "العقيدة وعلم الكلام",
+ "declared_total": 28,
+ "transcribed": 3,
+ "aligned": 0,
+ "aligned_pct": "0.0%",
+ "coverage": 0.1071,
+ "coverage_pct": "10.7%",
+ "chars": 184121,
+ "dur": 18519,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "archive__said-foda__jawhara__ep001",
+   "title": "شرح جوهرة التوحيد للإمام اللقاني — الدرس 01",
+   "file": "001_archive__said-foda__jawhara__ep001.txt",
+   "chars": 55876,
+   "dur_s": 5684,
+   "aligned": false
+  },
+  {
+   "n": 2,
+   "vid": "archive__said-foda__jawhara__ep002",
+   "title": "شرح جوهرة التوحيد للإمام اللقاني — الدرس 02",
+   "file": "002_archive__said-foda__jawhara__ep002.txt",
+   "chars": 75138,
+   "dur_s": 7345,
+   "aligned": false
+  },
+  {
+   "n": 3,
+   "vid": "archive__said-foda__jawhara__ep003",
+   "title": "شرح جوهرة التوحيد للإمام اللقاني — الدرس 03",
+   "file": "003_archive__said-foda__jawhara__ep003.txt",
+   "chars": 53107,
+   "dur_s": 5490,
+   "aligned": false
+  }
+ ]
 }
