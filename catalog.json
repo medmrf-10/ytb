@@ -5669,35 +5669,9 @@
    "slug": "muhammad-abdelwahid-hanbali"
   },
   {
-   "aligned": 27,
-   "chars": 771674,
-   "lessons": 27,
-   "name": "الشيخة جميلة الشيخ أحمد",
-   "path": "jamila-sheikh-ahmad/",
-   "photo": "",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 27,
-     "aligned_pct": "100.0%",
-     "category": "التزكية والأخلاق",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 27,
-     "dir": "s001/",
-     "dur": 68882,
-     "key": "s001",
-     "series_id": "jamila__s001",
-     "title": "مطهرة القلوب",
-     "transcribed": 27
-    }
-   ],
-   "slug": "jamila-sheikh-ahmad"
-  },
-  {
    "aligned": 0,
-   "chars": 1207200,
-   "lessons": 26,
+   "chars": 1329265,
+   "lessons": 28,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5707,15 +5681,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.4643,
-     "coverage_pct": "46.4%",
+     "coverage": 0.5,
+     "coverage_pct": "50.0%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 117953,
+     "dur": 130046,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 26
+     "transcribed": 28
     },
     {
      "aligned": 0,
@@ -6043,6 +6017,32 @@
    "slug": "said-foda"
   },
   {
+   "aligned": 27,
+   "chars": 771674,
+   "lessons": 27,
+   "name": "الشيخة جميلة الشيخ أحمد",
+   "path": "jamila-sheikh-ahmad/",
+   "photo": "",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 27,
+     "aligned_pct": "100.0%",
+     "category": "التزكية والأخلاق",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 27,
+     "dir": "s001/",
+     "dur": 68882,
+     "key": "s001",
+     "series_id": "jamila__s001",
+     "title": "مطهرة القلوب",
+     "transcribed": 27
+    }
+   ],
+   "slug": "jamila-sheikh-ahmad"
+  },
+  {
    "aligned": 0,
    "chars": 697911,
    "lessons": 20,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9070,
+  "lessons": 9072,
   "aligned": 6258,
-  "chars": 223902607
+  "chars": 224024672
  },
  "v": 2
 }
