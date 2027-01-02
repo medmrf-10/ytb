@@ -5776,34 +5776,8 @@
   },
   {
    "aligned": 0,
-   "chars": 132251,
-   "lessons": 6,
-   "name": "bilal-aji",
-   "path": "bilal-aji/",
-   "photo": "",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "الدعوة والخطابة",
-     "coverage": 0.5455,
-     "coverage_pct": "54.5%",
-     "declared_total": 11,
-     "dir": "s001/",
-     "dur": 14392,
-     "key": "s001",
-     "series_id": "bilal-aji__s001",
-     "title": "دورة فن الخطابة",
-     "transcribed": 6
-    }
-   ],
-   "slug": "bilal-aji"
-  },
-  {
-   "aligned": 0,
-   "chars": 233820,
-   "lessons": 6,
+   "chars": 261844,
+   "lessons": 7,
    "name": "محمد محمد أبو موسى",
    "path": "muhammad-abu-musa/",
    "photo": "",
@@ -5827,18 +5801,44 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "البلاغة العربية وإعجاز القرآن",
-     "coverage": 0.004,
-     "coverage_pct": "0.4%",
+     "coverage": 0.008,
+     "coverage_pct": "0.8%",
      "declared_total": 249,
      "dir": "s002/",
-     "dur": 4073,
+     "dur": 8042,
      "key": "s002",
      "series_id": "abumusa__s002",
      "title": "شرح كتاب دلائل الإعجاز للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 249 مجلساً)",
-     "transcribed": 1
+     "transcribed": 2
     }
    ],
    "slug": "muhammad-abu-musa"
+  },
+  {
+   "aligned": 0,
+   "chars": 132251,
+   "lessons": 6,
+   "name": "bilal-aji",
+   "path": "bilal-aji/",
+   "photo": "",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "الدعوة والخطابة",
+     "coverage": 0.5455,
+     "coverage_pct": "54.5%",
+     "declared_total": 11,
+     "dir": "s001/",
+     "dur": 14392,
+     "key": "s001",
+     "series_id": "bilal-aji__s001",
+     "title": "دورة فن الخطابة",
+     "transcribed": 6
+    }
+   ],
+   "slug": "bilal-aji"
   },
   {
    "aligned": 0,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9040,
+  "lessons": 9041,
   "aligned": 6258,
-  "chars": 222560453
+  "chars": 222588477
  },
  "v": 2
 }
