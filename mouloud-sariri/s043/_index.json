@@ -6,13 +6,13 @@
  "title": "خطب منبرية وخطب الجمعة",
  "category": "الخطب والوعظ",
  "declared_total": 200,
- "transcribed": 199,
+ "transcribed": 200,
  "aligned": 136,
- "aligned_pct": "68.3%",
- "coverage": 0.995,
- "coverage_pct": "99.5%",
- "chars": 2349534,
- "dur": 313063,
+ "aligned_pct": "68.0%",
+ "coverage": 1.0,
+ "coverage_pct": "100.0%",
+ "chars": 2361370,
+ "dur": 314680,
  "lessons": [
   {
    "n": 1,
@@ -1803,6 +1803,15 @@
    "file": "199_archive__sariri__khotab__ep004.txt",
    "chars": 9791,
    "dur_s": 1225,
+   "aligned": false
+  },
+  {
+   "n": 200,
+   "vid": "sVS6Wdq-2w0",
+   "title": "الزمن يكشف معادن الناس | خطب الجمعة",
+   "file": "200_sVS6Wdq-2w0.txt",
+   "chars": 11836,
+   "dur_s": 1617,
    "aligned": false
   }
  ]
