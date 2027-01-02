@@ -2,8 +2,8 @@
  "sheikhs": [
   {
    "aligned": 1384,
-   "chars": 51710618,
-   "lessons": 1748,
+   "chars": 51937557,
+   "lessons": 1753,
    "name": "مولود السريري",
    "path": "mouloud-sariri/",
    "photo": "_meta/img/mouloud-sariri.jpg",
@@ -27,15 +27,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "الفقه المالكي وأصوله",
-     "coverage": 0.75,
-     "coverage_pct": "75.0%",
+     "coverage": 0.8571,
+     "coverage_pct": "85.7%",
      "declared_total": 28,
      "dir": "s004/",
-     "dur": 147028,
+     "dur": 167805,
      "key": "s004",
      "series_id": "sariri__s004",
      "title": "سلسلة دروس الصناعة الفقهية (كاملاً — 26 محاضرة)",
-     "transcribed": 21
+     "transcribed": 24
     },
     {
      "aligned": 0,
@@ -109,17 +109,17 @@
     },
     {
      "aligned": 1,
-     "aligned_pct": "25.0%",
+     "aligned_pct": "16.7%",
      "category": "أصول الفقه ومقاصد الشريعة",
-     "coverage": 0.6667,
-     "coverage_pct": "66.7%",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
      "declared_total": 6,
      "dir": "s017/",
-     "dur": 9414,
+     "dur": 15484,
      "key": "s017",
      "series_id": "sariri__s017",
      "title": "سلسلة معالم النظر في الأدلة الشرعية (6 دروس)",
-     "transcribed": 4
+     "transcribed": 6
     },
     {
      "aligned": 3,
@@ -5938,9 +5938,9 @@
  "totals": {
   "sheikhs": 29,
   "series": 399,
-  "lessons": 8749,
+  "lessons": 8754,
   "aligned": 6258,
-  "chars": 217044928
+  "chars": 217271867
  },
  "v": 2
 }
