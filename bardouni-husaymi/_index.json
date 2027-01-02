@@ -60,17 +60,17 @@
   },
   {
    "aligned": 3,
-   "aligned_pct": "25.0%",
+   "aligned_pct": "18.8%",
    "category": "الفقه المالكي وقواعده",
-   "coverage": 0.2143,
-   "coverage_pct": "21.4%",
+   "coverage": 0.2857,
+   "coverage_pct": "28.6%",
    "declared_total": 56,
    "dir": "s005/",
-   "dur": 24318,
+   "dur": 33138,
    "key": "s005",
    "series_id": "bardoni__s005",
    "title": "شرح رسالة ابن أبي زيد القيرواني (الشرح الأول: من المقدمة إلى باب الصيام — الدروس 1 – 55)",
-   "transcribed": 12
+   "transcribed": 16
   },
   {
    "aligned": 129,
@@ -90,15 +90,15 @@
    "aligned": 0,
    "aligned_pct": "0.0%",
    "category": "الفقه المالكي وقواعده",
-   "coverage": 0.9714,
-   "coverage_pct": "97.1%",
+   "coverage": 0.981,
+   "coverage_pct": "98.1%",
    "declared_total": 105,
    "dir": "s007/",
-   "dur": 236051,
+   "dur": 237761,
    "key": "s007",
    "series_id": "bardoni__s007",
    "title": "شرح المنهج المنتخب إلى قواعد المذهب للزقاق (كاملاً — الدروس 1 – 104)",
-   "transcribed": 102
+   "transcribed": 103
   },
   {
    "aligned": 0,
@@ -230,9 +230,9 @@
  "slug": "bardouni-husaymi",
  "totals": {
   "series": 16,
-  "lessons": 430,
+  "lessons": 435,
   "aligned": 285,
-  "chars": 7720856
+  "chars": 7799273
  },
  "v": 2
 }
