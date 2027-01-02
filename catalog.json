@@ -5868,116 +5868,8 @@
   },
   {
    "aligned": 0,
-   "chars": 10105,
+   "chars": 43987,
    "lessons": 1,
-   "name": "دروس غير منسوبة",
-   "path": "unattributed/",
-   "photo": "",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 1,
-     "dir": "_unsorted/",
-     "dur": 749,
-     "key": "_unsorted",
-     "series_id": "unattributed___unsorted",
-     "title": "تفريغات متفرقة غير منسوبة",
-     "transcribed": 1
-    }
-   ],
-   "slug": "unattributed"
-  },
-  {
-   "aligned": 0,
-   "chars": 0,
-   "lessons": 0,
-   "name": "khutab",
-   "path": "khutab/",
-   "photo": "",
-   "series": 5,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 0,
-     "dir": "bouti/",
-     "dur": 0,
-     "key": "bouti",
-     "series_id": "khutab__bouti",
-     "title": "bouti",
-     "transcribed": 0
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 0,
-     "dir": "jifri/",
-     "dur": 0,
-     "key": "jifri",
-     "series_id": "khutab__jifri",
-     "title": "jifri",
-     "transcribed": 0
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 0,
-     "dir": "omar/",
-     "dur": 0,
-     "key": "omar",
-     "series_id": "khutab__omar",
-     "title": "omar",
-     "transcribed": 0
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 0,
-     "dir": "sariri/",
-     "dur": 0,
-     "key": "sariri",
-     "series_id": "khutab__sariri",
-     "title": "sariri",
-     "transcribed": 0
-    },
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 0,
-     "dir": "sayed/",
-     "dur": 0,
-     "key": "sayed",
-     "series_id": "khutab__sayed",
-     "title": "sayed",
-     "transcribed": 0
-    }
-   ],
-   "slug": "khutab"
-  },
-  {
-   "aligned": 0,
-   "chars": 0,
-   "lessons": 0,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5987,15 +5879,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.0,
-     "coverage_pct": "0.0%",
+     "coverage": 0.0179,
+     "coverage_pct": "1.8%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 0,
+     "dur": 4388,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 0
+     "transcribed": 1
     },
     {
      "aligned": 0,
@@ -6321,14 +6213,122 @@
     }
    ],
    "slug": "said-foda"
+  },
+  {
+   "aligned": 0,
+   "chars": 10105,
+   "lessons": 1,
+   "name": "دروس غير منسوبة",
+   "path": "unattributed/",
+   "photo": "",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 1,
+     "dir": "_unsorted/",
+     "dur": 749,
+     "key": "_unsorted",
+     "series_id": "unattributed___unsorted",
+     "title": "تفريغات متفرقة غير منسوبة",
+     "transcribed": 1
+    }
+   ],
+   "slug": "unattributed"
+  },
+  {
+   "aligned": 0,
+   "chars": 0,
+   "lessons": 0,
+   "name": "khutab",
+   "path": "khutab/",
+   "photo": "",
+   "series": 5,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 0,
+     "dir": "bouti/",
+     "dur": 0,
+     "key": "bouti",
+     "series_id": "khutab__bouti",
+     "title": "bouti",
+     "transcribed": 0
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 0,
+     "dir": "jifri/",
+     "dur": 0,
+     "key": "jifri",
+     "series_id": "khutab__jifri",
+     "title": "jifri",
+     "transcribed": 0
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 0,
+     "dir": "omar/",
+     "dur": 0,
+     "key": "omar",
+     "series_id": "khutab__omar",
+     "title": "omar",
+     "transcribed": 0
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 0,
+     "dir": "sariri/",
+     "dur": 0,
+     "key": "sariri",
+     "series_id": "khutab__sariri",
+     "title": "sariri",
+     "transcribed": 0
+    },
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 0,
+     "dir": "sayed/",
+     "dur": 0,
+     "key": "sayed",
+     "series_id": "khutab__sayed",
+     "title": "sayed",
+     "transcribed": 0
+    }
+   ],
+   "slug": "khutab"
   }
  ],
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9036,
+  "lessons": 9037,
   "aligned": 6258,
-  "chars": 222391009
+  "chars": 222434996
  },
  "v": 2
 }
