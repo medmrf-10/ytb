@@ -5644,34 +5644,8 @@
   },
   {
    "aligned": 0,
-   "chars": 2475223,
-   "lessons": 38,
-   "name": "محمد عبد الواحد الحنبلي",
-   "path": "muhammad-abdelwahid-hanbali/",
-   "photo": "_meta/img/muhammad-abdelwahid-hanbali.jpg",
-   "series": 1,
-   "series_list": [
-    {
-     "aligned": 0,
-     "aligned_pct": "0.0%",
-     "category": "",
-     "coverage": 1.0,
-     "coverage_pct": "100.0%",
-     "declared_total": 38,
-     "dir": "abdelwahid-tawassul/",
-     "dur": 183346,
-     "key": "abdelwahid-tawassul",
-     "series_id": "muhammad-abdelwahid-hanbali__abdelwahid-tawassul",
-     "title": "التوسل والاستغاثة عند الحنابلة",
-     "transcribed": 38
-    }
-   ],
-   "slug": "muhammad-abdelwahid-hanbali"
-  },
-  {
-   "aligned": 0,
-   "chars": 1732471,
-   "lessons": 37,
+   "chars": 1836758,
+   "lessons": 39,
    "name": "سعيد فودة",
    "path": "said-foda/",
    "photo": "_meta/img/said-foda.jpg",
@@ -5681,15 +5655,15 @@
      "aligned": 0,
      "aligned_pct": "0.0%",
      "category": "العقيدة وعلم الكلام",
-     "coverage": 0.6607,
-     "coverage_pct": "66.1%",
+     "coverage": 0.6964,
+     "coverage_pct": "69.6%",
      "declared_total": 56,
      "dir": "s001/",
-     "dur": 169488,
+     "dur": 179915,
      "key": "s001",
      "series_id": "foda__s001",
      "title": "شرح العقيدة الطحاوية (الشرح الكبير الموسّع 2018–2019 — 56 درساً)",
-     "transcribed": 37
+     "transcribed": 39
     },
     {
      "aligned": 0,
@@ -6017,6 +5991,32 @@
    "slug": "said-foda"
   },
   {
+   "aligned": 0,
+   "chars": 2475223,
+   "lessons": 38,
+   "name": "محمد عبد الواحد الحنبلي",
+   "path": "muhammad-abdelwahid-hanbali/",
+   "photo": "_meta/img/muhammad-abdelwahid-hanbali.jpg",
+   "series": 1,
+   "series_list": [
+    {
+     "aligned": 0,
+     "aligned_pct": "0.0%",
+     "category": "",
+     "coverage": 1.0,
+     "coverage_pct": "100.0%",
+     "declared_total": 38,
+     "dir": "abdelwahid-tawassul/",
+     "dur": 183346,
+     "key": "abdelwahid-tawassul",
+     "series_id": "muhammad-abdelwahid-hanbali__abdelwahid-tawassul",
+     "title": "التوسل والاستغاثة عند الحنابلة",
+     "transcribed": 38
+    }
+   ],
+   "slug": "muhammad-abdelwahid-hanbali"
+  },
+  {
    "aligned": 27,
    "chars": 771674,
    "lessons": 27,
@@ -6326,9 +6326,9 @@
  "totals": {
   "sheikhs": 31,
   "series": 425,
-  "lessons": 9084,
+  "lessons": 9086,
   "aligned": 6258,
-  "chars": 224551837
+  "chars": 224656124
  },
  "v": 2
 }
