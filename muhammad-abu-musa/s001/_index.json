@@ -1,17 +1,36 @@
 {
-  "aligned": 0,
-  "aligned_pct": "0.0%",
-  "category": "البلاغة العربية وإعجاز القرآن",
-  "chars": 0,
-  "coverage": 0.0,
-  "coverage_pct": "0.0%",
-  "declared_total": 92,
-  "dur": 0,
-  "key": "s001",
-  "lessons": [],
-  "series_id": "abumusa__s001",
-  "sheikh": "muhammad-abu-musa",
-  "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
-  "transcribed": 0,
-  "v": 2
+ "v": 2,
+ "sheikh": "muhammad-abu-musa",
+ "key": "s001",
+ "series_id": "abumusa__s001",
+ "title": "شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (مجالس الجامع الأزهر الكاملة — 92 مجلساً)",
+ "category": "البلاغة العربية وإعجاز القرآن",
+ "declared_total": 92,
+ "transcribed": 2,
+ "aligned": 0,
+ "aligned_pct": "0.0%",
+ "coverage": 0.0217,
+ "coverage_pct": "2.2%",
+ "chars": 81607,
+ "dur": 10705,
+ "lessons": [
+  {
+   "n": 1,
+   "vid": "archive__abumusa__asrar__ep001",
+   "title": "المجلس 01 — شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (أ.د/ محمد محمد أبو موسى)",
+   "file": "001_archive__abumusa__asrar__ep001.txt",
+   "chars": 41521,
+   "dur_s": 5649,
+   "aligned": false
+  },
+  {
+   "n": 2,
+   "vid": "archive__abumusa__asrar__ep002",
+   "title": "المجلس 02 — شرح كتاب أسرار البلاغة للإمام عبد القاهر الجرجاني (أ.د/ محمد محمد أبو موسى)",
+   "file": "002_archive__abumusa__asrar__ep002.txt",
+   "chars": 40086,
+   "dur_s": 5056,
+   "aligned": false
+  }
+ ]
 }
