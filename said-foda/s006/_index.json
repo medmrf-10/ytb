@@ -1,17 +1,63 @@
 {
-  "v": 2,
-  "sheikh": "said-foda",
-  "key": "s006",
-  "series_id": "foda__s006",
-  "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي (48 درساً)",
-  "category": "أصول الفقه",
-  "declared_total": 48,
-  "transcribed": 0,
-  "aligned": 0,
-  "aligned_pct": "0.0%",
-  "coverage": 0.0,
-  "coverage_pct": "0.0%",
-  "chars": 0,
-  "dur": 0,
-  "lessons": []
+ "v": 2,
+ "sheikh": "said-foda",
+ "key": "s006",
+ "series_id": "foda__s006",
+ "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي (48 درساً)",
+ "category": "أصول الفقه",
+ "declared_total": 48,
+ "transcribed": 5,
+ "aligned": 0,
+ "aligned_pct": "0.0%",
+ "coverage": 0.1042,
+ "coverage_pct": "10.4%",
+ "chars": 194574,
+ "dur": 21630,
+ "lessons": [
+  {
+   "n": 2,
+   "vid": "archive__said-foda__minhaj_baydawi__ep002",
+   "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 02",
+   "file": "002_archive__said-foda__minhaj_baydawi__ep002.txt",
+   "chars": 42217,
+   "dur_s": 4467,
+   "aligned": false
+  },
+  {
+   "n": 3,
+   "vid": "archive__said-foda__minhaj_baydawi__ep003",
+   "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 03",
+   "file": "003_archive__said-foda__minhaj_baydawi__ep003.txt",
+   "chars": 34723,
+   "dur_s": 3963,
+   "aligned": false
+  },
+  {
+   "n": 4,
+   "vid": "archive__said-foda__minhaj_baydawi__ep004",
+   "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 04",
+   "file": "004_archive__said-foda__minhaj_baydawi__ep004.txt",
+   "chars": 40139,
+   "dur_s": 4590,
+   "aligned": false
+  },
+  {
+   "n": 8,
+   "vid": "archive__said-foda__minhaj_baydawi__ep008",
+   "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 08",
+   "file": "008_archive__said-foda__minhaj_baydawi__ep008.txt",
+   "chars": 32403,
+   "dur_s": 3446,
+   "aligned": false
+  },
+  {
+   "n": 9,
+   "vid": "archive__said-foda__minhaj_baydawi__ep009",
+   "title": "شرح منهاج الوصول إلى علم الأصول للإمام البيضاوي — الدرس 09",
+   "file": "009_archive__said-foda__minhaj_baydawi__ep009.txt",
+   "chars": 45092,
+   "dur_s": 5164,
+   "aligned": false
+  }
+ ]
 }
